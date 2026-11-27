@@ -1,0 +1,18 @@
+[
+  {
+    "policy": "optuna",
+    "scenario": "building_train_8/atlanta_1",
+    "steps": 8640,
+    "total_reward": -258.8572255417603,
+    "score": 0.029960327030296326,
+    "seconds": 465.06
+  },
+  {
+    "policy": "residual_e2_s42",
+    "scenario": "building_train_8/atlanta_1",
+    "steps": 8640,
+    "total_reward": -261.05819270793654,
+    "score": 0.030215068600455617,
+    "seconds": 466.55
+  }
+]

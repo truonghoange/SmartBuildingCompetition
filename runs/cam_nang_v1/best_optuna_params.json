@@ -1,0 +1,32 @@
+{
+  "default_score": -475.0204400999064,
+  "best_score": -335.0196928141813,
+  "raw_optuna_best_score": -335.0196928141813,
+  "best_params": {
+    "REHEAT_FULL_K": 0.7798637904420267,
+    "RESET_DEADBAND_K": 0.34183512645068875,
+    "RESET_FULL_K": 2.746343807538169,
+    "RESET_INTEGRAL_GAIN": 0.009042244445831418,
+    "RESET_INTEGRAL_DECAY": 0.858237838086328
+  },
+  "raw_optuna_best_params": {
+    "REHEAT_FULL_K": 0.7798637904420267,
+    "RESET_DEADBAND_K": 0.34183512645068875,
+    "RESET_FULL_K": 2.746343807538169,
+    "RESET_INTEGRAL_GAIN": 0.009042244445831418,
+    "RESET_INTEGRAL_DECAY": 0.858237838086328
+  },
+  "default_leaderboard_score": 0.235625218303525,
+  "best_leaderboard_score": 0.16618040318163757,
+  "per_scenario_default": {
+    "building_train_1/fairbanks_1": -763.3904542517266,
+    "building_train_2/phoenix_6": -186.6504259480862
+  },
+  "per_scenario_best": {
+    "building_train_1/fairbanks_1": -479.84453153947834,
+    "building_train_2/phoenix_6": -190.1948540888843
+  },
+  "max_steps": 2016,
+  "n_trials_completed": 25,
+  "elapsed_seconds": 1950.11
+}

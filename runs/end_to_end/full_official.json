@@ -1,0 +1,10 @@
+[
+  {
+    "policy": "official",
+    "scenario": "building_train_8/atlanta_1",
+    "steps": 8640,
+    "total_reward": -258.3904070891076,
+    "score": 0.029906297116794864,
+    "seconds": 659.56
+  }
+]

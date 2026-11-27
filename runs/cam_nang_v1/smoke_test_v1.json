@@ -1,0 +1,16 @@
+{
+  "building_train_1/fairbanks_1": {
+    "zones": 39,
+    "features": 14,
+    "steps": 32,
+    "max_reward_diff": 0.0,
+    "seconds": 13.26
+  },
+  "building_train_8/phoenix_4": {
+    "zones": 30,
+    "features": 14,
+    "steps": 32,
+    "max_reward_diff": 0.0,
+    "seconds": 7.22
+  }
+}

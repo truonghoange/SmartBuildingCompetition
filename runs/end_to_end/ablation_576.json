@@ -1,0 +1,68 @@
+[
+  {
+    "policy": "residual_e05_s42",
+    "scenario": "building_train_7/denver_5",
+    "steps": 576,
+    "total_reward": -8.144526389791281,
+    "score": 0.014139802760054308,
+    "seconds": 50.12,
+    "energy_cost_usd": 47.852005288004875,
+    "carbon_kg": 24.682637833058834,
+    "comfort_loss_usd": 4373.0718994140625
+  },
+  {
+    "policy": "residual_e05_s42",
+    "scenario": "building_train_8/atlanta_1",
+    "steps": 576,
+    "total_reward": -13.160726138507016,
+    "score": 0.02284848287935246,
+    "seconds": 46.21,
+    "energy_cost_usd": 36.587397726252675,
+    "carbon_kg": 118.2044863877818,
+    "comfort_loss_usd": 9378.579574584961
+  },
+  {
+    "policy": "residual_e1_s42",
+    "scenario": "building_train_7/denver_5",
+    "steps": 576,
+    "total_reward": -8.391465872293338,
+    "score": 0.014568517139398156,
+    "seconds": 50.48,
+    "energy_cost_usd": 49.798327619209886,
+    "carbon_kg": 25.707363611087203,
+    "comfort_loss_usd": 4536.6143798828125
+  },
+  {
+    "policy": "residual_e1_s42",
+    "scenario": "building_train_8/atlanta_1",
+    "steps": 576,
+    "total_reward": -13.109104070113972,
+    "score": 0.022758861232836755,
+    "seconds": 46.03,
+    "energy_cost_usd": 35.83880591765046,
+    "carbon_kg": 116.88355333264917,
+    "comfort_loss_usd": 9478.102573394775
+  },
+  {
+    "policy": "residual_e4_s42",
+    "scenario": "building_train_7/denver_5",
+    "steps": 576,
+    "total_reward": -8.779897778244049,
+    "score": 0.015242878087229251,
+    "seconds": 52.45,
+    "energy_cost_usd": 52.07848064824066,
+    "carbon_kg": 30.69166383863194,
+    "comfort_loss_usd": 4770.245361328125
+  },
+  {
+    "policy": "residual_e4_s42",
+    "scenario": "building_train_8/atlanta_1",
+    "steps": 576,
+    "total_reward": -13.159308473346755,
+    "score": 0.022846021655115893,
+    "seconds": 48.78,
+    "energy_cost_usd": 35.018047323450446,
+    "carbon_kg": 114.92744463775307,
+    "comfort_loss_usd": 9716.419067382812
+  }
+]

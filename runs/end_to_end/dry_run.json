@@ -1,0 +1,10 @@
+[
+  {
+    "policy": "official",
+    "scenario": "building_train_8/denver_6",
+    "steps": 1,
+    "total_reward": 0.0,
+    "score": 0.0,
+    "seconds": 6.34
+  }
+]
