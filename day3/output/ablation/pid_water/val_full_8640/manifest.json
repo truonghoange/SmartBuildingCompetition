@@ -1,0 +1,20 @@
+{
+  "name": "pid_water",
+  "source": "builtin:pid_water",
+  "params": {},
+  "split": "val_full",
+  "steps": 8640,
+  "scenarios": [
+    "building_train_7/atlanta_8",
+    "building_train_7/denver_5",
+    "building_train_7/fairbanks_7",
+    "building_train_7/phoenix_3",
+    "building_train_7/singapore_6",
+    "building_train_8/atlanta_1",
+    "building_train_8/denver_6",
+    "building_train_8/fairbanks_8",
+    "building_train_8/phoenix_4",
+    "building_train_8/singapore_7"
+  ],
+  "started": "2026-11-30T03:29:51"
+}

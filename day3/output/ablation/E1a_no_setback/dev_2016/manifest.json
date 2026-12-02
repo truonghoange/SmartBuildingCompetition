@@ -1,0 +1,11 @@
+{
+  "name": "E1a_no_setback",
+  "source": "chien_rule_pid.py:NoSetbackPID sha256=6445a4ab627f235a",
+  "params": {},
+  "split": "dev",
+  "steps": 2016,
+  "scenarios": [
+    "building_train_1/singapore_8"
+  ],
+  "started": "2026-11-30T09:39:13"
+}

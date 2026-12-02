@@ -1,0 +1,98 @@
+{
+  "experiment": "E1a",
+  "split": "Dev",
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "files_per_run": [
+    "summary.json",
+    "reward_components.csv",
+    "timeseries.csv",
+    "ahu_log.csv"
+  ],
+  "runs": [
+    {
+      "scenario": "building_train_1/singapore_8",
+      "policy": "pid_water",
+      "total_steps": 2016,
+      "total_reward": -73.34149621709366,
+      "folder": "e1a_sensor_band/building_train_1/singapore_8/pid_water/"
+    },
+    {
+      "scenario": "building_train_1/singapore_8",
+      "policy": "pid_sensor_band",
+      "total_steps": 2016,
+      "total_reward": -63.18144959717756,
+      "folder": "e1a_sensor_band/building_train_1/singapore_8/pid_sensor_band/"
+    },
+    {
+      "scenario": "building_train_1/singapore_8",
+      "policy": "pid_sensor_band_worst_zone",
+      "total_steps": 2016,
+      "total_reward": -132.71691241191002,
+      "folder": "e1a_sensor_band/building_train_1/singapore_8/pid_sensor_band_worst_zone/"
+    },
+    {
+      "scenario": "building_train_1/singapore_8",
+      "policy": "pid_worst_zone",
+      "total_steps": 2016,
+      "total_reward": -85.80403984658187,
+      "folder": "e1a_sensor_band/building_train_1/singapore_8/pid_worst_zone/"
+    },
+    {
+      "scenario": "building_train_1/singapore_8",
+      "policy": "pid_no_setback",
+      "total_steps": 2016,
+      "total_reward": -59.439353066991316,
+      "folder": "e1a_sensor_band/building_train_1/singapore_8/pid_no_setback/"
+    },
+    {
+      "scenario": "building_train_1/singapore_8",
+      "policy": "pid_no_setback_worst_zone",
+      "total_steps": 2016,
+      "total_reward": -52.237572734535206,
+      "folder": "e1a_sensor_band/building_train_1/singapore_8/pid_no_setback_worst_zone/"
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "policy": "pid_water",
+      "total_steps": 2016,
+      "total_reward": -46.72427697095554,
+      "folder": "e1a_sensor_band/building_train_2/singapore_1/pid_water/"
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "policy": "pid_worst_zone",
+      "total_steps": 2016,
+      "total_reward": -46.33507605124032,
+      "folder": "e1a_sensor_band/building_train_2/singapore_1/pid_worst_zone/"
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "policy": "pid_no_setback",
+      "total_steps": 2016,
+      "total_reward": -45.92252160378848,
+      "folder": "e1a_sensor_band/building_train_2/singapore_1/pid_no_setback/"
+    },
+    {
+      "scenario": "building_train_2/singapore_1",
+      "policy": "pid_no_setback_worst_zone",
+      "total_steps": 2016,
+      "total_reward": -47.77375555598701,
+      "folder": "e1a_sensor_band/building_train_2/singapore_1/pid_no_setback_worst_zone/"
+    },
+    {
+      "scenario": "building_train_2/phoenix_6",
+      "policy": "pid_water",
+      "total_steps": 2016,
+      "total_reward": -186.6504259480862,
+      "folder": "e1a_sensor_band/building_train_2/phoenix_6/pid_water/"
+    },
+    {
+      "scenario": "building_train_2/phoenix_6",
+      "policy": "pid_sensor_band",
+      "total_steps": 2016,
+      "total_reward": -186.70546528209525,
+      "folder": "e1a_sensor_band/building_train_2/phoenix_6/pid_sensor_band/"
+    }
+  ],
+  "scope_note": "Fairbanks pressure cap (separate experiment) is not in this archive."
+}

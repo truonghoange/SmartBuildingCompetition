@@ -1,0 +1,4 @@
+scenario,chien_total_reward,chau_total_reward_prefix,reward_abs_diff,zone_temp_max_diff_k(sorted),setpoint_same_all_zones
+building_train_1/singapore_8,-73.3414962170936,-73.3414962170936,0.0,1.5258572318543884e-05,True
+building_train_2/singapore_1,-46.72427697095547,-46.72427697095547,0.0,1.5258736596024391e-05,True
+building_train_2/phoenix_6,-186.65042594808617,-186.65042594808617,0.0,1.5258776386417594e-05,True

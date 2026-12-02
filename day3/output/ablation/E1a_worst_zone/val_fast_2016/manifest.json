@@ -1,0 +1,15 @@
+{
+  "name": "E1a_worst_zone",
+  "source": "chien_rule_pid.py:WorstZonePID sha256=6445a4ab627f235a",
+  "params": {},
+  "split": "val_fast",
+  "steps": 2016,
+  "scenarios": [
+    "building_train_7/denver_5",
+    "building_train_7/atlanta_8",
+    "building_train_8/fairbanks_8",
+    "building_train_8/phoenix_4",
+    "building_train_8/singapore_7"
+  ],
+  "started": "2026-11-30T09:46:38"
+}

@@ -1,0 +1,20 @@
+{
+  "default_score": -475.02044,
+  "best_score": -345.9049873590993,
+  "best_trial": 3,
+  "completed_trials": 5,
+  "steps_per_scenario": 2016,
+  "best_params": {
+    "REHEAT_FULL_K": 1.325320294340452,
+    "RESET_DEADBAND_K": 0.6780602616231216,
+    "RESET_FULL_K": 3.6237821581611893,
+    "RESET_INTEGRAL_GAIN": 0.08638900372842316,
+    "RESET_INTEGRAL_DECAY": 0.8933931418895082
+  },
+  "returns_by_scenario": {
+    "building_train_1/fairbanks_1": -493.07558893592795,
+    "building_train_2/phoenix_6": -198.7343857822707
+  },
+  "provenance": "Reconstructed from Chien's recorded Kaggle Optuna log and 2016-step baseline output.",
+  "status": "Pilot only. These parameters were not used for E1a or the later E1d candidate."
+}
