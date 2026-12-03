@@ -1,0 +1,17 @@
+{
+  "name": "selftest_ext",
+  "source": "selftest_ext_policy.py:SelfTestPIDWater sha256=c7982d04c57095fb",
+  "params": {
+    "dummy": 1
+  },
+  "split": "val_fast",
+  "steps": 2016,
+  "scenarios": [
+    "building_train_7/denver_5",
+    "building_train_7/atlanta_8",
+    "building_train_8/fairbanks_8",
+    "building_train_8/phoenix_4",
+    "building_train_8/singapore_7"
+  ],
+  "started": "2026-11-30T03:30:24"
+}
