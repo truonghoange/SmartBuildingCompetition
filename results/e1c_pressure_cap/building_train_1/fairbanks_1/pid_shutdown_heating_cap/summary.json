@@ -1,0 +1,19 @@
+{
+  "policy": "pid_shutdown_heating_cap",
+  "total_reward": -662.2154327620519,
+  "total_steps": 4032,
+  "avg_reward": -0.16423993868106446,
+  "avg_occupancy": 13.672123015873016,
+  "avg_zone_temp": 287.8120459949642,
+  "productivity_weight": 0.6,
+  "energy_weight": 0.2,
+  "carbon_weight": 0.2,
+  "total_normalized_productivity_regret": -439.5745771341026,
+  "total_normalized_energy_cost": 658.8619422130287,
+  "total_normalized_carbon_emission": 1333.4914920949668,
+  "seconds_per_step": 0.04960684235843401,
+  "n_discrete_action": 5,
+  "n_continuous_action": 92,
+  "num_zone_temp_features": 39,
+  "num_ahus": 4
+}

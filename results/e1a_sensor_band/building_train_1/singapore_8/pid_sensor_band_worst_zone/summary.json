@@ -1,0 +1,19 @@
+{
+  "policy": "pid_sensor_band_worst_zone",
+  "total_reward": -132.71691241191002,
+  "total_steps": 2016,
+  "avg_reward": -0.06583180179162203,
+  "avg_occupancy": 15.634424603174603,
+  "avg_zone_temp": 296.8357221340424,
+  "productivity_weight": 0.6,
+  "energy_weight": 0.2,
+  "carbon_weight": 0.2,
+  "total_normalized_productivity_regret": -124.19553296075173,
+  "total_normalized_energy_cost": 208.69363131315913,
+  "total_normalized_carbon_emission": 82.30433243705193,
+  "seconds_per_step": 0.05203132627029267,
+  "n_discrete_action": 5,
+  "n_continuous_action": 92,
+  "num_zone_temp_features": 39,
+  "num_ahus": 4
+}

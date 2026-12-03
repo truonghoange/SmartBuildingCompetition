@@ -1,0 +1,35 @@
+{
+  "steps_per_scenario": 2016,
+  "policies": {
+    "pid_water": {
+      "scores_by_scenario": {
+        "building_train_1/fairbanks_1": 0.3786658999264517,
+        "building_train_2/phoenix_6": 0.09258453668059831,
+        "building_train_1/singapore_8": 0.036379710425145664,
+        "building_train_2/denver_8": 0.0475849228256502,
+        "building_train_1/atlanta_2": 0.019494469138108466
+      },
+      "mean_score": 0.11494190779919086
+    },
+    "pid_no_setback_margin_03": {
+      "scores_by_scenario": {
+        "building_train_1/fairbanks_1": 0.459295609330559,
+        "building_train_2/phoenix_6": 0.07788165752889842,
+        "building_train_1/singapore_8": 0.023193368123718264,
+        "building_train_2/denver_8": 0.04289623060202079,
+        "building_train_1/atlanta_2": 0.014438391446607591
+      },
+      "mean_score": 0.12354105140636082
+    },
+    "pid_shutdown_heating_cap": {
+      "scores_by_scenario": {
+        "building_train_1/fairbanks_1": 0.14068564094018907,
+        "building_train_2/phoenix_6": 0.15155883211714571,
+        "building_train_1/singapore_8": 0.05403266873939188,
+        "building_train_2/denver_8": 0.04481305789325988,
+        "building_train_1/atlanta_2": 0.019506628009634052
+      },
+      "mean_score": 0.08211936553992412
+    }
+  }
+}

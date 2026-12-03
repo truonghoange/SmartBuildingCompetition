@@ -1,0 +1,66 @@
+{
+  "experiment": "E1a Day 3",
+  "split": "Dev",
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "steps_per_scenario": 2016,
+  "source_policy": "team_hvac/controllers/rule_pid.py",
+  "runner_snapshot_scenario": "building_train_2/singapore_1",
+  "runner_working_directory": "starter-kit",
+  "notes": [
+    "E1a uses starter-kit PID defaults. The optional pilot parameters are stored separately.",
+    "eco_setback=false uses the daytime comfort band in the controller at all hours.",
+    "The same simulator reward and scenario settings are used for all variants."
+  ],
+  "starter_kit_pid_defaults": {
+    "kp": 0.5,
+    "ki": 0.02,
+    "kd": 0.1,
+    "integral_limit": 10.0,
+    "zone_damper_full_k": 2.0,
+    "REHEAT_FULL_K": 2.0,
+    "RESET_FULL_K": 4.0,
+    "RESET_DEADBAND_K": 0.25,
+    "RESET_INTEGRAL_GAIN": 0.0,
+    "RESET_INTEGRAL_DECAY": 0.99,
+    "RESET_EFFORT_WEIGHT": 1.0,
+    "RESET_EFFORT_QUANTILE": 0.25
+  },
+  "policies": {
+    "pid_water": {
+      "class_name": "smart_buildings.baselines.pid_plus.PIDWaterResetPolicy",
+      "USE_SENSOR_BAND": false,
+      "USE_WORST_ZONE": false,
+      "eco_setback": true
+    },
+    "pid_sensor_band": {
+      "class_name": "SensorBandPID",
+      "USE_SENSOR_BAND": true,
+      "USE_WORST_ZONE": false,
+      "eco_setback": true
+    },
+    "pid_sensor_band_worst_zone": {
+      "class_name": "SensorBandWorstZonePID",
+      "USE_SENSOR_BAND": true,
+      "USE_WORST_ZONE": true,
+      "eco_setback": true
+    },
+    "pid_worst_zone": {
+      "class_name": "WorstZonePID",
+      "USE_SENSOR_BAND": false,
+      "USE_WORST_ZONE": true,
+      "eco_setback": true
+    },
+    "pid_no_setback": {
+      "class_name": "NoSetbackPID",
+      "USE_SENSOR_BAND": false,
+      "USE_WORST_ZONE": false,
+      "eco_setback": false
+    },
+    "pid_no_setback_worst_zone": {
+      "class_name": "NoSetbackWorstZonePID",
+      "USE_SENSOR_BAND": false,
+      "USE_WORST_ZONE": true,
+      "eco_setback": false
+    }
+  }
+}
