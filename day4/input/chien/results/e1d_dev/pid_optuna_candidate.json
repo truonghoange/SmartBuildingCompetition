@@ -1,0 +1,38 @@
+{
+  "experiment": "E1d",
+  "status": "dev_candidate_pending_validation",
+  "study_name": "e1d_heating_cap_dev_2016",
+  "source_database": "optuna_heating_cap_2016.db",
+  "base_policy": "pid_shutdown_heating_cap",
+  "policy_class": "controllers.day4_pid.ShutdownWithHeatingCapPID",
+  "split": "Dev",
+  "steps_per_scenario": 2016,
+  "objective": "mean of absolute mean rewards across scenarios (lower is better)",
+  "completed_trials": 25,
+  "best_trial": 13,
+  "best_score": 0.06506380853476176,
+  "default_score": 0.08211936553992412,
+  "dev_score_reduction_pct": 20.76922647054601,
+  "best_params": {
+    "HEATING_PRESSURE_CAP": -0.18866869324253896,
+    "REHEAT_FULL_K": 2.518170770074425,
+    "RESET_FULL_K": 5.137859937978238,
+    "RESET_EFFORT_WEIGHT": 1.141404218946597,
+    "RESET_EFFORT_QUANTILE": 0.1701720567994071,
+    "zone_damper_full_k": 2.8213691646169115
+  },
+  "scores_by_scenario": {
+    "building_train_1/fairbanks_1": 0.11312725303304476,
+    "building_train_2/phoenix_6": 0.1110722806232742,
+    "building_train_1/singapore_8": 0.03495442852230524,
+    "building_train_2/denver_8": 0.04499287672878822,
+    "building_train_1/atlanta_2": 0.021172203766396374
+  },
+  "default_scores_by_scenario": {
+    "building_train_1/fairbanks_1": 0.14068564094018907,
+    "building_train_2/phoenix_6": 0.15155883211714571,
+    "building_train_1/singapore_8": 0.05403266873939188,
+    "building_train_2/denver_8": 0.04481305789325988,
+    "building_train_1/atlanta_2": 0.019506628009634052
+  }
+}
