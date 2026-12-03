@@ -1,0 +1,8 @@
+[
+ {"name": "d4_pid_water", "builtin": "pid_water", "split": "dev"},
+ {"name": "d4_chien_inner_margin", "file": "chien_day4_policies.py", "class": "InnerMarginPID", "split": "dev"},
+ {"name": "d4_chien_precond60", "file": "chien_day4_policies.py", "class": "Precondition60PID", "split": "dev"},
+ {"name": "d4_chien_shutdown", "file": "chien_day4_policies.py", "class": "ChienShutdown", "split": "dev"},
+ {"name": "d4_chien_heatcap", "file": "chien_day4_policies.py", "class": "ChienHeatCap", "split": "dev"},
+ {"name": "d4_chien_heatcap_opt", "file": "chien_day4_policies.py", "class": "ChienHeatCapOpt", "split": "dev"}
+]
