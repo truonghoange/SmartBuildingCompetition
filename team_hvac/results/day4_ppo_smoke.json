@@ -1,0 +1,104 @@
+{
+  "purpose": "Day 4 PPO smoke test",
+  "base_controller": "starter-kit pid_water",
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu",
+  "scenarios": {
+    "building_train_1/fairbanks_1": 39,
+    "building_train_2/phoenix_6": 85
+  },
+  "config": {
+    "updates": 4,
+    "rollout_steps": 128,
+    "seed": 42,
+    "delta_scale": 0.2,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "value_coef": 0.5,
+    "entropy_coef": 0.001,
+    "max_grad_norm": 0.5,
+    "epochs": 4,
+    "minibatch_size": 64
+  },
+  "elapsed_seconds": 95.95,
+  "updates": [
+    {
+      "pg_loss": -0.016073323786258698,
+      "v_loss": 0.00045277003664523363,
+      "entropy": 51.740726470947266,
+      "grad_norm": 7.958864733576775,
+      "param_delta_norm": 0.07541944086551666,
+      "clip_fraction": 0.23046875,
+      "approx_kl": 0.01406598649919033,
+      "update": 1,
+      "simulator_steps": 256,
+      "official_step_reward": -0.0009333737543784082,
+      "train_reward": -0.0009333737543784082,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": 0.0,
+        "building_train_2/phoenix_6": -0.0018667475087568164
+      },
+      "saturation_masked_frac": 0.4781691028225806,
+      "effective_action_diff": 0.028479584680509665
+    },
+    {
+      "pg_loss": -0.0085962675511837,
+      "v_loss": 0.001483434229157865,
+      "entropy": 51.729068756103516,
+      "grad_norm": 7.9036368280649185,
+      "param_delta_norm": 0.07780366390943527,
+      "clip_fraction": 0.1015625,
+      "approx_kl": 0.00791188981384039,
+      "update": 2,
+      "simulator_steps": 512,
+      "official_step_reward": -0.0035290014930069447,
+      "train_reward": -0.0035290014930069447,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": 0.0,
+        "building_train_2/phoenix_6": -0.007058002986013889
+      },
+      "saturation_masked_frac": 0.4153855846774194,
+      "effective_action_diff": 0.031750404816721714
+    },
+    {
+      "pg_loss": -0.012911280617117882,
+      "v_loss": 4.188897132873535,
+      "entropy": 51.75284194946289,
+      "grad_norm": 12.010329186916351,
+      "param_delta_norm": 0.3376880884170532,
+      "clip_fraction": 0.06640625,
+      "approx_kl": 0.005687757395207882,
+      "update": 3,
+      "simulator_steps": 768,
+      "official_step_reward": -0.14153118431568146,
+      "train_reward": -0.14153118431568146,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.09927616268396378,
+        "building_train_2/phoenix_6": -0.18378619849681854
+      },
+      "saturation_masked_frac": 0.34075730846774194,
+      "effective_action_diff": 0.035576800958463745
+    },
+    {
+      "pg_loss": -0.00872039794921875,
+      "v_loss": 2.1149044036865234,
+      "entropy": 51.894195556640625,
+      "grad_norm": 9.793529063463211,
+      "param_delta_norm": 0.29519712924957275,
+      "clip_fraction": 0.03125,
+      "approx_kl": 0.003469548188149929,
+      "update": 4,
+      "simulator_steps": 1024,
+      "official_step_reward": -0.07604046165943146,
+      "train_reward": -0.07604046165943146,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.024428144097328186,
+        "building_train_2/phoenix_6": -0.12765276432037354
+      },
+      "saturation_masked_frac": 0.3777406754032258,
+      "effective_action_diff": 0.033479099004198945
+    }
+  ]
+}

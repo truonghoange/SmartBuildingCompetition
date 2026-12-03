@@ -1,0 +1,446 @@
+{
+  "controller": "starter-kit pid_water",
+  "config": {
+    "updates": 20,
+    "rollout_steps": 64,
+    "seed": 42,
+    "delta_scale": 0.2,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "value_coef": 0.5,
+    "entropy_coef": 0.001,
+    "max_grad_norm": 0.5,
+    "epochs": 4,
+    "minibatch_size": 64,
+    "log_ratio_reduction": "mean"
+  },
+  "scenarios": {
+    "building_train_1/fairbanks_1": 39,
+    "building_train_2/phoenix_6": 85
+  },
+  "elapsed_seconds": 424.15,
+  "updates": [
+    {
+      "pg_loss": -0.0006617363542318344,
+      "v_loss": 0.000820985296741128,
+      "entropy": 52.24384307861328,
+      "grad_norm": 0.13916958682239056,
+      "param_delta_norm": 0.0220323633402586,
+      "clip_fraction": 0.0,
+      "approx_kl": 1.2794627764378674e-05,
+      "joint_clip_fraction": 0.65625,
+      "joint_approx_kl": 0.18172469161905327,
+      "update": 1,
+      "simulator_steps": 128,
+      "official_step_reward": 0.0,
+      "train_reward": 0.0,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": 0.0,
+        "building_train_2/phoenix_6": 0.0
+      },
+      "saturation_masked_frac": 0.49193548387096775,
+      "effective_action_diff": 0.027663452565790184
+    },
+    {
+      "pg_loss": -0.0004214746877551079,
+      "v_loss": 0.0026115772780030966,
+      "entropy": 52.541500091552734,
+      "grad_norm": 0.1757716592401266,
+      "param_delta_norm": 0.06639333069324493,
+      "clip_fraction": 0.0,
+      "approx_kl": 1.370815880363807e-05,
+      "joint_clip_fraction": 0.734375,
+      "joint_approx_kl": 0.1886942538701574,
+      "update": 2,
+      "simulator_steps": 256,
+      "official_step_reward": -0.0019341025035828352,
+      "train_reward": -0.0019341025035828352,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": 0.0,
+        "building_train_2/phoenix_6": -0.0038682050071656704
+      },
+      "saturation_masked_frac": 0.44342237903225806,
+      "effective_action_diff": 0.030987616628408432
+    },
+    {
+      "pg_loss": -0.0005136961117386818,
+      "v_loss": 0.002910663839429617,
+      "entropy": 52.84050750732422,
+      "grad_norm": 0.18261446710675955,
+      "param_delta_norm": 0.07995124906301498,
+      "clip_fraction": 0.0,
+      "approx_kl": 5.40342261956539e-06,
+      "joint_clip_fraction": 0.578125,
+      "joint_approx_kl": 0.09567808814062784,
+      "update": 3,
+      "simulator_steps": 384,
+      "official_step_reward": -0.003834748174995184,
+      "train_reward": -0.003834748174995184,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": 0.0,
+        "building_train_2/phoenix_6": -0.007669496349990368
+      },
+      "saturation_masked_frac": 0.4041078629032258,
+      "effective_action_diff": 0.03329996632472161
+    },
+    {
+      "pg_loss": 1.934356987476349e-06,
+      "v_loss": 0.002089831978082657,
+      "entropy": 53.137996673583984,
+      "grad_norm": 0.152106499299407,
+      "param_delta_norm": 0.06526550650596619,
+      "clip_fraction": 0.0,
+      "approx_kl": 1.8628801399245276e-06,
+      "joint_clip_fraction": 0.34375,
+      "joint_approx_kl": 0.03364418107545427,
+      "update": 4,
+      "simulator_steps": 512,
+      "official_step_reward": -0.003241346450522542,
+      "train_reward": -0.003241346450522542,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": 0.0,
+        "building_train_2/phoenix_6": -0.006482692901045084
+      },
+      "saturation_masked_frac": 0.37399193548387094,
+      "effective_action_diff": 0.03509283050774566
+    },
+    {
+      "pg_loss": -0.00031466223299503326,
+      "v_loss": 2.505093812942505,
+      "entropy": 53.35150909423828,
+      "grad_norm": 4.936278223991394,
+      "param_delta_norm": 0.13279730081558228,
+      "clip_fraction": 0.0,
+      "approx_kl": 1.5537500530626858e-06,
+      "joint_clip_fraction": 0.1640625,
+      "joint_approx_kl": 0.011958606499847278,
+      "update": 5,
+      "simulator_steps": 640,
+      "official_step_reward": -0.10292456299066544,
+      "train_reward": -0.10292456299066544,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.10309495031833649,
+        "building_train_2/phoenix_6": -0.10275419801473618
+      },
+      "saturation_masked_frac": 0.3451990927419355,
+      "effective_action_diff": 0.03625719320599831
+    },
+    {
+      "pg_loss": -0.00010123196989297867,
+      "v_loss": 3.1156508922576904,
+      "entropy": 53.47303009033203,
+      "grad_norm": 5.759061694145203,
+      "param_delta_norm": 0.19220806658267975,
+      "clip_fraction": 0.0,
+      "approx_kl": 4.7177826445476967e-07,
+      "joint_clip_fraction": 0.0625,
+      "joint_approx_kl": 0.005989917801593328,
+      "update": 6,
+      "simulator_steps": 768,
+      "official_step_reward": -0.151016965508461,
+      "train_reward": -0.151016965508461,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.09416600316762924,
+        "building_train_2/phoenix_6": -0.20786789059638977
+      },
+      "saturation_masked_frac": 0.3133190524193548,
+      "effective_action_diff": 0.038042719671202284
+    },
+    {
+      "pg_loss": -0.00030300114303827286,
+      "v_loss": 2.6334853172302246,
+      "entropy": 53.55093002319336,
+      "grad_norm": 4.628191441297531,
+      "param_delta_norm": 0.19987013936042786,
+      "clip_fraction": 0.0,
+      "approx_kl": 3.1487943488173187e-06,
+      "joint_clip_fraction": 0.453125,
+      "joint_approx_kl": 0.03944923164809222,
+      "update": 7,
+      "simulator_steps": 896,
+      "official_step_reward": -0.12789691984653473,
+      "train_reward": -0.12789691984653473,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.04917478561401367,
+        "building_train_2/phoenix_6": -0.20661906898021698
+      },
+      "saturation_masked_frac": 0.3297001008064516,
+      "effective_action_diff": 0.03700841433038154
+    },
+    {
+      "pg_loss": -0.0009363777935504913,
+      "v_loss": 0.05138806626200676,
+      "entropy": 53.685997009277344,
+      "grad_norm": 0.7584030777215958,
+      "param_delta_norm": 0.07279494404792786,
+      "clip_fraction": 0.0,
+      "approx_kl": 1.7324837244814262e-05,
+      "joint_clip_fraction": 0.71875,
+      "joint_approx_kl": 0.3128155340062355,
+      "update": 8,
+      "simulator_steps": 1024,
+      "official_step_reward": -0.0028071983251720667,
+      "train_reward": -0.0028071983251720667,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": 0.0,
+        "building_train_2/phoenix_6": -0.005614396650344133
+      },
+      "saturation_masked_frac": 0.3973034274193548,
+      "effective_action_diff": 0.03416733284510912
+    },
+    {
+      "pg_loss": -0.002001948654651642,
+      "v_loss": 0.009588882327079773,
+      "entropy": 53.913055419921875,
+      "grad_norm": 0.20218783803284168,
+      "param_delta_norm": 0.030131813138723373,
+      "clip_fraction": 0.0,
+      "approx_kl": 3.3190761314472184e-05,
+      "joint_clip_fraction": 0.828125,
+      "joint_approx_kl": 0.4214760735307739,
+      "update": 9,
+      "simulator_steps": 1152,
+      "official_step_reward": -0.008469821885228157,
+      "train_reward": -0.008469821885228157,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.007698364555835724,
+        "building_train_2/phoenix_6": -0.00924127921462059
+      },
+      "saturation_masked_frac": 0.38470262096774194,
+      "effective_action_diff": 0.034011063496431994
+    },
+    {
+      "pg_loss": -0.0010016150772571564,
+      "v_loss": 29.01664924621582,
+      "entropy": 54.090999603271484,
+      "grad_norm": 18.394023656845093,
+      "param_delta_norm": 0.08487628400325775,
+      "clip_fraction": 0.0,
+      "approx_kl": 4.265600728103891e-05,
+      "joint_clip_fraction": 0.828125,
+      "joint_approx_kl": 0.3999297364972653,
+      "update": 10,
+      "simulator_steps": 1280,
+      "official_step_reward": -0.39550134539604187,
+      "train_reward": -0.39550134539604187,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.5677507519721985,
+        "building_train_2/phoenix_6": -0.22325178980827332
+      },
+      "saturation_masked_frac": 0.38111139112903225,
+      "effective_action_diff": 0.03406080943832715
+    },
+    {
+      "pg_loss": -0.0010581091046333313,
+      "v_loss": 35.49891662597656,
+      "entropy": 54.17847442626953,
+      "grad_norm": 21.062192678451538,
+      "param_delta_norm": 0.14775048196315765,
+      "clip_fraction": 0.0,
+      "approx_kl": 1.8006470781983808e-05,
+      "joint_clip_fraction": 0.765625,
+      "joint_approx_kl": 0.18280177793594168,
+      "update": 11,
+      "simulator_steps": 1408,
+      "official_step_reward": -0.4286342263221741,
+      "train_reward": -0.4286342263221741,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.6289686560630798,
+        "building_train_2/phoenix_6": -0.22829987108707428
+      },
+      "saturation_masked_frac": 0.3805443548387097,
+      "effective_action_diff": 0.034556714134410985
+    },
+    {
+      "pg_loss": -4.1035935282707214e-05,
+      "v_loss": 7.2089385986328125,
+      "entropy": 54.23550033569336,
+      "grad_norm": 5.697275161743164,
+      "param_delta_norm": 0.1671934872865677,
+      "clip_fraction": 0.0,
+      "approx_kl": 6.0265119827818125e-06,
+      "joint_clip_fraction": 0.5859375,
+      "joint_approx_kl": 0.05966266511161458,
+      "update": 12,
+      "simulator_steps": 1536,
+      "official_step_reward": -0.1843893826007843,
+      "train_reward": -0.1843893826007843,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.27179160714149475,
+        "building_train_2/phoenix_6": -0.09698716551065445
+      },
+      "saturation_masked_frac": 0.35748487903225806,
+      "effective_action_diff": 0.03770211147474906
+    },
+    {
+      "pg_loss": -0.00010970141738653183,
+      "v_loss": 0.5097682476043701,
+      "entropy": 54.303531646728516,
+      "grad_norm": 2.3239538222551346,
+      "param_delta_norm": 0.17875629663467407,
+      "clip_fraction": 0.0,
+      "approx_kl": 5.358832822821569e-06,
+      "joint_clip_fraction": 0.421875,
+      "joint_approx_kl": 0.03825413835213928,
+      "update": 13,
+      "simulator_steps": 1664,
+      "official_step_reward": -0.05617916211485863,
+      "train_reward": -0.05617916211485863,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.10449665784835815,
+        "building_train_2/phoenix_6": -0.007861655205488205
+      },
+      "saturation_masked_frac": 0.3382686491935484,
+      "effective_action_diff": 0.03958849646451493
+    },
+    {
+      "pg_loss": -7.451977580785751e-06,
+      "v_loss": 36.429195404052734,
+      "entropy": 54.36193084716797,
+      "grad_norm": 22.76916813850403,
+      "param_delta_norm": 0.17941714823246002,
+      "clip_fraction": 0.0,
+      "approx_kl": 4.10243865189841e-06,
+      "joint_clip_fraction": 0.4296875,
+      "joint_approx_kl": 0.03537194794394251,
+      "update": 14,
+      "simulator_steps": 1792,
+      "official_step_reward": -0.34077757596969604,
+      "train_reward": -0.34077757596969604,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.5764034986495972,
+        "building_train_2/phoenix_6": -0.10515156388282776
+      },
+      "saturation_masked_frac": 0.38186743951612906,
+      "effective_action_diff": 0.03645537708390264
+    },
+    {
+      "pg_loss": 7.255375385284424e-05,
+      "v_loss": 47.47899627685547,
+      "entropy": 54.393798828125,
+      "grad_norm": 30.129973649978638,
+      "param_delta_norm": 0.1545945107936859,
+      "clip_fraction": 0.0,
+      "approx_kl": 1.5509967852267437e-06,
+      "joint_clip_fraction": 0.2578125,
+      "joint_approx_kl": 0.015901674832575104,
+      "update": 15,
+      "simulator_steps": 1920,
+      "official_step_reward": -0.5020869970321655,
+      "train_reward": -0.5020869970321655,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.7635655999183655,
+        "building_train_2/phoenix_6": -0.24060852825641632
+      },
+      "saturation_masked_frac": 0.4048009072580645,
+      "effective_action_diff": 0.03385711668599998
+    },
+    {
+      "pg_loss": -5.724560469388962e-05,
+      "v_loss": 45.3018684387207,
+      "entropy": 54.413307189941406,
+      "grad_norm": 29.009376049041748,
+      "param_delta_norm": 0.13910678029060364,
+      "clip_fraction": 0.0,
+      "approx_kl": 6.118518740549916e-07,
+      "joint_clip_fraction": 0.1328125,
+      "joint_approx_kl": 0.00980027701035973,
+      "update": 16,
+      "simulator_steps": 2048,
+      "official_step_reward": -0.47279638051986694,
+      "train_reward": -0.47279638051986694,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.72755366563797,
+        "building_train_2/phoenix_6": -0.2180391401052475
+      },
+      "saturation_masked_frac": 0.39213709677419356,
+      "effective_action_diff": 0.035098748326662085
+    },
+    {
+      "pg_loss": -0.004158862866461277,
+      "v_loss": 0.4444967210292816,
+      "entropy": 54.483680725097656,
+      "grad_norm": 1.7780239433050156,
+      "param_delta_norm": 0.1398916393518448,
+      "clip_fraction": 0.0,
+      "approx_kl": 0.00010294682579115033,
+      "joint_clip_fraction": 0.890625,
+      "joint_approx_kl": 0.7326993107358499,
+      "update": 17,
+      "simulator_steps": 2176,
+      "official_step_reward": -0.04983372241258621,
+      "train_reward": -0.04983372241258621,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.09493348747491837,
+        "building_train_2/phoenix_6": -0.00473396060988307
+      },
+      "saturation_masked_frac": 0.3419228830645161,
+      "effective_action_diff": 0.040433318684658694
+    },
+    {
+      "pg_loss": -0.005456410814076662,
+      "v_loss": 4.043764114379883,
+      "entropy": 54.56722640991211,
+      "grad_norm": 8.39304369688034,
+      "param_delta_norm": 0.1519550085067749,
+      "clip_fraction": 0.0,
+      "approx_kl": 0.0002495225053280592,
+      "joint_clip_fraction": 0.953125,
+      "joint_approx_kl": 1.8508568786403297,
+      "update": 18,
+      "simulator_steps": 2304,
+      "official_step_reward": -0.13914257287979126,
+      "train_reward": -0.13914257287979126,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.26964429020881653,
+        "building_train_2/phoenix_6": -0.008640864863991737
+      },
+      "saturation_masked_frac": 0.3269909274193548,
+      "effective_action_diff": 0.042473970919907574
+    },
+    {
+      "pg_loss": -0.0017222575843334198,
+      "v_loss": 80.69950103759766,
+      "entropy": 54.61331558227539,
+      "grad_norm": 43.60598850250244,
+      "param_delta_norm": 0.12740516662597656,
+      "clip_fraction": 0.0,
+      "approx_kl": 8.606359915575013e-05,
+      "joint_clip_fraction": 0.90625,
+      "joint_approx_kl": 0.8193272821278086,
+      "update": 19,
+      "simulator_steps": 2432,
+      "official_step_reward": -0.6213417649269104,
+      "train_reward": -0.6213417649269104,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -1.0002542734146118,
+        "building_train_2/phoenix_6": -0.24242937564849854
+      },
+      "saturation_masked_frac": 0.4466355846774194,
+      "effective_action_diff": 0.03494587223300891
+    },
+    {
+      "pg_loss": -0.0009649749845266342,
+      "v_loss": 69.39849090576172,
+      "entropy": 54.637332916259766,
+      "grad_norm": 42.68721342086792,
+      "param_delta_norm": 0.11020646244287491,
+      "clip_fraction": 0.0,
+      "approx_kl": 2.299198786204215e-05,
+      "joint_clip_fraction": 0.7890625,
+      "joint_approx_kl": 0.2410599745440683,
+      "update": 20,
+      "simulator_steps": 2560,
+      "official_step_reward": -0.6008126735687256,
+      "train_reward": -0.6008126735687256,
+      "scenario_mean_reward": {
+        "building_train_1/fairbanks_1": -0.913249135017395,
+        "building_train_2/phoenix_6": -0.28837621212005615
+      },
+      "saturation_masked_frac": 0.4627016129032258,
+      "effective_action_diff": 0.03490942848786231
+    }
+  ]
+}

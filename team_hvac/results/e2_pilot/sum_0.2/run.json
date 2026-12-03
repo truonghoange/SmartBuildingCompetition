@@ -1,0 +1,35 @@
+{
+  "pid_params": {
+    "HEATING_PRESSURE_CAP": -0.18866869324253896,
+    "REHEAT_FULL_K": 2.518170770074425,
+    "RESET_FULL_K": 5.137859937978238,
+    "RESET_EFFORT_WEIGHT": 1.141404218946597,
+    "RESET_EFFORT_QUANTILE": 0.1701720567994071,
+    "zone_damper_full_k": 2.8213691646169115
+  },
+  "seed": 42,
+  "delta_scale": 0.2,
+  "config": {
+    "updates": 2,
+    "rollout_steps": 16,
+    "seed": 42,
+    "delta_scale": 0.2,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "value_coef": 0.5,
+    "entropy_coef": 0.001,
+    "max_grad_norm": 0.5,
+    "epochs": 4,
+    "minibatch_size": 64,
+    "log_ratio_reduction": "sum"
+  },
+  "scenarios": [
+    "building_train_1/fairbanks_1",
+    "building_train_2/phoenix_6",
+    "building_train_1/singapore_8",
+    "building_train_2/atlanta_3",
+    "building_train_1/denver_7"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "verified_e2a_on_locked_pid",
+  "run": "team_hvac/results/day6/e2a_precondition60_provisional",
+  "updates": 120,
+  "simulator_steps": 38400,
+  "checkpoint_updates": [
+    0,
+    25,
+    50,
+    75,
+    100,
+    120
+  ],
+  "numpy_pytorch_max_error_by_checkpoint": {
+    "0": 0.0,
+    "25": 9.313225746154785e-09,
+    "50": 4.470348358154297e-08,
+    "75": 2.9802322387695312e-08,
+    "100": 2.9802322387695312e-08,
+    "120": 3.725290298461914e-08
+  },
+  "p5_mean": {
+    "param_delta_norm": 0.19965553547566137,
+    "clip_fraction": 0.2139843751404745,
+    "approx_kl": 0.01680524085337917,
+    "saturation_masked_frac": 0.3685492432491289,
+    "effective_action_diff": 0.03494050678251902
+  }
+}

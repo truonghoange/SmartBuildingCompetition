@@ -1,0 +1,81 @@
+{
+  "controller": "starter-kit pid_water",
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu",
+  "numpy_version": "2.2.6",
+  "seed": 42,
+  "steps_per_scenario": 432,
+  "split": "Dev (training scenarios)",
+  "first_rollout_diagnostics": {
+    "official_step_reward": {
+      "sum": 0.0,
+      "mean": 0.0
+    },
+    "saturation_masked_frac": {
+      "sum": 0.49193548387096775,
+      "mean": 0.49193548387096775
+    },
+    "effective_action_diff": {
+      "sum": 0.027663452565790184,
+      "mean": 0.027663452565790184
+    }
+  },
+  "score_is_lower_better": true,
+  "mean_scores": {
+    "pid_only": 0.05663994818974903,
+    "sum": 0.0622306692741606,
+    "mean": 0.0572334455158583
+  },
+  "numpy_parity_tolerance": 1e-06,
+  "results": {
+    "pid_only": {
+      "building_train_1/fairbanks_1": {
+        "steps": 432,
+        "total_reward": -15.22226435301127,
+        "mean_step_reward": -0.035236723039377936,
+        "lb_score": 0.035236723039377936,
+        "max_numpy_pytorch_abs_error": null
+      },
+      "building_train_2/phoenix_6": {
+        "steps": 432,
+        "total_reward": -33.71465088293189,
+        "mean_step_reward": -0.07804317334012012,
+        "lb_score": 0.07804317334012012,
+        "max_numpy_pytorch_abs_error": null
+      }
+    },
+    "sum": {
+      "building_train_1/fairbanks_1": {
+        "steps": 432,
+        "total_reward": -14.574837052408839,
+        "mean_step_reward": -0.03373804873242787,
+        "lb_score": 0.03373804873242787,
+        "max_numpy_pytorch_abs_error": 2.9802322387695312e-08
+      },
+      "building_train_2/phoenix_6": {
+        "steps": 432,
+        "total_reward": -39.192461200465914,
+        "mean_step_reward": -0.09072328981589332,
+        "lb_score": 0.09072328981589332,
+        "max_numpy_pytorch_abs_error": 2.60770320892334e-08
+      }
+    },
+    "mean": {
+      "building_train_1/fairbanks_1": {
+        "steps": 432,
+        "total_reward": -14.758561608206946,
+        "mean_step_reward": -0.034163337056034596,
+        "lb_score": 0.034163337056034596,
+        "max_numpy_pytorch_abs_error": 1.7881393432617188e-07
+      },
+      "building_train_2/phoenix_6": {
+        "steps": 432,
+        "total_reward": -34.69113531749463,
+        "mean_step_reward": -0.08030355397568201,
+        "lb_score": 0.08030355397568201,
+        "max_numpy_pytorch_abs_error": 2.086162567138672e-07
+      }
+    }
+  },
+  "elapsed_seconds": 1352.47
+}

@@ -1,0 +1,51 @@
+{
+  "status": "locked_with_authorized_g2_exception",
+  "pid_policy": "precondition60",
+  "controller": "team_hvac.controllers.rule_pid.Precondition60PID",
+  "pid_params": {},
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "controller_sha256_lf": {
+    "team_hvac/controllers/rule_pid.py": "1797994b80da03ac74184341b9948a3013e8e9818986cb42a30d6fc0ac0f1ec3",
+    "starter-kit/smart_buildings/baselines/pid.py": "c276046e85a147b8a1c3b02d5f609992eb2b2256b87fc27d3750ff802c14412e",
+    "starter-kit/smart_buildings/baselines/pid_plus.py": "74b551b3089ce8c149054805036bf28b41fa4e979eb42b87fb202c4f215e8881"
+  },
+  "validation": {
+    "source": "day5/output/val_full/val_full_8640_scenario.csv",
+    "source_sha256_lf": "f6063668e8acde74203a03e6d8a7088ded62480597c0cedd9d7ec5180cf7cf7e",
+    "scenarios": [
+      "building_train_7/atlanta_8",
+      "building_train_7/denver_5",
+      "building_train_7/fairbanks_7",
+      "building_train_7/phoenix_3",
+      "building_train_7/singapore_6",
+      "building_train_8/atlanta_1",
+      "building_train_8/denver_6",
+      "building_train_8/fairbanks_8",
+      "building_train_8/phoenix_4",
+      "building_train_8/singapore_7"
+    ],
+    "steps_per_scenario": 8640,
+    "pid_water_mean_score": 0.059071292291172244,
+    "pid_best_mean_score": 0.050382415892924914,
+    "improvement_pct": 14.70913545520286,
+    "worst_regression_pct": 1.7840261983648853,
+    "scenario_change_pct": {
+      "building_train_7/atlanta_8": 0.48347949727711725,
+      "building_train_7/denver_5": 0.946228540598204,
+      "building_train_7/fairbanks_7": 1.7840261983648853,
+      "building_train_7/phoenix_3": -0.3802013455801445,
+      "building_train_7/singapore_6": -23.521259859385026,
+      "building_train_8/atlanta_1": -0.9116763876508283,
+      "building_train_8/denver_6": -0.32698219702193,
+      "building_train_8/fairbanks_8": -4.294878735518049,
+      "building_train_8/phoenix_4": -26.733642610623566,
+      "building_train_8/singapore_7": -55.127861696127276
+    }
+  },
+  "g2_exception": {
+    "minimum_improvement_pct": 15.0,
+    "shortfall_percentage_points": 0.29086454479713986,
+    "maximum_regression_pct": 3.0,
+    "authorization": "Hoang authorized completion in the Day 6 chat."
+  }
+}

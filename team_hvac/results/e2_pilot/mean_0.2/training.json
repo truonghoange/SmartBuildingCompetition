@@ -1,0 +1,50 @@
+[
+  {
+    "pg_loss": -0.0016086578834801912,
+    "v_loss": 0.00013347384810913354,
+    "entropy": 48.364524841308594,
+    "grad_norm": 0.1608095383271575,
+    "param_delta_norm": 0.030446818098425865,
+    "clip_fraction": 0.0,
+    "approx_kl": 3.7721460103057325e-05,
+    "joint_clip_fraction": 0.824999988079071,
+    "joint_approx_kl": 0.3982152962963239,
+    "update": 1,
+    "simulator_steps": 80,
+    "official_step_reward": 0.0,
+    "train_reward": 0.0,
+    "scenario_mean_reward": {
+      "building_train_1/fairbanks_1": 0.0,
+      "building_train_2/phoenix_6": 0.0,
+      "building_train_1/singapore_8": 0.0,
+      "building_train_2/atlanta_3": 0.0,
+      "building_train_1/denver_7": 0.0
+    },
+    "saturation_masked_frac": 0.499455574912892,
+    "effective_action_diff": 0.02698508604634099
+  },
+  {
+    "pg_loss": -0.0012429117923602462,
+    "v_loss": 0.0003243953688070178,
+    "entropy": 48.63625717163086,
+    "grad_norm": 0.19214024301618338,
+    "param_delta_norm": 0.03240932524204254,
+    "clip_fraction": 0.0,
+    "approx_kl": 2.4803413907648064e-05,
+    "joint_clip_fraction": 0.800000011920929,
+    "joint_approx_kl": 0.2532101111706777,
+    "update": 2,
+    "simulator_steps": 160,
+    "official_step_reward": 0.0,
+    "train_reward": 0.0,
+    "scenario_mean_reward": {
+      "building_train_1/fairbanks_1": 0.0,
+      "building_train_2/phoenix_6": 0.0,
+      "building_train_1/singapore_8": 0.0,
+      "building_train_2/atlanta_3": 0.0,
+      "building_train_1/denver_7": 0.0
+    },
+    "saturation_masked_frac": 0.5032665505226481,
+    "effective_action_diff": 0.027298965118176432
+  }
+]

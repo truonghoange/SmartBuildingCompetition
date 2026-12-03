@@ -1,0 +1,16 @@
+{
+  "scenario": "building_train_7/denver_5",
+  "steps": 384,
+  "seed": 42,
+  "active_discrete_steps": 70,
+  "delta_scale": 0.0,
+  "exact_action_parity": true,
+  "pid_params": {
+    "HEATING_PRESSURE_CAP": -0.18866869324253896,
+    "REHEAT_FULL_K": 2.518170770074425,
+    "RESET_FULL_K": 5.137859937978238,
+    "RESET_EFFORT_WEIGHT": 1.141404218946597,
+    "RESET_EFFORT_QUANTILE": 0.1701720567994071,
+    "zone_damper_full_k": 2.8213691646169115
+  }
+}

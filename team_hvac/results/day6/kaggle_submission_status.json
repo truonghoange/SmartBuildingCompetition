@@ -1,0 +1,12 @@
+{
+  "competition": "neurips-2026-smart-buildings",
+  "notebook": "truonghoangeee/day-6-precondition60-pid",
+  "version": 2,
+  "submission_ref": 59304501,
+  "submitted_at_utc": "2026-12-03T13:40:44.880000Z",
+  "file_name": "submission.parquet",
+  "description": "Day 6 Submission 2 - locked Precondition60PID",
+  "status": "PENDING",
+  "public_score": null,
+  "source": "Kaggle CLI competitions submissions, checked on 2026-12-03 (Asia/Saigon)"
+}
