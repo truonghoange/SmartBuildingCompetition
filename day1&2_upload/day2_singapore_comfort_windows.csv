@@ -1,0 +1,4 @@
+scenario,time_window_sim,steps_per_policy,pid_comfort_loss,fixed_setpoint_comfort_loss,comfort_loss_reduction,pid_share_of_total_comfort_pct,fixed_share_of_total_comfort_pct,share_of_net_comfort_reduction_pct
+building_train_1/singapore_8,06:00-08:00,720,25.912932441,20.261905865,5.651026577,15.094044,14.471137,17.848797
+building_train_1/singapore_8,08:00-19:00,3960,145.763607459,119.754088627,26.009518832,84.905956,85.528863,82.151203
+building_train_1/singapore_8,19:00-06:00,3960,0.0,0.0,0.0,0.0,0.0,0.0

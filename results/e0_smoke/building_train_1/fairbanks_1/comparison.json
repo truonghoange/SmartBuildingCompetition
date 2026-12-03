@@ -1,0 +1,40 @@
+{
+  "pid_water": {
+    "policy": "pid_water",
+    "total_reward": -0.014595494139939547,
+    "total_steps": 288,
+    "avg_reward": -5.0678799097012314e-05,
+    "avg_occupancy": 0.0,
+    "avg_zone_temp": 291.99865928551804,
+    "productivity_weight": 0.6,
+    "energy_weight": 0.2,
+    "carbon_weight": 0.2,
+    "total_normalized_productivity_regret": 0.0,
+    "total_normalized_energy_cost": 0.04341351240873337,
+    "total_normalized_carbon_emission": 0.029563956195488572,
+    "seconds_per_step": 0.0385895934369829,
+    "n_discrete_action": 5,
+    "n_continuous_action": 92,
+    "num_zone_temp_features": 39,
+    "num_ahus": 4
+  },
+  "fixed_setpoint": {
+    "policy": "fixed_setpoint",
+    "total_reward": -7.858698227442801,
+    "total_steps": 288,
+    "avg_reward": -0.02728714662306528,
+    "avg_occupancy": 0.0,
+    "avg_zone_temp": 294.1865232609203,
+    "productivity_weight": 0.6,
+    "energy_weight": 0.2,
+    "carbon_weight": 0.2,
+    "total_normalized_productivity_regret": 0.0,
+    "total_normalized_energy_cost": 13.721230425871909,
+    "total_normalized_carbon_emission": 25.572260688990355,
+    "seconds_per_step": 0.03579614725377825,
+    "n_discrete_action": 5,
+    "n_continuous_action": 92,
+    "num_zone_temp_features": 39,
+    "num_ahus": 4
+  }
+}

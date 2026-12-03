@@ -1,0 +1,21 @@
+{
+  "pid_water": {
+    "policy": "pid_water",
+    "total_reward": -186.6504259480862,
+    "total_steps": 2016,
+    "avg_reward": -0.09258453668059831,
+    "avg_occupancy": 34.111111111111114,
+    "avg_zone_temp": 297.2422612985709,
+    "productivity_weight": 0.6,
+    "energy_weight": 0.2,
+    "carbon_weight": 0.2,
+    "total_normalized_productivity_regret": -187.65440407639835,
+    "total_normalized_energy_cost": 273.76094061962795,
+    "total_normalized_carbon_emission": 96.52797679464857,
+    "seconds_per_step": 0.07994430121921357,
+    "n_discrete_action": 10,
+    "n_continuous_action": 199,
+    "num_zone_temp_features": 85,
+    "num_ahus": 9
+  }
+}

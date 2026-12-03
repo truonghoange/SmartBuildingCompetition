@@ -1,0 +1,19 @@
+{
+  "policy": "fixed_setpoint",
+  "total_reward": -229.96448013597728,
+  "total_steps": 8640,
+  "avg_reward": -0.026616259274997372,
+  "avg_occupancy": 14.121527777777779,
+  "avg_zone_temp": 297.0513256485043,
+  "productivity_weight": 0.6,
+  "energy_weight": 0.2,
+  "carbon_weight": 0.2,
+  "total_normalized_productivity_regret": -233.35999081901718,
+  "total_normalized_energy_cost": 360.2759010272566,
+  "total_normalized_carbon_emission": 89.46652851003091,
+  "seconds_per_step": 0.04654170743845127,
+  "n_discrete_action": 5,
+  "n_continuous_action": 92,
+  "num_zone_temp_features": 39,
+  "num_ahus": 4
+}

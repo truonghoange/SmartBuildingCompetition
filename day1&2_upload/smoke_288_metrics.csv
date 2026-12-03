@@ -1,0 +1,3 @@
+﻿"building","weather","policy","steps","total_reward","score_per_step","comfort_loss","energy_loss","carbon_loss"
+"building_train_1","fairbanks_1","fixed_setpoint","288","-7.858698227442801","0.02728714662306528","0.00","2.7442460851743818","5.1144521377980710"
+"building_train_1","fairbanks_1","pid_water","288","-0.014595494139939547","5.06787990970123E-05","0.00","0.008682702481746674","0.0059127912390977144"
