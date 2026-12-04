@@ -39,10 +39,11 @@ def build_pid(metadata, action_spec, *, params, policy="heating_cap"):
     return controller
 
 
-def score_one(scenario, steps, seed, policy, params, actor_paths, scale):
+def score_one(scenario, steps, seed, policy, params, actor_paths, scale, *, include_baseline=True):
     scores = {}
     factory = partial(build_pid, policy=policy, params=params)
-    for update, path in [("pid_only", None), *actor_paths]:
+    paths = [("pid_only", None), *actor_paths] if include_baseline else actor_paths
+    for update, path in paths:
         actor = NumpyInferenceActor.load(path) if path else None
         with open_scenarios((scenario,), scale if actor else 0.0, factory) as envs:
             env = envs[scenario]

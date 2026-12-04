@@ -1,0 +1,64 @@
+{
+  "candidate": {
+    "kind": "e2c",
+    "actor_path": "team_hvac\\results\\day8\\e2c\\actor_0025.json",
+    "vav_scale": 0.2,
+    "ahu_scale": 0.15
+  },
+  "seed": 42,
+  "steps_per_scenario": 8640,
+  "scenarios": {
+    "building_train_7/atlanta_8": {
+      "score": 0.047633702026657766,
+      "steps": 8640,
+      "mean_actor_ms": 0.2630109027909047
+    },
+    "building_train_7/denver_5": {
+      "score": 0.03613326488505719,
+      "steps": 8640,
+      "mean_actor_ms": 0.26470840280084035
+    },
+    "building_train_7/fairbanks_7": {
+      "score": 0.0541847393896441,
+      "steps": 8640,
+      "mean_actor_ms": 0.26587994211905863
+    },
+    "building_train_7/phoenix_3": {
+      "score": 0.043243547429336546,
+      "steps": 8640,
+      "mean_actor_ms": 0.26468748843458173
+    },
+    "building_train_7/singapore_6": {
+      "score": 0.02843814972626375,
+      "steps": 8640,
+      "mean_actor_ms": 0.26762298614105223
+    },
+    "building_train_8/atlanta_1": {
+      "score": 0.02966897039403416,
+      "steps": 8640,
+      "mean_actor_ms": 0.23552343749652546
+    },
+    "building_train_8/denver_6": {
+      "score": 0.02034467605041157,
+      "steps": 8640,
+      "mean_actor_ms": 0.23299297453149848
+    },
+    "building_train_8/fairbanks_8": {
+      "score": 0.10152220375356491,
+      "steps": 8640,
+      "mean_actor_ms": 0.2352927314889173
+    },
+    "building_train_8/phoenix_4": {
+      "score": 0.11460665001421409,
+      "steps": 8640,
+      "mean_actor_ms": 0.23625581016917582
+    },
+    "building_train_8/singapore_7": {
+      "score": 0.026274049868051725,
+      "steps": 8640,
+      "mean_actor_ms": 0.23113271991835266
+    }
+  },
+  "mean_score": 0.05020499535372358,
+  "max_scenario_mean_actor_ms": 0.26762298614105223
+}

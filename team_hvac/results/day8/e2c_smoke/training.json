@@ -1,0 +1,23 @@
+[
+  {
+    "pg_loss": 0.009507253766059875,
+    "v_loss": 1.683651328086853,
+    "entropy": 46.007205963134766,
+    "grad_norm": 33.45663022994995,
+    "param_delta_norm": 0.07696013152599335,
+    "clip_fraction": 0.71875,
+    "approx_kl": 0.32373857498168945,
+    "joint_clip_fraction": 0.71875,
+    "joint_approx_kl": 0.32373856363575393,
+    "update": 1,
+    "simulator_steps": 32,
+    "official_step_reward": 0.0,
+    "train_reward": 0.0,
+    "scenario_mean_reward": {
+      "building_train_1/fairbanks_1": 0.0,
+      "building_train_2/phoenix_6": 0.0
+    },
+    "saturation_masked_frac": 0.48722627737226276,
+    "effective_action_diff": 0.027296871381954555
+  }
+]

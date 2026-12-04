@@ -1,0 +1,15 @@
+{
+  "id": "truonghoangeee/day-10-smart-buildings",
+  "title": "Day 10 Smart Buildings",
+  "code_file": "Submission_3_Val_Full_Winner.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "neurips-2026-smart-buildings"
+  ],
+  "kernel_sources": []
+}

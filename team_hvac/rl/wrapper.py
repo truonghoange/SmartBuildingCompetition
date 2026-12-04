@@ -66,7 +66,7 @@ class ResidualEnvWrapper(gym.Wrapper):
             raise ValueError(f"Expected a finite residual with shape {self.action_space.shape}")
 
         base_action = self.base_controller.get_action(self._raw_obs)
-        offsets = self.delta_scale * residual[self._available].astype(np.float64)
+        offsets = self._residual_offsets(residual)
         action = base_action
         attempted = int(np.count_nonzero(offsets))
         masked = 0
@@ -93,3 +93,6 @@ class ResidualEnvWrapper(gym.Wrapper):
             "total_abs_action_diff": total_action_diff,
         }}
         return features, reward, terminated, truncated, info
+
+    def _residual_offsets(self, residual):
+        return self.delta_scale * residual[self._available].astype(np.float64)

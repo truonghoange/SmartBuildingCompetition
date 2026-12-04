@@ -1,0 +1,14 @@
+{
+  "selected_on": "val_full",
+  "selection_rule": "lowest paired mean score, keep PID on a tie",
+  "selected": "e2a",
+  "best_residual": "e2a",
+  "mean_scores": {
+    "pid_best": 0.050382415892924914,
+    "e2a": 0.048648457768300166,
+    "e2c": 0.05020499535372358
+  },
+  "actor": "team_hvac\\results\\day6\\e2a_precondition60_provisional\\actor_0075.json",
+  "actor_sha256": "623a7ae60f1027b50e53eb504693cb30be358cd6f8f66fe6dcb70f739228464a",
+  "pid_lock_sha256": "bb381004ac91832707130b516bedab969142da677bd60ab1bc5eb49d69eef15b"
+}

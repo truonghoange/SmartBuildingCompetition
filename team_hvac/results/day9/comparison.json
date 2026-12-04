@@ -1,0 +1,216 @@
+{
+  "split": "val_full",
+  "steps_per_scenario": 8640,
+  "mean_scores": {
+    "pid_best": 0.050382415892924914,
+    "e2a": 0.048648457768300166,
+    "e2c": 0.05020499535372358
+  },
+  "pid_water_shipped_reference": 0.05554853156334577,
+  "scores_by_candidate": {
+    "pid_water": {
+      "building_train_7/atlanta_8": {
+        "score": 0.04825906784431174,
+        "steps": 8640
+      },
+      "building_train_7/denver_5": {
+        "score": 0.036085820374978275,
+        "steps": 8640
+      },
+      "building_train_7/fairbanks_7": {
+        "score": 0.053720867425979306,
+        "steps": 8640
+      },
+      "building_train_7/phoenix_3": {
+        "score": 0.04439369737565946,
+        "steps": 8640
+      },
+      "building_train_7/singapore_6": {
+        "score": 0.03108822897986356,
+        "steps": 8640
+      },
+      "building_train_8/atlanta_1": {
+        "score": 0.032452523461111264,
+        "steps": 8640
+      },
+      "building_train_8/denver_6": {
+        "score": 0.02016064486412027,
+        "steps": 8640
+      },
+      "building_train_8/fairbanks_8": {
+        "score": 0.07723180539193777,
+        "steps": 8640
+      },
+      "building_train_8/phoenix_4": {
+        "score": 0.15800778149330008,
+        "steps": 8640
+      },
+      "building_train_8/singapore_7": {
+        "score": 0.054084878422196,
+        "steps": 8640
+      }
+    },
+    "pid_best": {
+      "building_train_7/atlanta_8": {
+        "score": 0.047450140174596867,
+        "steps": 8640
+      },
+      "building_train_7/denver_5": {
+        "score": 0.03624158965327777,
+        "steps": 8640
+      },
+      "building_train_7/fairbanks_7": {
+        "score": 0.054319538882474365,
+        "steps": 8640
+      },
+      "building_train_7/phoenix_3": {
+        "score": 0.04299313931779786,
+        "steps": 8640
+      },
+      "building_train_7/singapore_6": {
+        "score": 0.026615299944515728,
+        "steps": 8640
+      },
+      "building_train_8/atlanta_1": {
+        "score": 0.029633648467560343,
+        "steps": 8640
+      },
+      "building_train_8/denver_6": {
+        "score": 0.02037921732123409,
+        "steps": 8640
+      },
+      "building_train_8/fairbanks_8": {
+        "score": 0.10663272031374449,
+        "steps": 8640
+      },
+      "building_train_8/phoenix_4": {
+        "score": 0.11175690407397741,
+        "steps": 8640
+      },
+      "building_train_8/singapore_7": {
+        "score": 0.02780196078007025,
+        "steps": 8640
+      }
+    },
+    "e2a": {
+      "building_train_7/atlanta_8": {
+        "score": 0.047895469606674027,
+        "steps": 8640
+      },
+      "building_train_7/denver_5": {
+        "score": 0.036580452040889014,
+        "steps": 8640
+      },
+      "building_train_7/fairbanks_7": {
+        "score": 0.05433887369669079,
+        "steps": 8640
+      },
+      "building_train_7/phoenix_3": {
+        "score": 0.043198024715787,
+        "steps": 8640
+      },
+      "building_train_7/singapore_6": {
+        "score": 0.026722674539836972,
+        "steps": 8640
+      },
+      "building_train_8/atlanta_1": {
+        "score": 0.02968498826032953,
+        "steps": 8640
+      },
+      "building_train_8/denver_6": {
+        "score": 0.020357505757615756,
+        "steps": 8640
+      },
+      "building_train_8/fairbanks_8": {
+        "score": 0.1025923423652852,
+        "steps": 8640
+      },
+      "building_train_8/phoenix_4": {
+        "score": 0.0990247022888205,
+        "steps": 8640
+      },
+      "building_train_8/singapore_7": {
+        "score": 0.0260895444110729,
+        "steps": 8640
+      }
+    },
+    "e2c": {
+      "building_train_7/atlanta_8": {
+        "score": 0.047633702026657766,
+        "steps": 8640,
+        "mean_actor_ms": 0.2630109027909047
+      },
+      "building_train_7/denver_5": {
+        "score": 0.03613326488505719,
+        "steps": 8640,
+        "mean_actor_ms": 0.26470840280084035
+      },
+      "building_train_7/fairbanks_7": {
+        "score": 0.0541847393896441,
+        "steps": 8640,
+        "mean_actor_ms": 0.26587994211905863
+      },
+      "building_train_7/phoenix_3": {
+        "score": 0.043243547429336546,
+        "steps": 8640,
+        "mean_actor_ms": 0.26468748843458173
+      },
+      "building_train_7/singapore_6": {
+        "score": 0.02843814972626375,
+        "steps": 8640,
+        "mean_actor_ms": 0.26762298614105223
+      },
+      "building_train_8/atlanta_1": {
+        "score": 0.02966897039403416,
+        "steps": 8640,
+        "mean_actor_ms": 0.23552343749652546
+      },
+      "building_train_8/denver_6": {
+        "score": 0.02034467605041157,
+        "steps": 8640,
+        "mean_actor_ms": 0.23299297453149848
+      },
+      "building_train_8/fairbanks_8": {
+        "score": 0.10152220375356491,
+        "steps": 8640,
+        "mean_actor_ms": 0.2352927314889173
+      },
+      "building_train_8/phoenix_4": {
+        "score": 0.11460665001421409,
+        "steps": 8640,
+        "mean_actor_ms": 0.23625581016917582
+      },
+      "building_train_8/singapore_7": {
+        "score": 0.026274049868051725,
+        "steps": 8640,
+        "mean_actor_ms": 0.23113271991835266
+      }
+    }
+  },
+  "best_residual": "e2a",
+  "g4_candidate": "e2a",
+  "notebook_verification": {
+    "building_train_7/denver_5": {
+      "steps": 384,
+      "max_action_error": 0.0,
+      "mean_policy_ms": 0.2765851562476958,
+      "p95_policy_ms": 0.37238999957480695
+    },
+    "building_train_2/phoenix_6": {
+      "steps": 384,
+      "max_action_error": 0.0,
+      "mean_policy_ms": 0.5480924479570604,
+      "p95_policy_ms": 0.734419998661906
+    }
+  },
+  "e2c_training_selection": {
+    "update": 25,
+    "actor_path": "team_hvac\\results\\day8\\e2c\\actor_0025.json",
+    "val_fast": 0.050134438101805234,
+    "completed_updates": 80,
+    "decisions": [
+      "G3: Val-Fast worsened on updates 25, 50 and 75, ending >5% above PID_best."
+    ],
+    "elapsed_seconds_before_full": 2212.9403506000017
+  }
+}

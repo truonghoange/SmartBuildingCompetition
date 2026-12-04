@@ -1,0 +1,10 @@
+{
+  "update": 25,
+  "actor_path": "team_hvac\\results\\day8\\e2c\\actor_0025.json",
+  "val_fast": 0.050134438101805234,
+  "completed_updates": 80,
+  "decisions": [
+    "G3: Val-Fast worsened on updates 25, 50 and 75, ending >5% above PID_best."
+  ],
+  "elapsed_seconds_before_full": 2212.9403506000017
+}

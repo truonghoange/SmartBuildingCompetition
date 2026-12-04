@@ -1,4 +1,4 @@
 date_observed,notebook,version,git_commit,local_experiment,val_full_score,public_lb_score,public_rank,evidence,policy_verification
 2026-11-26,notebook8270ea0ca7,1,,,,0.06144,419,leaderboard_snaps/2026-11-27-submissions.png,verified_optuna_pid_plus_residual_ppo
 2026-11-30,baseline_PIDWater,1,,,,0.07414,,https://www.kaggle.com/code/truonghoangeee/baseline-pidwater,verified_official_pid_water
-2026-12-03,day-6-precondition60-pid,2,,Day 6 locked Precondition60PID,0.050382415892924914,,,../results/day6/kaggle_submission_status.json,verified_local_action_parity
+2026-12-04,day-6-precondition60-pid,2,,Day 6 locked Precondition60PID,0.050382415892924914,0.07231,,../results/day6/kaggle_submission_status.json,verified_local_action_parity

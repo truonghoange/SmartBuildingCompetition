@@ -1,0 +1,123 @@
+{
+  "0": {
+    "mean_score": 0.04693886163114737,
+    "reused": "E2a update 75; zero AHU inference head at initialization"
+  },
+  "25": {
+    "candidate": {
+      "kind": "e2c",
+      "actor_path": "F:\\Hoc_Tap_UET\\MachineLearning\\Smart_Building_competition\\team_hvac\\results\\day8\\e2c\\actor_0025.json",
+      "vav_scale": 0.2,
+      "ahu_scale": 0.15
+    },
+    "seed": 42,
+    "steps_per_scenario": 2016,
+    "scenarios": {
+      "building_train_7/denver_5": {
+        "score": 0.016301795761517187,
+        "steps": 2016,
+        "mean_actor_ms": 0.25957475203439473
+      },
+      "building_train_7/atlanta_8": {
+        "score": 0.049166419413224846,
+        "steps": 2016,
+        "mean_actor_ms": 0.2631077877071769
+      },
+      "building_train_8/fairbanks_8": {
+        "score": 0.07225137233688166,
+        "steps": 2016,
+        "mean_actor_ms": 0.23753179567530236
+      },
+      "building_train_8/phoenix_4": {
+        "score": 0.08013413810263117,
+        "steps": 2016,
+        "mean_actor_ms": 0.24103075395126483
+      },
+      "building_train_8/singapore_7": {
+        "score": 0.03281846489477132,
+        "steps": 2016,
+        "mean_actor_ms": 0.2372301091168444
+      }
+    },
+    "mean_score": 0.050134438101805234,
+    "max_scenario_mean_actor_ms": 0.2631077877071769
+  },
+  "50": {
+    "candidate": {
+      "kind": "e2c",
+      "actor_path": "F:\\Hoc_Tap_UET\\MachineLearning\\Smart_Building_competition\\team_hvac\\results\\day8\\e2c\\actor_0050.json",
+      "vav_scale": 0.2,
+      "ahu_scale": 0.15
+    },
+    "seed": 42,
+    "steps_per_scenario": 2016,
+    "scenarios": {
+      "building_train_7/denver_5": {
+        "score": 0.016256875858355595,
+        "steps": 2016,
+        "mean_actor_ms": 0.26179246027721903
+      },
+      "building_train_7/atlanta_8": {
+        "score": 0.04922583730749754,
+        "steps": 2016,
+        "mean_actor_ms": 0.26519950391964753
+      },
+      "building_train_8/fairbanks_8": {
+        "score": 0.07080144745648592,
+        "steps": 2016,
+        "mean_actor_ms": 0.24038487098882869
+      },
+      "building_train_8/phoenix_4": {
+        "score": 0.11031184035631927,
+        "steps": 2016,
+        "mean_actor_ms": 0.23904771827195267
+      },
+      "building_train_8/singapore_7": {
+        "score": 0.03291045001793781,
+        "steps": 2016,
+        "mean_actor_ms": 0.24172524800517764
+      }
+    },
+    "mean_score": 0.05590129019931923,
+    "max_scenario_mean_actor_ms": 0.26519950391964753
+  },
+  "75": {
+    "candidate": {
+      "kind": "e2c",
+      "actor_path": "F:\\Hoc_Tap_UET\\MachineLearning\\Smart_Building_competition\\team_hvac\\results\\day8\\e2c\\actor_0075.json",
+      "vav_scale": 0.2,
+      "ahu_scale": 0.15
+    },
+    "seed": 42,
+    "steps_per_scenario": 2016,
+    "scenarios": {
+      "building_train_7/denver_5": {
+        "score": 0.016477902935746677,
+        "steps": 2016,
+        "mean_actor_ms": 0.2666803075711984
+      },
+      "building_train_7/atlanta_8": {
+        "score": 0.049524081973238876,
+        "steps": 2016,
+        "mean_actor_ms": 0.2623584325286333
+      },
+      "building_train_8/fairbanks_8": {
+        "score": 0.07027288270050093,
+        "steps": 2016,
+        "mean_actor_ms": 0.23538799606133884
+      },
+      "building_train_8/phoenix_4": {
+        "score": 0.11231975657962975,
+        "steps": 2016,
+        "mean_actor_ms": 0.23481210315359988
+      },
+      "building_train_8/singapore_7": {
+        "score": 0.03945010613967266,
+        "steps": 2016,
+        "mean_actor_ms": 0.23840148809728226
+      }
+    },
+    "mean_score": 0.05760894606575778,
+    "max_scenario_mean_actor_ms": 0.2666803075711984
+  }
+}

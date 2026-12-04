@@ -1,0 +1,2 @@
+# Preserve approved Kaggle notebook bytes so staged files match the recorded SHA-256.
+team_hvac/results/day10/kaggle_upload/*.ipynb -text whitespace=cr-at-eol

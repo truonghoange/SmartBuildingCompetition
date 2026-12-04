@@ -182,9 +182,9 @@ def ppo_update(model, optimizer, batch, config):
         }
 
 
-def train(envs, config, *, on_update=None):
+def train(envs, config, *, on_update=None, model_factory=PerZoneActorCritic):
     torch.manual_seed(config.seed)
-    model = PerZoneActorCritic()
+    model = model_factory()
     optimizer = torch.optim.Adam(model.parameters(), lr=config.learning_rate)
     observations = {name: env.reset(seed=config.seed)[0] for name, env in envs.items()}
     history = []
@@ -217,8 +217,8 @@ def train(envs, config, *, on_update=None):
         )
         history.append(row)
         print(json.dumps(row, allow_nan=False), flush=True)
-        if on_update is not None:
-            on_update(update, model)
+        if on_update is not None and on_update(update, model) is False:
+            break
     return model, history
 
 
@@ -226,7 +226,7 @@ DEV_SCENARIOS = ("building_train_1/fairbanks_1", "building_train_2/phoenix_6")
 
 
 @contextmanager
-def open_scenarios(scenarios, delta_scale, controller_factory=None):
+def open_scenarios(scenarios, delta_scale, controller_factory=None, *, wrapper_factory=ResidualEnvWrapper):
     """Load independent simulator instances with a fresh controller per building."""
     kit = Path(__file__).resolve().parents[2] / "starter-kit"
     if str(kit) not in sys.path:
@@ -247,7 +247,7 @@ def open_scenarios(scenarios, delta_scale, controller_factory=None):
             metadata = create_building_meta_data(env, folder)
             metadata["occupancy_normalization_constant"] = env.occupancy_normalization_constant
             controller = controller_factory(metadata, env.action_spec())
-            envs[scenario] = ResidualEnvWrapper(env, controller, metadata, delta_scale=delta_scale)
+            envs[scenario] = wrapper_factory(env, controller, metadata, delta_scale=delta_scale)
         yield envs
 
 

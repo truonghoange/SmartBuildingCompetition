@@ -80,6 +80,7 @@ Lệnh chạy bộ kiểm tra từ gốc repo.
 - E2a giữ `.sum` và `delta_scale=0.2` để làm đối chứng cho thay đổi mục tiêu PPO ở E2b. Lượt chạy hoàn tất đủ 120 update và 38.400 bước mô phỏng trên 5 kịch bản Dev. Có đủ 5 chỉ số P5 và 6 checkpoint ở mốc 0, 25, 50, 75, 100 và 120. Sai số lớn nhất giữa NumPy và PyTorch khi kiểm tra các checkpoint là `4,47e-8`. [Cấu hình lượt chạy](../results/day6/e2a_precondition60_provisional/run.json) · [Kiểm tra E2a](../results/day6/e2a_audit.json)
 - Đã chấm PID nền và cả 6 checkpoint E2a trên `Val-Fast` (5 kịch bản × 2.016 bước). Update 75 đứng đầu với `0,046939`, tốt hơn PID nền `0,053445` khoảng `12,17%`. Update 120 đạt `0,053563`, kém PID nền `0,22%`. Mức giảm lớn nhất ở update 75 là Phoenix (`25,65%`) và Singapore (`19,41%`). Dùng mốc 75 làm ứng viên E2a khi đối chiếu E2b. [Điểm Val-Fast theo checkpoint](../results/day6/e2a_val_fast/scores.json)
 - Notebook riêng tư trên Kaggle chạy bằng CPU, tắt Internet và gắn dữ liệu cuộc thi để kiểm tra đúng môi trường nộp bài. Phiên bản 1 dừng trước khi chạy code vì thiếu tên kernel. Đã bổ sung `python3`, giữ nguyên mã PID và chạy thành công phiên bản 2. Kaggle tiếp nhận Submission #2 với mã `59304501` lúc 20:40 ngày 03/12/2026 (giờ Việt Nam). Khi chốt nhật ký, trạng thái là `PENDING` và chưa có điểm public. [Bằng chứng từ API Kaggle](../results/day6/kaggle_submission_status.json) · [Notebook Kaggle](https://www.kaggle.com/code/truonghoangeee/day-6-precondition60-pid)
+- Kiểm tra lại ngày 04/12/2026, Kaggle đã chấm `0,07231`. Mức giảm so với `pid_water` gốc trên Kaggle (`0,07414`) là khoảng 2,47%, nhỏ hơn mức giảm 14,71% trong lô Val-Full của Châu. Điểm Kaggle hiện chỉ có trung bình nên chưa xác định được khí hậu nào gây chênh lệch.
 - Hoàng quyết định thứ tự triển khai và cho phép chốt ngoại lệ G2. Codex hỗ trợ triển khai, đóng gói và chạy kiểm thử. Số liệu được đối chiếu lại với CSV của Châu, action simulator, checkpoint và phản hồi từ API Kaggle.
 
 Lệnh tái chạy E2a và chấm Val-Fast từ gốc repo với môi trường Python đã cài phụ thuộc của dự án:
@@ -89,6 +90,50 @@ $py = '.\.venv\Scripts\python.exe'
 & $py -m team_hvac.rl.run_e2 --pid-policy precondition60 --output team_hvac/results/e2a_repro train --updates 120 --rollout-steps 64 --checkpoint-every 25 --reduction sum --delta-scale 0.2
 & $py -m team_hvac.rl.run_e2 --output team_hvac/results/e2a_repro_val_fast score --split val_fast --checkpoints team_hvac/results/e2a_repro --workers 5
 ```
+
+## Ngày 7 — Hoàng
+
+- Đã kiểm tra mã băm của PID đã khóa và đối chiếu cấu hình với E2a. Hai lượt E2b dùng `Precondition60PID`, seed 42 và cùng 5 kịch bản Dev, 120 update × 64 bước mỗi kịch bản. `.mean/0.2` chỉ đổi cách tính tỷ số PPO theo số kênh VAV điều khiển được, giữ nguyên entropy. `.mean/0.4` tăng riêng biên độ hiệu chỉnh để đo tác động của `delta_scale` trong nhánh `.mean`.
+- Chấm các mốc 0, 25, 50, 75, 100 và 120 trên cùng 5 kịch bản `Val-Fast` × 2.016 bước. Hai actor ở mốc 0 khớp actor khởi tạo của E2a và xuất residual bằng 0, nên dùng lại điểm PID nền `0,053445`. Mốc đối chứng tốt nhất của E2a là update 75, đạt `0,046939`. [Script chấm và đối chiếu](../rl/run_day7.py)
+- Chẩn đoán E2a trước khi so sánh: 13 update có `clip_fraction > 0,4`, nhưng `param_delta_norm` ở nhóm này vẫn nằm trong `0,0457–0,5876`, nên chưa có dấu hiệu trọng số đứng yên do clip (5A). Có `36,85%` hiệu chỉnh thử bị biên van chặn hoàn toàn, nhưng `effective_action_diff` trung bình vẫn đạt `0,03494` (`0,03482` ở update 76–80), cho thấy (5B) chỉ giải thích một phần. Điểm Val-Fast của update 120 kém hơn PID nền `0,22%`, nhưng `effective_action_diff` trong train chưa vượt `0,05`; chưa đủ bằng chứng cho (5C) theo ngưỡng trong kế hoạch. [Log E2a](../results/day6/e2a_precondition60_provisional/training.json)
+- Chạy lại PID nền và checkpoint E2a 75 trên Val-Fast để đo riêng damper và reheat gần biên `|a| ≥ 0,99`, kiểm tra ánh xạ phòng → AHU và lưu các ca can thiệp mạnh trong khung tiện nghi. Hướng lệnh reheat chỉ là dấu hiệu theo nhiệt độ hiện thời. Lệnh damper còn phụ thuộc nhiệt độ gió cấp và trạng thái thiết bị. [Script đối chiếu lệnh](../tools/day7_vav_probe.py)
+- Hai lượt replay khớp điểm Val-Fast gốc qua cả 5 kịch bản. Ánh xạ phòng → AHU phủ đủ 36 phòng/4 AHU ở Tòa 7 và 30 phòng/3 AHU ở Tòa 8. Trong khung tiện nghi, PID nền đặt damper gần biên ở `43,4–57,6%` mẫu lệnh và reheat gần biên ở `53,2–98,5%`, tùy kịch bản. Trong 25 ca reheat có độ sửa lớn nhất đã lưu, 14 ca sửa về phía dải tiện nghi khi AHU đang bật và 11 ca xảy ra khi AHU tắt. Đây là phân tích dấu lệnh tại từng bước. [Kết quả replay và các ca cụ thể](../results/day7/vav_probe.json)
+- Hai lượt E2b hoàn tất 120 update mỗi lượt. Mốc đã train tốt nhất của `.mean/0.2` đạt `0,088432` tại update 100, còn `.mean/0.4` đạt `0,083691` tại update 25. Cả hai kém PID nền `0,053445`. Ở hai lượt `.mean`, clip tính trên tỷ số đã chuẩn hóa đạt trung bình `11,88%` và `3,12%`, còn clip tính trên tỷ số chung là `93,09%` và `90,20%`. `effective_action_diff` tăng lên `0,15553` và `0,19022`. Trọng số vẫn cập nhật và lệnh thực tế đổi nhiều trong khi Val-Fast giảm, phù hợp nhất với (5C) trong bộ cấu hình này. Nhánh `0.4` đã chạy đủ ngân sách trước khi đối chiếu G3, dù ba mốc 25/50/75 xấu dần và đều kém PID nền hơn 5%. Chọn E2a `.sum/0.2` update 75 để tiếp tục. [Bảng so sánh](../results/day7/comparison.json) · [Đường cong Val-Fast](../results/day7/val_fast_learning_curve.png)
+
+## Ngày 8 — Phiên 04/12/2026
+
+- Đồng bộ GitHub. Tại thời điểm kiểm tra, nhánh Chiến vẫn ở `7d35388` và nhánh Châu vẫn ở `057322e`. Đã có PID khóa, bảng Val-Full ngày 5, file chia tập, lệnh day 7 và ánh xạ AHU để tiếp tục. Chưa phát hiện đầu vào thiếu cần hỏi nhóm Zalo.
+- Chấm lại PID đã khóa và E2a update 75 trên đúng 10 kịch bản Val-Full × 8.640 bước, dùng cùng bộ chấm, seed 42 và quyền điều khiển. Chấm cặp để so sánh trực tiếp, vì mốc lưu trước của Châu và mốc shipped cho PID không giống nhau. [Log Val-Full](../results/day8/e2a_val_full.log)
+- Val-Full đã xong. E2a update 75 đạt `0,048648` so với PID nền `0,050382`, giảm `3,44%` và thắng 4/10 kịch bản. Lợi ích tập trung ở Phoenix (Tòa 8, giảm `11,39%`) và Singapore (Tòa 8, giảm `6,16%`). Cuộc cải thiện trên Val-Full nhỏ hơn mức `12,17%` ở Val-Fast. [Điểm từng kịch bản](../results/day8/e2a_val_full/scores.json)
+- E2c dùng encoder, VAV head và critic của E2a update 75, khởi tạo AHU head với lệnh suy luận bằng 0. Gộp mean và max các phòng thuộc từng AHU để chỉnh hai chỉ số `supply_air_temp` và `static_pressure` với biên chuẩn hóa `0,15`, giữ VAV ở `0,2`. Học bằng tỷ số PPO `.sum` do kết quả ngày 7. [Kiến trúc](../rl/ahu_ppo.py) · [Cấu hình và log E2c](../results/day8/e2c/run.json)
+- Chấm E2c sau mỗi 25 update. Kiểm tra xu hướng G3 ở update 80 và chỉ kéo dài từ 120 đến 150 nếu update 120 tốt hơn điểm Val-Fast tốt nhất trước đó ít nhất 1%. Ngưỡng 1% là quy ước vận hành của phiên này để xác định có cải thiện rõ. Giữ nguyên PID đã khóa cho toàn bộ so sánh. Điểm public của Submission #2 là điểm gộp, còn Val-Full do Châu chấm chỉ cho thấy mức thua lớn nhất `1,784%` ở từng kịch bản, chưa đủ bằng chứng để sửa PID theo khí hậu.
+- E2c đã qua kiểm tra hoán vị, đối chiếu NumPy với PyTorch và kiểm tra `delta_scale = ahu_scale = 0` trên simulator trong 384 bước. Đã tạo [biểu đồ chẩn đoán](../results/day8/e2_diagnostics.png) từ điểm Val-Fast, `joint_clip_fraction` và `effective_action_diff` của E2a/E2b.
+- Checkpoint E2c đầu tiên đạt `0,050134` ở update 25. Điểm còn tốt hơn PID nền `0,053445`, nhưng kém điểm khởi tạo từ E2a `0,046939`. Đây là một mốc sàng lọc, chưa dùng để chọn ứng viên G4. [Đường cong E2c đang cập nhật](../results/day8/e2c/val_fast.json)
+
+## Ngày 9–10 — Phiên chạy nối tiếp
+
+- Quy trình đợi cả hai kết quả Val-Full rồi gọi bộ chấm BTC, xác minh notebook NumPy của bản residual có điểm tốt nhất, và khóa ứng viên G4 theo điểm Val-Full của ba lượt chấm cặp. Các tòa Hold-out chỉ được chạy sau khi ghi khóa G4. [Quy trình](../rl/run_day10.py) · [Log phiên](../results/day9/to_day10.log)
+- Kiểm tra trước luồng xuất notebook ở Denver. Notebook E2a khớp từng lệnh qua 384 bước, P95 suy luận cả PID khoảng `0,74 ms`. Notebook E2c với checkpoint chạy thử khớp qua 32 bước, P95 khoảng `0,89 ms`. Lượt này xác minh luồng đóng gói, còn ứng viên E2c sau huấn luyện sẽ được đo trong quy trình ngày 9 nếu thắng.
+- Ca tham khảo cho Discussion lấy từ replay E2a update 75: VAV_28 Fairbanks và VAV_30 Singapore ở khoảng `292,02–292,03 K`, thấp hơn biên `294 K`. Cả hai được tăng reheat khoảng `0,0184` khi AHU bật. VAV_35 Denver và VAV_36 Atlanta cũng được tăng reheat khoảng `0,0183–0,0184` nhưng AHU tắt. Điều này cho thấy một giới hạn của nhánh chỉ sửa VAV. Các ca này đo dấu lệnh và trạng thái hệ ở từng bước, chưa đo riêng tác động nhân quả lên reward. [Replay](../results/day7/vav_probe.json)
+- Ghi chú phương pháp cho báo cáo. Với các kênh Gaussian độc lập có điều kiện, `.sum` lấy tổng chênh lệch log xác suất và cho đúng tỷ số xác suất đồng thời `r`. `.mean` dùng `r^(1/d)` với `d` là số kênh khả dụng. Cùng khoảng clip `[0,8; 1,2]` trên tỷ số đã lấy căn tương ứng với khoảng rộng hơn rất nhiều `[0,8^d; 1,2^d]` trên tỷ số cả tòa. Điều này giải thích vì sao log clip của hai cách không thể so trực tiếp. Trong E2b chỉ chuẩn hóa tỷ số, giữ nguyên entropy và các siêu tham số khác giữa hai lượt cùng `delta_scale`.
+- Nếu một bản residual thắng PID ở Val-Full, lượt Kaggle cần duyệt chính notebook đã khóa trước khi tải lên. Bộ xét duyệt tự động từ chối lệnh chờ và tự nộp trước khi xác định tệp cụ thể. Script nộp yêu cầu mã SHA-256 của notebook đã duyệt. Nếu G4 giữ PID, dùng lại điểm Submission #2 vì thuật toán và cấu hình PID giống hệt. [Luồng Kaggle](../tools/submit_day10.ps1)
+
+## Ngày 9 — Kết quả Val-Full
+
+Cập nhật từ kết quả chạy máy lúc 13:41 04/12/2026 (giờ Việt Nam).
+
+- Chấm cặp trên 10 kịch bản × 8.640 bước. PID nền `0.050382`, E2a `0.048648`, E2c `0.050205`. Chọn `e2a` cho G4 theo điểm nhỏ nhất. [Số liệu](../results/day9/comparison.json) · [Biểu đồ](../results/day9/val_full_by_climate.png)
+- E2c dừng sau 80 update và chọn mốc 25 theo Val-Fast. [Quyết định kéo dài hoặc dừng](../results/day8/e2c/selection.json)
+- Notebook của residual `e2a` khớp simulator với sai số lệnh tối đa `0`. P95 suy luận gồm cả PID tối đa `0.734 ms` trong hai lượt local. [Notebook](../results/day9/Residual_Val_Full_Winner.ipynb)
+
+## Ngày 10 — Kết quả Hold-out
+
+Cập nhật từ kết quả chạy máy lúc 15:48 04/12/2026 (giờ Việt Nam).
+
+- Đã khóa G4 trên Val-Full trước khi mở Hold-out. Không dùng Hold-out để đổi cấu hình. [Khóa G4](../results/day10/g4_lock.json)
+- Đã chấm 10 kịch bản mới × 8.640 bước. Điểm trung bình gồm `pid_water` `0.038582`, `pid_best` `0.035006`, `e2a` `0.034299`. [Bảng đối chiếu](../results/day10/holdout_comparison.json)
+- Notebook Submission #3 đã được chuẩn bị và phải được duyệt tệp cụ thể trước khi tải lên.
+- Hoàng duyệt notebook E2a update 75 vào phiên 04/12/2026. Kaggle nhận phiên bản 1 của notebook riêng tư và báo `RUNNING`. Notebook dùng CPU, tắt Internet và gắn dữ liệu cuộc thi. Tiến trình CLI đang chờ notebook chạy thành công để nộp đúng phiên bản 1. [Notebook Kaggle](https://www.kaggle.com/code/truonghoangeee/day-10-smart-buildings) · [Log tải lên](../results/day10/kaggle_push.log) · [Trạng thái đã xác minh](../results/day10/kaggle_upload_status.json)
 
 ## Đọc trước nhánh nâng cấp — v1 trong `temp`
 

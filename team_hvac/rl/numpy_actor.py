@@ -37,19 +37,21 @@ class NumpyInferenceActor:
         return cls(json.loads(Path(path).read_text(encoding="utf-8")))
 
     def __call__(self, features):
+        return np.tanh(self.encode(features) @ self.layers[-1][0].T + self.layers[-1][1])
+
+    def encode(self, features):
         features = np.asarray(features, dtype=np.float32)
         if features.ndim != 2 or features.shape[1] != 1:
             raise ValueError("Expected Kelvin features with shape (zones, 1)")
         x = (features - self.temperature_mean) / self.temperature_std
-        for weight, bias in self.layers:
+        for weight, bias in self.layers[:-1]:
             x = np.tanh(x @ weight.T + bias)
         return x
 
 
-def export_numpy_actor(model, path):
-    """Write only the shared encoder, actor head and feature normalization."""
+def numpy_actor_artifact(model):
     layers = (model.zone_encoder[0], model.zone_encoder[2], model.actor)
-    artifact = {
+    return {
         "version": 1,
         "temperature_mean": model.temperature_mean,
         "temperature_std": model.temperature_std,
@@ -61,4 +63,8 @@ def export_numpy_actor(model, path):
             for layer in layers
         ],
     }
-    Path(path).write_text(json.dumps(artifact, allow_nan=False) + "\n", encoding="utf-8")
+
+
+def export_numpy_actor(model, path):
+    """Write only the shared encoder, actor head and feature normalization."""
+    Path(path).write_text(json.dumps(numpy_actor_artifact(model), allow_nan=False) + "\n", encoding="utf-8")

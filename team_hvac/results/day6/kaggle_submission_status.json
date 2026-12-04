@@ -6,7 +6,7 @@
   "submitted_at_utc": "2026-12-03T13:40:44.880000Z",
   "file_name": "submission.parquet",
   "description": "Day 6 Submission 2 - locked Precondition60PID",
-  "status": "PENDING",
-  "public_score": null,
-  "source": "Kaggle CLI competitions submissions, checked on 2026-12-03 (Asia/Saigon)"
+  "status": "COMPLETE",
+  "public_score": 0.07231,
+  "source": "Kaggle CLI competitions submissions, checked on 2026-12-04 (Asia/Saigon)"
 }

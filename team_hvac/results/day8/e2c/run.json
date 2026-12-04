@@ -1,0 +1,28 @@
+{
+  "config": {
+    "updates": 150,
+    "rollout_steps": 64,
+    "seed": 42,
+    "delta_scale": 0.2,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "value_coef": 0.5,
+    "entropy_coef": 0.001,
+    "max_grad_norm": 0.5,
+    "epochs": 4,
+    "minibatch_size": 64,
+    "log_ratio_reduction": "sum"
+  },
+  "ahu_scale": 0.15,
+  "scenarios": [
+    "building_train_1/fairbanks_1",
+    "building_train_2/phoenix_6",
+    "building_train_1/singapore_8",
+    "building_train_2/atlanta_3",
+    "building_train_1/denver_7"
+  ],
+  "warm_start": "team_hvac\\results\\day6\\e2a_precondition60_provisional\\checkpoint_0075.pt",
+  "warm_start_sha256": "7857d557a59d7e851f14e25b5ef5704a6386a73283e30faf51e7820b8f958156"
+}

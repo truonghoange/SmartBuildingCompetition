@@ -1,0 +1,13 @@
+{
+  "observed_date": "2026-12-04",
+  "observed_at_local": "2026-12-04T17:02:05+07:00",
+  "timezone": "Asia/Saigon",
+  "competition": "neurips-2026-smart-buildings",
+  "notebook": "truonghoangeee/day-10-smart-buildings",
+  "version": 1,
+  "file_name": "Submission_3_Val_Full_Winner.ipynb",
+  "sha256": "fb236867ec1b20e61265deced7c4b1e4b7952344592d535121483ec3fb22f0e7",
+  "kernel_status": "RUNNING",
+  "submission_ref": null,
+  "public_score": null
+}
