@@ -1,0 +1,29 @@
+{
+  "pid_policy": "precondition60",
+  "pid_params": {},
+  "seed": 42,
+  "delta_scale": 0.4,
+  "config": {
+    "updates": 120,
+    "rollout_steps": 64,
+    "seed": 42,
+    "delta_scale": 0.4,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "value_coef": 0.5,
+    "entropy_coef": 0.001,
+    "max_grad_norm": 0.5,
+    "epochs": 4,
+    "minibatch_size": 64,
+    "log_ratio_reduction": "mean"
+  },
+  "scenarios": [
+    "building_train_1/fairbanks_1",
+    "building_train_2/phoenix_6",
+    "building_train_1/singapore_8",
+    "building_train_2/atlanta_3",
+    "building_train_1/denver_7"
+  ]
+}

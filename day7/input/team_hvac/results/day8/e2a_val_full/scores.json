@@ -1,0 +1,71 @@
+{
+  "pid_policy": "precondition60",
+  "pid_params": {},
+  "seed": 42,
+  "delta_scale": 0.2,
+  "split": "val_full",
+  "steps_per_scenario": 8640,
+  "scores_by_scenario": {
+    "building_train_7/atlanta_8": {
+      "pid_only": 0.047450140174596867,
+      "75": 0.047895469606674027
+    },
+    "building_train_7/denver_5": {
+      "pid_only": 0.03624158965327777,
+      "75": 0.036580452040889014
+    },
+    "building_train_7/fairbanks_7": {
+      "pid_only": 0.054319538882474365,
+      "75": 0.05433887369669079
+    },
+    "building_train_7/phoenix_3": {
+      "pid_only": 0.04299313931779786,
+      "75": 0.043198024715787
+    },
+    "building_train_7/singapore_6": {
+      "pid_only": 0.026615299944515728,
+      "75": 0.026722674539836972
+    },
+    "building_train_8/atlanta_1": {
+      "pid_only": 0.029633648467560343,
+      "75": 0.02968498826032953
+    },
+    "building_train_8/denver_6": {
+      "pid_only": 0.02037921732123409,
+      "75": 0.020357505757615756
+    },
+    "building_train_8/fairbanks_8": {
+      "pid_only": 0.10663272031374449,
+      "75": 0.1025923423652852
+    },
+    "building_train_8/phoenix_4": {
+      "pid_only": 0.11175690407397741,
+      "75": 0.0990247022888205
+    },
+    "building_train_8/singapore_7": {
+      "pid_only": 0.02780196078007025,
+      "75": 0.0260895444110729
+    }
+  },
+  "mean_scores": {
+    "pid_only": 0.050382415892924914,
+    "75": 0.048648457768300166
+  },
+  "pid_vs_official_pid_water": {
+    "official_mean_score": 0.05554853156334577,
+    "mean_change_pct": -9.30018404632278,
+    "worst_change_pct": 38.068403001331205,
+    "change_pct_by_scenario": {
+      "building_train_7/atlanta_8": -1.6762190109526176,
+      "building_train_7/denver_5": 0.4316633976471973,
+      "building_train_7/fairbanks_7": 1.114411373420121,
+      "building_train_7/phoenix_3": -3.154857875454886,
+      "building_train_7/singapore_6": -14.387854123967736,
+      "building_train_8/atlanta_1": -8.686150391136316,
+      "building_train_8/denver_6": 1.0841540961956664,
+      "building_train_8/fairbanks_8": 38.068403001331205,
+      "building_train_8/phoenix_4": -29.271265618828924,
+      "building_train_8/singapore_7": -48.59568590865031
+    }
+  }
+}

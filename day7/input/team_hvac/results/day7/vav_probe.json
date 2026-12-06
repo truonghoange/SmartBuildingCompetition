@@ -1,0 +1,1010 @@
+{
+  "split": "val_fast",
+  "steps_per_scenario": 2016,
+  "pid_near_limit": 0.99,
+  "residual_checkpoint": 75,
+  "scenarios": {
+    "building_train_7/denver_5": {
+      "pid_only": {
+        "score": 0.016291275407667623,
+        "all_steps": {
+          "damper": {
+            "samples": 72576,
+            "low_pct": 75.82258597883597,
+            "high_pct": 0.5456349206349206,
+            "near_limit_pct": 76.3682208994709
+          },
+          "reheat": {
+            "samples": 72576,
+            "low_pct": 98.45954585537919,
+            "high_pct": 0.015156525573192239,
+            "near_limit_pct": 98.47470238095238
+          }
+        },
+        "comfort_steps": {
+          "damper": {
+            "samples": 28080,
+            "low_pct": 44.28774928774929,
+            "high_pct": 1.3639601139601139,
+            "near_limit_pct": 45.651709401709404
+          },
+          "reheat": {
+            "samples": 28080,
+            "low_pct": 97.63888888888889,
+            "high_pct": 0.0,
+            "near_limit_pct": 97.63888888888889
+          }
+        }
+      },
+      "ahu_by_zone": {
+        "VAV_1": "ahu_1",
+        "VAV_10": "ahu_2",
+        "VAV_11": "ahu_2",
+        "VAV_12": "ahu_2",
+        "VAV_13": "ahu_2",
+        "VAV_14": "ahu_2",
+        "VAV_15": "ahu_2",
+        "VAV_16": "ahu_2",
+        "VAV_17": "ahu_2",
+        "VAV_18": "ahu_3",
+        "VAV_19": "ahu_3",
+        "VAV_2": "ahu_1",
+        "VAV_20": "ahu_3",
+        "VAV_21": "ahu_3",
+        "VAV_22": "ahu_3",
+        "VAV_23": "ahu_3",
+        "VAV_24": "ahu_3",
+        "VAV_25": "ahu_3",
+        "VAV_26": "ahu_3",
+        "VAV_27": "ahu_3",
+        "VAV_28": "ahu_4",
+        "VAV_29": "ahu_4",
+        "VAV_3": "ahu_1",
+        "VAV_30": "ahu_4",
+        "VAV_31": "ahu_4",
+        "VAV_32": "ahu_4",
+        "VAV_33": "ahu_4",
+        "VAV_34": "ahu_4",
+        "VAV_35": "ahu_4",
+        "VAV_36": "ahu_4",
+        "VAV_4": "ahu_1",
+        "VAV_5": "ahu_1",
+        "VAV_6": "ahu_1",
+        "VAV_7": "ahu_1",
+        "VAV_8": "ahu_2",
+        "VAV_9": "ahu_2"
+      },
+      "e2a_75": {
+        "score": 0.01630257769496016,
+        "comfort_band_k": [
+          294.0,
+          297.0
+        ],
+        "largest_edits": {
+          "damper": [
+            {
+              "step": 289,
+              "time": "2023-07-03 06:00:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "damper",
+              "zone_temp_k": 292.1641540527344,
+              "base": 0.835845947265625,
+              "final": 0.8187322020530701,
+              "change": -0.01711374521255493,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1441,
+              "time": "2023-07-07 06:00:00",
+              "zone": "VAV_27",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 292.2065124511719,
+              "base": 0.793487548828125,
+              "final": 0.7764159440994263,
+              "change": -0.01707160472869873,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1442,
+              "time": "2023-07-07 06:05:00",
+              "zone": "VAV_27",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 292.2394714355469,
+              "base": 0.760528564453125,
+              "final": 0.7434912919998169,
+              "change": -0.017037272453308105,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 290,
+              "time": "2023-07-03 06:05:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "damper",
+              "zone_temp_k": 292.2757263183594,
+              "base": 0.724273681640625,
+              "final": 0.7072756290435791,
+              "change": -0.0169980525970459,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 866,
+              "time": "2023-07-05 06:05:00",
+              "zone": "VAV_27",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 292.4801330566406,
+              "base": 0.519866943359375,
+              "final": 0.5031239986419678,
+              "change": -0.016742944717407227,
+              "direction_hint": "needs_airside_context"
+            }
+          ],
+          "reheat": [
+            {
+              "step": 289,
+              "time": "2023-07-03 06:00:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "reheat",
+              "zone_temp_k": 292.1641540527344,
+              "base": 0.835845947265625,
+              "final": 0.8541896343231201,
+              "change": 0.018343687057495117,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 1441,
+              "time": "2023-07-07 06:00:00",
+              "zone": "VAV_27",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.2065124511719,
+              "base": 0.793487548828125,
+              "final": 0.8117974400520325,
+              "change": 0.01830989122390747,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 1442,
+              "time": "2023-07-07 06:05:00",
+              "zone": "VAV_27",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.2394714355469,
+              "base": 0.760528564453125,
+              "final": 0.7788110971450806,
+              "change": 0.018282532691955566,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 290,
+              "time": "2023-07-03 06:05:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "reheat",
+              "zone_temp_k": 292.2757263183594,
+              "base": 0.724273681640625,
+              "final": 0.742525041103363,
+              "change": 0.018251359462738037,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 866,
+              "time": "2023-07-05 06:05:00",
+              "zone": "VAV_27",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.4801330566406,
+              "base": 0.519866943359375,
+              "final": 0.5379195213317871,
+              "change": 0.01805257797241211,
+              "direction_hint": "ahu_off"
+            }
+          ]
+        }
+      }
+    },
+    "building_train_7/atlanta_8": {
+      "pid_only": {
+        "score": 0.04903062997739956,
+        "all_steps": {
+          "damper": {
+            "samples": 72576,
+            "low_pct": 61.855158730158735,
+            "high_pct": 10.21549823633157,
+            "near_limit_pct": 72.0706569664903
+          },
+          "reheat": {
+            "samples": 72576,
+            "low_pct": 75.0082671957672,
+            "high_pct": 6.6413139329806,
+            "near_limit_pct": 81.6495811287478
+          }
+        },
+        "comfort_steps": {
+          "damper": {
+            "samples": 28080,
+            "low_pct": 39.98575498575499,
+            "high_pct": 17.628205128205128,
+            "near_limit_pct": 57.61396011396012
+          },
+          "reheat": {
+            "samples": 28080,
+            "low_pct": 62.859686609686605,
+            "high_pct": 9.54059829059829,
+            "near_limit_pct": 72.4002849002849
+          }
+        }
+      },
+      "ahu_by_zone": {
+        "VAV_1": "ahu_1",
+        "VAV_10": "ahu_2",
+        "VAV_11": "ahu_2",
+        "VAV_12": "ahu_2",
+        "VAV_13": "ahu_2",
+        "VAV_14": "ahu_2",
+        "VAV_15": "ahu_2",
+        "VAV_16": "ahu_2",
+        "VAV_17": "ahu_2",
+        "VAV_18": "ahu_3",
+        "VAV_19": "ahu_3",
+        "VAV_2": "ahu_1",
+        "VAV_20": "ahu_3",
+        "VAV_21": "ahu_3",
+        "VAV_22": "ahu_3",
+        "VAV_23": "ahu_3",
+        "VAV_24": "ahu_3",
+        "VAV_25": "ahu_3",
+        "VAV_26": "ahu_3",
+        "VAV_27": "ahu_3",
+        "VAV_28": "ahu_4",
+        "VAV_29": "ahu_4",
+        "VAV_3": "ahu_1",
+        "VAV_30": "ahu_4",
+        "VAV_31": "ahu_4",
+        "VAV_32": "ahu_4",
+        "VAV_33": "ahu_4",
+        "VAV_34": "ahu_4",
+        "VAV_35": "ahu_4",
+        "VAV_36": "ahu_4",
+        "VAV_4": "ahu_1",
+        "VAV_5": "ahu_1",
+        "VAV_6": "ahu_1",
+        "VAV_7": "ahu_1",
+        "VAV_8": "ahu_2",
+        "VAV_9": "ahu_2"
+      },
+      "e2a_75": {
+        "score": 0.04941545196012908,
+        "comfort_band_k": [
+          294.0,
+          297.0
+        ],
+        "largest_edits": {
+          "damper": [
+            {
+              "step": 1442,
+              "time": "2023-11-17 06:05:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "damper",
+              "zone_temp_k": 287.2003479003906,
+              "base": 1.0,
+              "final": 0.9820207953453064,
+              "change": -0.017979204654693604,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1448,
+              "time": "2023-11-17 06:35:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "damper",
+              "zone_temp_k": 287.2325744628906,
+              "base": 1.0,
+              "final": 0.9820209741592407,
+              "change": -0.017979025840759277,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1455,
+              "time": "2023-11-17 07:10:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "damper",
+              "zone_temp_k": 287.2342224121094,
+              "base": 1.0,
+              "final": 0.9820209741592407,
+              "change": -0.017979025840759277,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1454,
+              "time": "2023-11-17 07:05:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "damper",
+              "zone_temp_k": 287.38201904296875,
+              "base": 1.0,
+              "final": 0.9820220470428467,
+              "change": -0.01797795295715332,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1465,
+              "time": "2023-11-17 08:00:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "damper",
+              "zone_temp_k": 287.43341064453125,
+              "base": 1.0,
+              "final": 0.9820224642753601,
+              "change": -0.017977535724639893,
+              "direction_hint": "needs_airside_context"
+            }
+          ],
+          "reheat": [
+            {
+              "step": 635,
+              "time": "2023-11-14 10:50:00",
+              "zone": "VAV_36",
+              "ahu": "ahu_4",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0190124511719,
+              "base": 0.980987548828125,
+              "final": 0.9994368553161621,
+              "change": 0.01844930648803711,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 1191,
+              "time": "2023-11-16 09:10:00",
+              "zone": "VAV_36",
+              "ahu": "ahu_4",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0190124511719,
+              "base": 0.980987548828125,
+              "final": 0.9994368553161621,
+              "change": 0.01844930648803711,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 1295,
+              "time": "2023-11-16 17:50:00",
+              "zone": "VAV_35",
+              "ahu": "ahu_4",
+              "actuator": "reheat",
+              "zone_temp_k": 292.01904296875,
+              "base": 0.98095703125,
+              "final": 0.9994063377380371,
+              "change": 0.01844930648803711,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 946,
+              "time": "2023-11-15 12:45:00",
+              "zone": "VAV_36",
+              "ahu": "ahu_4",
+              "actuator": "reheat",
+              "zone_temp_k": 292.01953125,
+              "base": 0.98046875,
+              "final": 0.9989176988601685,
+              "change": 0.018448948860168457,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 1482,
+              "time": "2023-11-17 09:25:00",
+              "zone": "VAV_5",
+              "ahu": "ahu_1",
+              "actuator": "reheat",
+              "zone_temp_k": 292.01959228515625,
+              "base": 0.98040771484375,
+              "final": 0.9988566637039185,
+              "change": 0.018448948860168457,
+              "direction_hint": "toward_band"
+            }
+          ]
+        }
+      }
+    },
+    "building_train_8/fairbanks_8": {
+      "pid_only": {
+        "score": 0.07592237906055022,
+        "all_steps": {
+          "damper": {
+            "samples": 60480,
+            "low_pct": 52.976190476190474,
+            "high_pct": 10.973875661375661,
+            "near_limit_pct": 63.95006613756614
+          },
+          "reheat": {
+            "samples": 60480,
+            "low_pct": 54.67427248677249,
+            "high_pct": 10.962301587301587,
+            "near_limit_pct": 65.63657407407408
+          }
+        },
+        "comfort_steps": {
+          "damper": {
+            "samples": 23400,
+            "low_pct": 38.26068376068376,
+            "high_pct": 10.572649572649572,
+            "near_limit_pct": 48.833333333333336
+          },
+          "reheat": {
+            "samples": 23400,
+            "low_pct": 42.64102564102564,
+            "high_pct": 10.542735042735043,
+            "near_limit_pct": 53.18376068376068
+          }
+        }
+      },
+      "ahu_by_zone": {
+        "VAV_1": "ahu_1",
+        "VAV_10": "ahu_1",
+        "VAV_11": "ahu_2",
+        "VAV_12": "ahu_2",
+        "VAV_13": "ahu_2",
+        "VAV_14": "ahu_2",
+        "VAV_15": "ahu_2",
+        "VAV_16": "ahu_2",
+        "VAV_17": "ahu_2",
+        "VAV_18": "ahu_2",
+        "VAV_19": "ahu_2",
+        "VAV_2": "ahu_1",
+        "VAV_20": "ahu_2",
+        "VAV_21": "ahu_3",
+        "VAV_22": "ahu_3",
+        "VAV_23": "ahu_3",
+        "VAV_24": "ahu_3",
+        "VAV_25": "ahu_3",
+        "VAV_26": "ahu_3",
+        "VAV_27": "ahu_3",
+        "VAV_28": "ahu_3",
+        "VAV_29": "ahu_3",
+        "VAV_3": "ahu_1",
+        "VAV_30": "ahu_3",
+        "VAV_4": "ahu_1",
+        "VAV_5": "ahu_1",
+        "VAV_6": "ahu_1",
+        "VAV_7": "ahu_1",
+        "VAV_8": "ahu_1",
+        "VAV_9": "ahu_1"
+      },
+      "e2a_75": {
+        "score": 0.072807906297558,
+        "comfort_band_k": [
+          294.0,
+          297.0
+        ],
+        "largest_edits": {
+          "damper": [
+            {
+              "step": 865,
+              "time": "2023-10-25 06:00:00",
+              "zone": "VAV_5",
+              "ahu": "ahu_1",
+              "actuator": "damper",
+              "zone_temp_k": 287.0372619628906,
+              "base": 1.0,
+              "final": 0.98201984167099,
+              "change": -0.01798015832901001,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1154,
+              "time": "2023-10-26 06:05:00",
+              "zone": "VAV_5",
+              "ahu": "ahu_1",
+              "actuator": "damper",
+              "zone_temp_k": 287.4638366699219,
+              "base": 1.0,
+              "final": 0.9820227026939392,
+              "change": -0.01797729730606079,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1444,
+              "time": "2023-10-27 06:15:00",
+              "zone": "VAV_1",
+              "ahu": "ahu_1",
+              "actuator": "damper",
+              "zone_temp_k": 288.0010070800781,
+              "base": 1.0,
+              "final": 0.9820286631584167,
+              "change": -0.017971336841583252,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1454,
+              "time": "2023-10-27 07:05:00",
+              "zone": "VAV_5",
+              "ahu": "ahu_1",
+              "actuator": "damper",
+              "zone_temp_k": 288.3048400878906,
+              "base": 1.0,
+              "final": 0.9820335507392883,
+              "change": -0.01796644926071167,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1166,
+              "time": "2023-10-26 07:05:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 289.0039367675781,
+              "base": 1.0,
+              "final": 0.9820515513420105,
+              "change": -0.017948448657989502,
+              "direction_hint": "needs_airside_context"
+            }
+          ],
+          "reheat": [
+            {
+              "step": 923,
+              "time": "2023-10-25 10:50:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0185241699219,
+              "base": 0.981475830078125,
+              "final": 0.9999254941940308,
+              "change": 0.01844966411590576,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 1576,
+              "time": "2023-10-27 17:15:00",
+              "zone": "VAV_5",
+              "ahu": "ahu_1",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0185852050781,
+              "base": 0.981414794921875,
+              "final": 0.999864399433136,
+              "change": 0.018449604511260986,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 1290,
+              "time": "2023-10-26 17:25:00",
+              "zone": "VAV_25",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0190124511719,
+              "base": 0.980987548828125,
+              "final": 0.9994368553161621,
+              "change": 0.01844930648803711,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 867,
+              "time": "2023-10-25 06:10:00",
+              "zone": "VAV_26",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0194396972656,
+              "base": 0.980560302734375,
+              "final": 0.9990093111991882,
+              "change": 0.018449008464813232,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 1179,
+              "time": "2023-10-26 08:10:00",
+              "zone": "VAV_2",
+              "ahu": "ahu_1",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0195007324219,
+              "base": 0.980499267578125,
+              "final": 0.9989482760429382,
+              "change": 0.018449008464813232,
+              "direction_hint": "toward_band"
+            }
+          ]
+        }
+      }
+    },
+    "building_train_8/phoenix_4": {
+      "pid_only": {
+        "score": 0.08582352414230136,
+        "all_steps": {
+          "damper": {
+            "samples": 60480,
+            "low_pct": 44.07572751322751,
+            "high_pct": 7.637235449735449,
+            "near_limit_pct": 51.71296296296296
+          },
+          "reheat": {
+            "samples": 60480,
+            "low_pct": 94.37830687830689,
+            "high_pct": 3.374669312169312,
+            "near_limit_pct": 97.75297619047619
+          }
+        },
+        "comfort_steps": {
+          "damper": {
+            "samples": 23400,
+            "low_pct": 34.085470085470085,
+            "high_pct": 18.102564102564102,
+            "near_limit_pct": 52.188034188034194
+          },
+          "reheat": {
+            "samples": 23400,
+            "low_pct": 86.59829059829059,
+            "high_pct": 8.32905982905983,
+            "near_limit_pct": 94.92735042735043
+          }
+        }
+      },
+      "ahu_by_zone": {
+        "VAV_1": "ahu_1",
+        "VAV_10": "ahu_1",
+        "VAV_11": "ahu_2",
+        "VAV_12": "ahu_2",
+        "VAV_13": "ahu_2",
+        "VAV_14": "ahu_2",
+        "VAV_15": "ahu_2",
+        "VAV_16": "ahu_2",
+        "VAV_17": "ahu_2",
+        "VAV_18": "ahu_2",
+        "VAV_19": "ahu_2",
+        "VAV_2": "ahu_1",
+        "VAV_20": "ahu_2",
+        "VAV_21": "ahu_3",
+        "VAV_22": "ahu_3",
+        "VAV_23": "ahu_3",
+        "VAV_24": "ahu_3",
+        "VAV_25": "ahu_3",
+        "VAV_26": "ahu_3",
+        "VAV_27": "ahu_3",
+        "VAV_28": "ahu_3",
+        "VAV_29": "ahu_3",
+        "VAV_3": "ahu_1",
+        "VAV_30": "ahu_3",
+        "VAV_4": "ahu_1",
+        "VAV_5": "ahu_1",
+        "VAV_6": "ahu_1",
+        "VAV_7": "ahu_1",
+        "VAV_8": "ahu_1",
+        "VAV_9": "ahu_1"
+      },
+      "e2a_75": {
+        "score": 0.06380572995742172,
+        "comfort_band_k": [
+          294.0,
+          297.0
+        ],
+        "largest_edits": {
+          "damper": [
+            {
+              "step": 1177,
+              "time": "2023-06-08 08:00:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 286.9826965332031,
+              "base": 1.0,
+              "final": 0.9820195436477661,
+              "change": -0.017980456352233887,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1182,
+              "time": "2023-06-08 08:25:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 286.9816589355469,
+              "base": 1.0,
+              "final": 0.9820195436477661,
+              "change": -0.017980456352233887,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1209,
+              "time": "2023-06-08 10:40:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 286.9864807128906,
+              "base": 1.0,
+              "final": 0.9820195436477661,
+              "change": -0.017980456352233887,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 1172,
+              "time": "2023-06-08 07:35:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 286.98846435546875,
+              "base": 1.0,
+              "final": 0.9820196032524109,
+              "change": -0.01798039674758911,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 326,
+              "time": "2023-06-05 09:05:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 287.0021057128906,
+              "base": 1.0,
+              "final": 0.9820196628570557,
+              "change": -0.017980337142944336,
+              "direction_hint": "needs_airside_context"
+            }
+          ],
+          "reheat": [
+            {
+              "step": 664,
+              "time": "2023-06-06 13:15:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.01898193359375,
+              "base": 0.98101806640625,
+              "final": 0.9994674324989319,
+              "change": 0.018449366092681885,
+              "direction_hint": "ahu_off"
+            },
+            {
+              "step": 420,
+              "time": "2023-06-05 16:55:00",
+              "zone": "VAV_21",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.019775390625,
+              "base": 0.980224609375,
+              "final": 0.9986734390258789,
+              "change": 0.018448829650878906,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 294,
+              "time": "2023-06-05 06:25:00",
+              "zone": "VAV_20",
+              "ahu": "ahu_2",
+              "actuator": "reheat",
+              "zone_temp_k": 292.02142333984375,
+              "base": 0.97857666015625,
+              "final": 0.9970243573188782,
+              "change": 0.018447697162628174,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 1167,
+              "time": "2023-06-08 07:10:00",
+              "zone": "VAV_27",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0216979980469,
+              "base": 0.978302001953125,
+              "final": 0.9967495203018188,
+              "change": 0.018447518348693848,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 1566,
+              "time": "2023-06-09 16:25:00",
+              "zone": "VAV_26",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0279846191406,
+              "base": 0.972015380859375,
+              "final": 0.990458607673645,
+              "change": 0.01844322681427002,
+              "direction_hint": "toward_band"
+            }
+          ]
+        }
+      }
+    },
+    "building_train_8/singapore_7": {
+      "pid_only": {
+        "score": 0.04015479496333033,
+        "all_steps": {
+          "damper": {
+            "samples": 60480,
+            "low_pct": 49.279100529100525,
+            "high_pct": 2.0750661375661377,
+            "near_limit_pct": 51.354166666666664
+          },
+          "reheat": {
+            "samples": 60480,
+            "low_pct": 98.17129629629629,
+            "high_pct": 1.0747354497354498,
+            "near_limit_pct": 99.24603174603175
+          }
+        },
+        "comfort_steps": {
+          "damper": {
+            "samples": 23400,
+            "low_pct": 38.2991452991453,
+            "high_pct": 5.072649572649572,
+            "near_limit_pct": 43.37179487179487
+          },
+          "reheat": {
+            "samples": 23400,
+            "low_pct": 95.85897435897436,
+            "high_pct": 2.6623931623931627,
+            "near_limit_pct": 98.52136752136752
+          }
+        }
+      },
+      "ahu_by_zone": {
+        "VAV_1": "ahu_1",
+        "VAV_10": "ahu_1",
+        "VAV_11": "ahu_2",
+        "VAV_12": "ahu_2",
+        "VAV_13": "ahu_2",
+        "VAV_14": "ahu_2",
+        "VAV_15": "ahu_2",
+        "VAV_16": "ahu_2",
+        "VAV_17": "ahu_2",
+        "VAV_18": "ahu_2",
+        "VAV_19": "ahu_2",
+        "VAV_2": "ahu_1",
+        "VAV_20": "ahu_2",
+        "VAV_21": "ahu_3",
+        "VAV_22": "ahu_3",
+        "VAV_23": "ahu_3",
+        "VAV_24": "ahu_3",
+        "VAV_25": "ahu_3",
+        "VAV_26": "ahu_3",
+        "VAV_27": "ahu_3",
+        "VAV_28": "ahu_3",
+        "VAV_29": "ahu_3",
+        "VAV_3": "ahu_1",
+        "VAV_30": "ahu_3",
+        "VAV_4": "ahu_1",
+        "VAV_5": "ahu_1",
+        "VAV_6": "ahu_1",
+        "VAV_7": "ahu_1",
+        "VAV_8": "ahu_1",
+        "VAV_9": "ahu_1"
+      },
+      "e2a_75": {
+        "score": 0.03236264224566791,
+        "comfort_band_k": [
+          294.0,
+          297.0
+        ],
+        "largest_edits": {
+          "damper": [
+            {
+              "step": 319,
+              "time": "2023-10-16 08:30:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 287.0015563964844,
+              "base": 1.0,
+              "final": 0.9820196628570557,
+              "change": -0.017980337142944336,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 314,
+              "time": "2023-10-16 08:05:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 287.01483154296875,
+              "base": 1.0,
+              "final": 0.9820197224617004,
+              "change": -0.01798027753829956,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 305,
+              "time": "2023-10-16 07:20:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 287.03375244140625,
+              "base": 1.0,
+              "final": 0.98201984167099,
+              "change": -0.01798015832901001,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 384,
+              "time": "2023-10-16 13:55:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 287.12420654296875,
+              "base": 1.0,
+              "final": 0.9820203185081482,
+              "change": -0.017979681491851807,
+              "direction_hint": "needs_airside_context"
+            },
+            {
+              "step": 375,
+              "time": "2023-10-16 13:10:00",
+              "zone": "VAV_28",
+              "ahu": "ahu_3",
+              "actuator": "damper",
+              "zone_temp_k": 287.145263671875,
+              "base": 1.0,
+              "final": 0.9820204377174377,
+              "change": -0.017979562282562256,
+              "direction_hint": "needs_airside_context"
+            }
+          ],
+          "reheat": [
+            {
+              "step": 362,
+              "time": "2023-10-16 12:05:00",
+              "zone": "VAV_30",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0316162109375,
+              "base": 0.9683837890625,
+              "final": 0.9868245124816895,
+              "change": 0.018440723419189453,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 393,
+              "time": "2023-10-16 14:40:00",
+              "zone": "VAV_21",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0365295410156,
+              "base": 0.963470458984375,
+              "final": 0.981907844543457,
+              "change": 0.01843738555908203,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 1446,
+              "time": "2023-10-20 06:25:00",
+              "zone": "VAV_21",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0380859375,
+              "base": 0.9619140625,
+              "final": 0.9803503751754761,
+              "change": 0.018436312675476074,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 361,
+              "time": "2023-10-16 12:00:00",
+              "zone": "VAV_21",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0389099121094,
+              "base": 0.961090087890625,
+              "final": 0.9795258045196533,
+              "change": 0.01843571662902832,
+              "direction_hint": "toward_band"
+            },
+            {
+              "step": 348,
+              "time": "2023-10-16 10:55:00",
+              "zone": "VAV_21",
+              "ahu": "ahu_3",
+              "actuator": "reheat",
+              "zone_temp_k": 292.0390930175781,
+              "base": 0.960906982421875,
+              "final": 0.9793425798416138,
+              "change": 0.01843559741973877,
+              "direction_hint": "toward_band"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

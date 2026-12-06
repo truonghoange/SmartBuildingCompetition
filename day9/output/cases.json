@@ -1,0 +1,76 @@
+{
+  "TC2": {
+    "scenario": "building_train_8/phoenix_4 (Val-Fast 2016 bước)",
+    "lb_pid_best": 0.08582352414230134,
+    "lb_e2a": 0.07449672816013235,
+    "delta_pct": -13.197775429715952,
+    "occ_damper_pid": 0.3569050809308791,
+    "occ_damper_e2a": 0.3154131833970239,
+    "occ_reheat_pid": 0.10797506955257119,
+    "occ_reheat_e2a": 0.08249787595887957,
+    "kwh": {
+      "blower_w": [
+        3115.0133593533833,
+        2592.5773584976196
+      ],
+      "ac_w": [
+        -3964.1487737579346,
+        -3696.6043679835
+      ],
+      "gas_w": [
+        2330.1574731038413,
+        1750.7586692911784
+      ],
+      "pump_w": [
+        59.57057932258149,
+        45.82731007498503
+      ]
+    },
+    "occ_comfort_loss": [
+      96.99446392818474,
+      84.11454137772073
+    ],
+    "energy_carbon_loss": [
+      76.02576042220478,
+      66.07086257866216
+    ],
+    "best_day": 2
+  },
+  "TB2": [
+    {
+      "scenario": "building_train_7__atlanta_8",
+      "hot_occ_steps": 338,
+      "reheat_up_when_hot_pct": 100.0,
+      "mean_dr_when_hot": 0.19997654758261504
+    },
+    {
+      "scenario": "building_train_7__denver_5",
+      "hot_occ_steps": 3906,
+      "reheat_up_when_hot_pct": 100.0,
+      "mean_dr_when_hot": 0.19997710619776052
+    },
+    {
+      "scenario": "building_train_8__fairbanks_8",
+      "hot_occ_steps": 405,
+      "reheat_up_when_hot_pct": 100.0,
+      "mean_dr_when_hot": 0.1999776644471251
+    },
+    {
+      "scenario": "building_train_8__phoenix_4",
+      "hot_occ_steps": 5420,
+      "reheat_up_when_hot_pct": 100.0,
+      "mean_dr_when_hot": 0.1999683694096069
+    },
+    {
+      "scenario": "building_train_8__singapore_7",
+      "hot_occ_steps": 5147,
+      "reheat_up_when_hot_pct": 100.0,
+      "mean_dr_when_hot": 0.19997584333414242
+    }
+  ],
+  "TB2_pick": {
+    "scenario": "building_train_8__phoenix_4",
+    "room": "room_20",
+    "day": 6
+  }
+}

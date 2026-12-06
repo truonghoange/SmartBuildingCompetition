@@ -1,0 +1,63 @@
+E2b .mean/0.2 update 0: 0.053445
+E2b .mean/0.4 update 0: 0.053445
+building_train_8/singapore_7: {'25': 0.11073570381591033}
+building_train_8/fairbanks_8: {'25': 0.0714149323246111}
+building_train_8/phoenix_4: {'25': 0.18535768302050154}
+building_train_7/atlanta_8: {'25': 0.05599137603587137}
+building_train_7/denver_5: {'25': 0.025799173510657216}
+E2b .mean/0.2 update 25: 0.089860
+building_train_8/fairbanks_8: {'25': 0.06509584662201214}
+building_train_8/singapore_7: {'25': 0.08772382340298608}
+building_train_8/phoenix_4: {'25': 0.17527707587394786}
+building_train_7/denver_5: {'25': 0.0329488122758876}
+building_train_7/atlanta_8: {'25': 0.05741168164999657}
+E2b .mean/0.4 update 25: 0.083691
+building_train_8/fairbanks_8: {'50': 0.07151361497900714}
+building_train_8/phoenix_4: {'50': 0.18202599063287733}
+building_train_8/singapore_7: {'50': 0.09742819060634897}
+building_train_7/denver_5: {'50': 0.03492286227425926}
+building_train_7/atlanta_8: {'50': 0.056427639172352786}
+E2b .mean/0.2 update 50: 0.088464
+building_train_8/phoenix_4: {'50': 0.1510940886455229}
+building_train_8/singapore_7: {'50': 0.11560048162486793}
+building_train_8/fairbanks_8: {'50': 0.0668367988572942}
+building_train_7/denver_5: {'50': 0.03633186501732264}
+building_train_7/atlanta_8: {'50': 0.06147288187643938}
+E2b .mean/0.4 update 50: 0.086267
+building_train_8/singapore_7: {'75': 0.12704874130636182}
+building_train_8/phoenix_4: {'75': 0.17773425528211942}
+building_train_8/fairbanks_8: {'75': 0.0706310305301038}
+building_train_7/denver_5: {'75': 0.031948957288730324}
+building_train_7/atlanta_8: {'75': 0.056344755911882635}
+E2b .mean/0.2 update 75: 0.092742
+building_train_8/phoenix_4: {'75': 0.18032213631609356}
+building_train_8/fairbanks_8: {'75': 0.06502524946607458}
+building_train_8/singapore_7: {'75': 0.11913160797070077}
+building_train_7/denver_5: {'75': 0.03615249587663595}
+building_train_7/atlanta_8: {'75': 0.06012075252064574}
+E2b .mean/0.4 update 75: 0.092150
+building_train_8/singapore_7: {'100': 0.1061921902907886}
+building_train_8/fairbanks_8: {'100': 0.07059494517058723}
+building_train_8/phoenix_4: {'100': 0.17650346632159108}
+building_train_7/denver_5: {'100': 0.03241931555283143}
+building_train_7/atlanta_8: {'100': 0.05645159493572587}
+E2b .mean/0.2 update 100: 0.088432
+building_train_8/singapore_7: {'100': 0.12227318898108917}
+building_train_8/phoenix_4: {'100': 0.16519588157231727}
+building_train_8/fairbanks_8: {'100': 0.06607055157967677}
+building_train_7/denver_5: {'100': 0.038743744812336445}
+building_train_7/atlanta_8: {'100': 0.061182435069864614}
+E2b .mean/0.4 update 100: 0.090693
+building_train_8/fairbanks_8: {'120': 0.07081945919200071}
+building_train_8/phoenix_4: {'120': 0.17152720130478782}
+building_train_8/singapore_7: {'120': 0.10916280776785474}
+building_train_7/atlanta_8: {'120': 0.05645176954236658}
+building_train_7/denver_5: {'120': 0.03614056701704542}
+E2b .mean/0.2 update 120: 0.088820
+building_train_8/phoenix_4: {'120': 0.16843275904975155}
+building_train_8/singapore_7: {'120': 0.1198687874827045}
+building_train_8/fairbanks_8: {'120': 0.06422487789954869}
+building_train_7/atlanta_8: {'120': 0.06122657999427492}
+building_train_7/denver_5: {'120': 0.04111726387585604}
+E2b .mean/0.4 update 120: 0.090974
+Best checkpoint: E2a .sum/0.2, update 75

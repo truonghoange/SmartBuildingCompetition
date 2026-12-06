@@ -1,0 +1,202 @@
+{
+  "selection": {
+    "selected_on": "val_full",
+    "selection_rule": "lowest paired mean score, keep PID on a tie",
+    "selected": "e2a",
+    "best_residual": "e2a",
+    "mean_scores": {
+      "pid_best": 0.050382415892924914,
+      "e2a": 0.048648457768300166,
+      "e2c": 0.05020499535372358
+    },
+    "actor": "team_hvac\\results\\day6\\e2a_precondition60_provisional\\actor_0075.json",
+    "actor_sha256": "623a7ae60f1027b50e53eb504693cb30be358cd6f8f66fe6dcb70f739228464a",
+    "pid_lock_sha256": "bb381004ac91832707130b516bedab969142da677bd60ab1bc5eb49d69eef15b"
+  },
+  "scores": {
+    "pid_water": {
+      "candidate": {
+        "kind": "pid_water"
+      },
+      "seed": 42,
+      "steps_per_scenario": 8640,
+      "scenarios": {
+        "building_train_4/atlanta_5": {
+          "score": 0.029604878780609443,
+          "steps": 8640,
+          "mean_actor_ms": 0.00046545137593057007
+        },
+        "building_train_4/denver_2": {
+          "score": 0.053888404714495484,
+          "steps": 8640,
+          "mean_actor_ms": 0.00044484951794637945
+        },
+        "building_train_4/fairbanks_4": {
+          "score": 0.03292763203024686,
+          "steps": 8640,
+          "mean_actor_ms": 0.0004482175970426599
+        },
+        "building_train_4/phoenix_8": {
+          "score": 0.03024052269379575,
+          "steps": 8640,
+          "mean_actor_ms": 0.0004206250078250714
+        },
+        "building_train_4/singapore_3": {
+          "score": 0.03493111821588202,
+          "steps": 8640,
+          "mean_actor_ms": 0.00032289351607956904
+        },
+        "building_train_5/atlanta_6": {
+          "score": 0.030351394168095926,
+          "steps": 8640,
+          "mean_actor_ms": 0.0004711805403261409
+        },
+        "building_train_5/denver_3": {
+          "score": 0.04286991190705462,
+          "steps": 8640,
+          "mean_actor_ms": 0.00045013888102066294
+        },
+        "building_train_5/fairbanks_5": {
+          "score": 0.016879498928352,
+          "steps": 8640,
+          "mean_actor_ms": 0.0002618981663241963
+        },
+        "building_train_5/phoenix_1": {
+          "score": 0.033006187861419824,
+          "steps": 8640,
+          "mean_actor_ms": 0.00037848379145510045
+        },
+        "building_train_5/singapore_4": {
+          "score": 0.08111978828006883,
+          "steps": 8640,
+          "mean_actor_ms": 0.00035806711838193696
+        }
+      },
+      "mean_score": 0.03858193375800208,
+      "max_scenario_mean_actor_ms": 0.0004711805403261409
+    },
+    "pid_best": {
+      "candidate": {
+        "kind": "pid_best"
+      },
+      "seed": 42,
+      "steps_per_scenario": 8640,
+      "scenarios": {
+        "building_train_4/atlanta_5": {
+          "score": 0.02858274798263107,
+          "steps": 8640,
+          "mean_actor_ms": 0.00043394676999418554
+        },
+        "building_train_4/denver_2": {
+          "score": 0.05334207177213157,
+          "steps": 8640,
+          "mean_actor_ms": 0.0004665393459146327
+        },
+        "building_train_4/fairbanks_4": {
+          "score": 0.032450690795514624,
+          "steps": 8640,
+          "mean_actor_ms": 0.00043886572661398933
+        },
+        "building_train_4/phoenix_8": {
+          "score": 0.029890087950028243,
+          "steps": 8640,
+          "mean_actor_ms": 0.00042025462831858293
+        },
+        "building_train_4/singapore_3": {
+          "score": 0.02951369271967213,
+          "steps": 8640,
+          "mean_actor_ms": 0.00032593751694986605
+        },
+        "building_train_5/atlanta_6": {
+          "score": 0.022544801316542434,
+          "steps": 8640,
+          "mean_actor_ms": 0.00045322914359160305
+        },
+        "building_train_5/denver_3": {
+          "score": 0.04286293885866533,
+          "steps": 8640,
+          "mean_actor_ms": 0.0004469676026827882
+        },
+        "building_train_5/fairbanks_5": {
+          "score": 0.01676904008380962,
+          "steps": 8640,
+          "mean_actor_ms": 0.0003698495472943048
+        },
+        "building_train_5/phoenix_1": {
+          "score": 0.032969929793491747,
+          "steps": 8640,
+          "mean_actor_ms": 0.00028398149896491777
+        },
+        "building_train_5/singapore_4": {
+          "score": 0.061136374249688874,
+          "steps": 8640,
+          "mean_actor_ms": 0.00036818289362161995
+        }
+      },
+      "mean_score": 0.035006237552217566,
+      "max_scenario_mean_actor_ms": 0.0004665393459146327
+    },
+    "e2a": {
+      "candidate": {
+        "kind": "e2a",
+        "actor_path": "F:\\Hoc_Tap_UET\\MachineLearning\\Smart_Building_competition\\team_hvac\\results\\day6\\e2a_precondition60_provisional\\actor_0075.json"
+      },
+      "seed": 42,
+      "steps_per_scenario": 8640,
+      "scenarios": {
+        "building_train_4/atlanta_5": {
+          "score": 0.028615033493099996,
+          "steps": 8640,
+          "mean_actor_ms": 0.15580388888388874
+        },
+        "building_train_4/denver_2": {
+          "score": 0.05339675367109601,
+          "steps": 8640,
+          "mean_actor_ms": 0.1575695833602603
+        },
+        "building_train_4/fairbanks_4": {
+          "score": 0.03226229940213885,
+          "steps": 8640,
+          "mean_actor_ms": 0.15472027778750325
+        },
+        "building_train_4/phoenix_8": {
+          "score": 0.029737084472094572,
+          "steps": 8640,
+          "mean_actor_ms": 0.15515318288542537
+        },
+        "building_train_4/singapore_3": {
+          "score": 0.029007174970458724,
+          "steps": 8640,
+          "mean_actor_ms": 0.1592486226930608
+        },
+        "building_train_5/atlanta_6": {
+          "score": 0.02160689529319126,
+          "steps": 8640,
+          "mean_actor_ms": 0.19661017362674707
+        },
+        "building_train_5/denver_3": {
+          "score": 0.042847047220337414,
+          "steps": 8640,
+          "mean_actor_ms": 0.1910635763709723
+        },
+        "building_train_5/fairbanks_5": {
+          "score": 0.016726279028795137,
+          "steps": 8640,
+          "mean_actor_ms": 0.1457802777811897
+        },
+        "building_train_5/phoenix_1": {
+          "score": 0.03300667498341644,
+          "steps": 8640,
+          "mean_actor_ms": 0.14840104166877507
+        },
+        "building_train_5/singapore_4": {
+          "score": 0.05578080590346433,
+          "steps": 8640,
+          "mean_actor_ms": 0.14510372684652692
+        }
+      },
+      "mean_score": 0.034298604843809276,
+      "max_scenario_mean_actor_ms": 0.19661017362674707
+    }
+  }
+}
