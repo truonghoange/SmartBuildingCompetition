@@ -1,5 +1,5 @@
 {
-  "created_at_local": "2026-12-06T19:14:36.284645+07:00",
+  "created_at_local": "2026-12-07T10:13:29.265731+07:00",
   "files": {
     "day1&2_upload/DATA_NOTE.md": "e4d1f203deca473de1c020a56f54c772ca094e0a9f0db5283a482d7d1486651d",
     "day1&2_upload/day2_e0_full_8640_metrics.csv": "c11012cc9bc68b3d229ad491144439372ba26e7dc98667869845d45932d635ea",
@@ -42,6 +42,8 @@
     "team_hvac/controllers/pid_best_locked.json": "bb381004ac91832707130b516bedab969142da677bd60ab1bc5eb49d69eef15b",
     "team_hvac/controllers/rule_pid.py": "69c1ac71a31499e128f67d1a7ae241f3a767b1ace4cbf5c3613eb7f49e0539dd",
     "team_hvac/docs/bao_cao_ngay_4_ppo.md": "6cc6f047db9485c420bbdf25be2850c8934dfeb52c1a5ace6310695da8e7ffda",
+    "team_hvac/docs/chien_day6_pid.md": "8336b7b04ce4fff0616bee23b2315351afbcea9acf993fd40d2f97c78285d819",
+    "team_hvac/docs/chien_day7_vav_ahu.md": "b1b300a9149f0dd893ba5612ad6386cb74342dc8be0c84cfd34d189060744e84",
     "team_hvac/docs/ghi_chu_bao_ve.md": "2c1a09d7bdea9b2ee96cea33353a43f67d4e5012f6b280e23704b809c29e62aa",
     "team_hvac/docs/leaderboard_snaps/README.md": "803101e22a87c5637f04f1b22b455ec08a5174ddc74cc111fd47f669b7169792",
     "team_hvac/docs/nhat_ky.md": "3c94506e61ae0bd91eade9d1a47cb1f63b60e538e54d67adb764daffd3415b67",
@@ -50,7 +52,7 @@
     "team_hvac/final/config.json": "8facc7ec0d65ee36c573f7455e10c9288ceea0634df4d76c3a9763935087cd73",
     "team_hvac/Final_Submission.ipynb": "fb236867ec1b20e61265deced7c4b1e4b7952344592d535121483ec3fb22f0e7",
     "team_hvac/README.md": "e71296a45d23c6672b5fc6968c8fbbc52d5e7cc951fe80e25c717c908dfb14dc",
-    "team_hvac/requirements.txt": "97fe9ae8848d02b5d6cdfca5be35f13771524fec450f7c50124d64d7494876ff",
+    "team_hvac/requirements.txt": "333f7520b25f554d29f8cee3977005ec3f46a5d09157fca6574f5bfba82a9431",
     "team_hvac/results/day10/g4_lock.json": "2e8e4bd0942c938916c391e7922e8cd24b777c136bc1a3729fc9482d672e957f",
     "team_hvac/results/day10/holdout_comparison.json": "f24fc121f385b0033df8e3af4a2227380040ccc1977555efb6a60791e2bd0380",
     "team_hvac/results/day10/score_leaderboard.log": "8209ae8ef64f1b078683f9e0ba7658731277a4a6665e4585715f7f14741b0cfe",
@@ -112,7 +114,7 @@
     "team_hvac/tools/build_residual_submission.py": "07290e623d9e295ab14def2c9966d91c4fa0f12cbcf39cb7ade332d507caef15",
     "team_hvac/tools/clean_repro.py": "02b84562c9f53e34471d5374eebcb7a0f9ef0b1027e106c3731f53eb9104323e",
     "team_hvac/tools/day7_vav_probe.py": "90c7b9162d9fce8cbd30552020b4b214b53983ad1f151aba3cfd87fc9c95b2bc",
-    "team_hvac/tools/finalize_project.py": "68b30d8ec0fbbe371ae4eb04abbd393815c6a6484bda7e6c19a2dc18f3bc387c",
+    "team_hvac/tools/finalize_project.py": "91a1c949da65188135fb63b2776f1d1c9bb5d14ff81c2c96e6dd0099f8e53d80",
     "team_hvac/tools/pack_final.py": "c94b4fd4496ac6c6cd0be3f12099396bb52bd5dae45452f87dc6bcde64fa73c5",
     "team_hvac/tools/plot_day8.py": "180eb33ec942f75de145f0b5cfebcec11374a7c4a61f487856eabee26c339085",
     "team_hvac/tools/prepare_final.py": "bfccc0ae94fa511702f3aae1d333c55a4c530d59989bbd48040a3c20dabe5f76",

@@ -214,7 +214,7 @@ def environment():
     (ROOT / "team_hvac/requirements.txt").write_text(
         "# Versions observed in the verified local environment; Python 3.13, Windows.\n"
         "# Install the starter kit at the recorded commit separately (see README).\n"
-        "\n".join(f"{n}=={v}" for n, v in versions.items()) + "\n", encoding="utf-8")
+        + "\n".join(f"{n}=={v}" for n, v in versions.items()) + "\n", encoding="utf-8")
     write(EVIDENCE / "environment.json", {"python": sys.version, "platform": platform.platform(), "packages": versions,
                                           "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5"})
 
