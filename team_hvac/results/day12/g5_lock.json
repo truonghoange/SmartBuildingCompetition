@@ -1,0 +1,30 @@
+{
+  "locked_at_local": "2026-12-06T19:07:22.556092+07:00",
+  "selection": "E2a checkpoint 75",
+  "selected_scale": 0.2,
+  "decision_source": "team_hvac/results/day11/decision.json",
+  "actor_sha256": "623a7ae60f1027b50e53eb504693cb30be358cd6f8f66fe6dcb70f739228464a",
+  "notebook_sha256": "fb236867ec1b20e61265deced7c4b1e4b7952344592d535121483ec3fb22f0e7",
+  "reused_kaggle_submission": 59343573,
+  "code_sha256": {
+    "team_hvac/controllers/day4_pid.py": "37c264bbe43b47fa19794f282042766aa4f7396b0aeaed42120997911f8e3696",
+    "team_hvac/controllers/rule_pid.py": "69c1ac71a31499e128f67d1a7ae241f3a767b1ace4cbf5c3613eb7f49e0539dd",
+    "team_hvac/rl/ahu_inference.py": "288bf99a12193a46f88def982ef5b557b0ccb5f963e47d9af4f8b330fbbbca57",
+    "team_hvac/rl/ahu_ppo.py": "c4f912320941a1a24c90b8696b122c4d0bdf8faca3990f418b0cdbc6366ea0e2",
+    "team_hvac/rl/features.py": "0f371f3f3d0300b75301adc81ed571291d7611b6387e814cea7513b95dc4c42e",
+    "team_hvac/rl/numpy_actor.py": "dbec1955561c15359667256ee08986278efa3df4bafce4a945603b97fc96482f",
+    "team_hvac/rl/per_zone_actor_critic.py": "aa8a47b01ff2ecccca1ea2396530c975a0a325de94c75d17a5b72b3c473f88b8",
+    "team_hvac/rl/ppo_trainer.py": "c51c6c7abf9a1fecd76f64d4140e2248515eae8ca91e99258ff3d0f142ccc4be",
+    "team_hvac/rl/run_day10.py": "8300f8fbd9fd01c7e5b7c31ab496da58a9af88b8ab40fed1eda16c363f61c237",
+    "team_hvac/rl/run_day11.py": "eae7f4264b95ed4de8724019a4f681738c7536ad842adbd30511574dcf4318b8",
+    "team_hvac/rl/run_day5.py": "b378dc4fd2f66dd1ab1cfc5069dbf66012ba0fdb367e522d4389aaa279db93e9",
+    "team_hvac/rl/run_day7.py": "4fe9f4a33c2468491297b21b5925f9cd155823d9fa087e85d9e96fcd42667e84",
+    "team_hvac/rl/run_e2.py": "22af8bcbebea9ff9a61e8ddd09713a0a8b208e12f253706020ffdddb01f3e813",
+    "team_hvac/rl/run_e2c.py": "82b3a7f9d84e89686a9ca59541bdb5361dad085159d971cae561815b850861c4",
+    "team_hvac/rl/score_candidates.py": "c4c154b6412eb51a11562b3158babab2f0072fd5870a430dc986a9860f39ce6f",
+    "team_hvac/rl/wrapper.py": "da8a7be05ee735f32ee47be8887c0ffa12dfe471315c4b0a9cf0d53d8f178b96",
+    "team_hvac/Final_Submission.ipynb": "fb236867ec1b20e61265deced7c4b1e4b7952344592d535121483ec3fb22f0e7",
+    "team_hvac/final/actor_numpy.json": "623a7ae60f1027b50e53eb504693cb30be358cd6f8f66fe6dcb70f739228464a",
+    "team_hvac/controllers/pid_best_locked.json": "bb381004ac91832707130b516bedab969142da677bd60ab1bc5eb49d69eef15b"
+  }
+}

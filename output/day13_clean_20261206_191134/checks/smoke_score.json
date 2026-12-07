@@ -1,0 +1,18 @@
+{
+  "candidate": {
+    "kind": "e2a",
+    "actor_path": "F:\\Hoc_Tap_UET\\MachineLearning\\Smart_Building_competition\\output\\day13_clean_20261206_191134\\team_hvac\\final\\actor_numpy.json",
+    "vav_scale": 0.2
+  },
+  "seed": 42,
+  "steps_per_scenario": 384,
+  "scenarios": {
+    "building_train_7/denver_5": {
+      "score": 0.008688616268311003,
+      "steps": 384,
+      "mean_actor_ms": 0.06930807311770575
+    }
+  },
+  "mean_score": 0.008688616268311003,
+  "max_scenario_mean_actor_ms": 0.06930807311770575
+}

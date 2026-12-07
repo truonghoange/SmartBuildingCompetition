@@ -1,0 +1,15 @@
+test_permutation_preserves_predictions_and_numpy_matches (test_ahu_ppo.AHUPPOTests.test_permutation_preserves_predictions_and_numpy_matches) ... ok
+test_zero_scale_preserves_exact_action_on_real_simulator (test_ahu_ppo.AHUPPOTests.test_zero_scale_preserves_exact_action_on_real_simulator) ... ok
+test_actor_follows_zone_permutation_and_critic_does_not_change (test_per_zone_ppo.PerZonePPOTests.test_actor_follows_zone_permutation_and_critic_does_not_change) ... ok
+test_gae_uses_time_limit_value_and_cuts_trace_at_reset (test_per_zone_ppo.PerZonePPOTests.test_gae_uses_time_limit_value_and_cuts_trace_at_reset) ... ok
+test_mean_ratio_counts_only_available_action_channels (test_per_zone_ppo.PerZonePPOTests.test_mean_ratio_counts_only_available_action_channels) ... ok
+test_mixed_buildings_match_unpadded_predictions (test_per_zone_ppo.PerZonePPOTests.test_mixed_buildings_match_unpadded_predictions) ... ok
+test_numpy_export_matches_pytorch_residuals (test_per_zone_ppo.PerZonePPOTests.test_numpy_export_matches_pytorch_residuals) ... ok
+test_squashed_log_prob_matches_change_of_variables (test_per_zone_ppo.PerZonePPOTests.test_squashed_log_prob_matches_change_of_variables) ... ok
+test_only_available_zone_channels_are_adjusted_and_clipped (test_residual_wrapper.ResidualWrapperTests.test_only_available_zone_channels_are_adjusted_and_clipped) ... ok
+test_zero_correction_matches_pid_on_both_buildings (test_residual_wrapper.ResidualWrapperTests.test_zero_correction_matches_pid_on_both_buildings) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 56.399s
+
+OK

@@ -1,0 +1,30 @@
+{
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.2.6",
+    "numba": "0.61.2",
+    "pandas": "2.3.2",
+    "matplotlib": "3.10.8",
+    "gymnasium": "1.2.0",
+    "gin-config": "0.5.0",
+    "opencv-python": "4.13.0.92",
+    "protobuf": "5.29.6",
+    "pillow": "11.3.0",
+    "pytz": "2025.2",
+    "holidays": "0.95",
+    "plotly": "6.6.0",
+    "seaborn": "0.13.2",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.6.1",
+    "pyyaml": "6.0.2",
+    "absl-py": "1.4.0",
+    "importlib_resources": "7.1.0",
+    "imageio": "2.37.3",
+    "tqdm": "4.67.3",
+    "torch": "2.15.0+cpu",
+    "nbformat": "5.10.4",
+    "optuna": "5.1.0"
+  },
+  "starter_kit_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5"
+}

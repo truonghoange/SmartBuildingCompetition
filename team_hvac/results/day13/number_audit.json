@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-06T19:13:08.417853+07:00",
+  "checks": [
+    {
+      "source": "day8/e2a_val_full/scores.json",
+      "key": "pid_only",
+      "mean": 0.050382415892924914,
+      "n": 10,
+      "steps": 8640
+    },
+    {
+      "source": "day8/e2a_val_full/scores.json",
+      "key": "75",
+      "mean": 0.048648457768300166,
+      "n": 10,
+      "steps": 8640
+    },
+    {
+      "source": "day10/holdout_comparison.json",
+      "key": "pid_water",
+      "mean": 0.03858193375800208,
+      "n": 10,
+      "steps": 8640
+    },
+    {
+      "source": "day10/holdout_comparison.json",
+      "key": "pid_best",
+      "mean": 0.035006237552217566,
+      "n": 10,
+      "steps": 8640
+    },
+    {
+      "source": "day10/holdout_comparison.json",
+      "key": "e2a",
+      "mean": 0.034298604843809276,
+      "n": 10,
+      "steps": 8640
+    }
+  ],
+  "actor_sha256_verified": true,
+  "pid_sha256_verified": true,
+  "split_disjointness": true,
+  "pid_csv_crosscheck": "all 8 policies, 80 rows",
+  "sources": {
+    "day3/input/splits.json": "aac3d5afcb92c20c89077f7f2f8c61b7258e128773b80b73e8ea8e93e8bff8e6",
+    "day1&2_upload/day2_e0_full_8640_metrics.csv": "c11012cc9bc68b3d229ad491144439372ba26e7dc98667869845d45932d635ea",
+    "day5/output/val_full/val_full_8640_policy.csv": "ba18dc67634ba90d1447de745fc2363923e61eacfbccaceb8c81c25e7afb222c",
+    "day5/output/val_full/val_full_8640_scenario.csv": "c42c286a260266abf02a57cfb6146f9e165e2693a0fe7a95838a511bda06440b",
+    "team_hvac/results/day7/comparison.json": "47e8c9168f2075e589a0c4c2a721c71be268df374ebf4eeed5b9044e4eddebb5",
+    "team_hvac/results/day8/e2a_val_full/scores.json": "20a167d5fb9f9c07ff34ac86c4e699fe88dc06a470f216a32a339af24a36cf6e",
+    "team_hvac/results/day8/e2c/val_full.json": "399b72080ccc152974c69c7809a94c1ffb95a5bcbbd42807f215e9adbf313b8e",
+    "team_hvac/results/day8/e2c/selection.json": "c3e486e19c73e31966b013a7fa0b2522c26eace1df0504cd12b9d453bcca5594",
+    "team_hvac/results/day10/g4_lock.json": "2e8e4bd0942c938916c391e7922e8cd24b777c136bc1a3729fc9482d672e957f",
+    "team_hvac/results/day10/holdout_comparison.json": "f24fc121f385b0033df8e3af4a2227380040ccc1977555efb6a60791e2bd0380",
+    "team_hvac/results/day11/decision.json": "4e9e53f227e276e0289d13f0fb6961bd57e24253fbbc9bf34a1061f955b27e49",
+    "team_hvac/results/day12/kaggle_status.json": "11847e79e045f20ecf55f798eb2741b90fb10bc64069f7a74b8fcdad3e76cf6f",
+    "team_hvac/results/day12/leaderboard.json": "bc81f2b264aba58c797ded12f6e1cfc01393fa9768a255ee010d2928c0dbc78c"
+  },
+  "limitations": [
+    "Single evaluation seed for final PPO comparisons; no confidence intervals.",
+    "Chau's rerun PID baseline and shipped baseline_returns.json differ; never pool them.",
+    "The separate physics branch previously inspected All-30; its Hold-out is not pristine.",
+    "No Pure-PPO experiment exists in the supplied record; do not invent that ablation."
+  ]
+}

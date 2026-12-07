@@ -1,0 +1,7 @@
+{
+  "pid": "Precondition60PID",
+  "actor": "actor_numpy.json",
+  "scale": 0.2,
+  "seed": 42,
+  "g5_lock": "../results/day12/g5_lock.json"
+}

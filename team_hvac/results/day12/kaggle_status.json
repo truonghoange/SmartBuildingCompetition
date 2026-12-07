@@ -1,0 +1,178 @@
+{
+  "observed_at_local": "2026-12-06T19:03:04.767073+07:00",
+  "competition": "neurips-2026-smart-buildings",
+  "source": "Kaggle CLI ListSubmissions API",
+  "submissions": [
+    {
+      "ref": "59438828",
+      "fileName": "submission.parquet",
+      "date": "2026-12-06 11:33:33.820000",
+      "description": "",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": "",
+      "privateScore": ""
+    },
+    {
+      "ref": "59438424",
+      "fileName": "submission.parquet",
+      "date": "2026-12-06 11:24:18.523000",
+      "description": "Physics v10 + Hierarchical Residual AHU-PPO (v2 u20, Val-Full 10/10 -0.26%, Holdout 10/10 -0.51%)",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": "",
+      "privateScore": ""
+    },
+    {
+      "ref": "59424572",
+      "fileName": "submission.parquet",
+      "date": "2026-12-06 05:33:59.843000",
+      "description": "v10 guarded precool + Residual PPO update 18 (Kaggle pilot)",
+      "status": "SubmissionStatus.PENDING",
+      "publicScore": "",
+      "privateScore": ""
+    },
+    {
+      "ref": "59368067",
+      "fileName": "submission.parquet",
+      "date": "2026-12-05 00:21:48.887000",
+      "description": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.00922",
+      "privateScore": ""
+    },
+    {
+      "ref": "59343573",
+      "fileName": "submission.parquet",
+      "date": "2026-12-04 10:14:00.780000",
+      "description": "Day 10 Submission 3 - Val-Full selection",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.07085",
+      "privateScore": ""
+    },
+    {
+      "ref": "59306919",
+      "fileName": "submission.parquet",
+      "date": "2026-12-03 14:47:08.730000",
+      "description": "v3: v8 + lead30 + bias0.50 (Dev -1.60%, newtest30 ~-1.8%)",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.00968",
+      "privateScore": ""
+    },
+    {
+      "ref": "59304546",
+      "fileName": "submission.parquet",
+      "date": "2026-12-03 13:42:12.967000",
+      "description": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.07231",
+      "privateScore": ""
+    },
+    {
+      "ref": "59304501",
+      "fileName": "submission.parquet",
+      "date": "2026-12-03 13:40:44.880000",
+      "description": "Day 6 Submission 2 - locked Precondition60PID",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.07231",
+      "privateScore": ""
+    },
+    {
+      "ref": "59296494",
+      "fileName": "submission.parquet",
+      "date": "2026-12-03 09:44:34.120000",
+      "description": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.00938",
+      "privateScore": ""
+    },
+    {
+      "ref": "59287422",
+      "fileName": "submission.parquet",
+      "date": "2026-12-03 05:30:08.917000",
+      "description": "v2: v8 + ext30c + lead30 + bias0.24 (Dev -1.29%)",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.00972",
+      "privateScore": ""
+    },
+    {
+      "ref": "59243244",
+      "fileName": "submission.parquet",
+      "date": "2026-12-02 07:47:00.180000",
+      "description": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.00974",
+      "privateScore": ""
+    },
+    {
+      "ref": "59109838",
+      "fileName": "submission.parquet",
+      "date": "2026-11-29 15:16:13.257000",
+      "description": "baseline_PIDWater - official PIDWaterResetPolicy, default parameters",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.07414",
+      "privateScore": ""
+    },
+    {
+      "ref": "59092638",
+      "fileName": "submission.parquet",
+      "date": "2026-11-29 08:05:51.550000",
+      "description": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.00977",
+      "privateScore": ""
+    },
+    {
+      "ref": "59060884",
+      "fileName": "submission.parquet",
+      "date": "2026-11-28 16:22:14.143000",
+      "description": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.01001",
+      "privateScore": ""
+    },
+    {
+      "ref": "59035079",
+      "fileName": "submission.parquet",
+      "date": "2026-11-28 04:50:13.940000",
+      "description": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.01158",
+      "privateScore": ""
+    },
+    {
+      "ref": "58922724",
+      "fileName": "submission.parquet",
+      "date": "2026-11-26 02:50:05.013000",
+      "description": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.06203",
+      "privateScore": ""
+    },
+    {
+      "ref": "58892100",
+      "fileName": "submission.parquet",
+      "date": "2026-11-25 14:17:25.030000",
+      "description": "",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.06144",
+      "privateScore": ""
+    },
+    {
+      "ref": "58866246",
+      "fileName": "submission.parquet",
+      "date": "2026-11-25 04:12:06.687000",
+      "description": "Optuna PID Water Reset plus per-zone residual PPO epsilon 2 seed 42",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.06203",
+      "privateScore": ""
+    }
+  ],
+  "day10_verified": {
+    "ref": "59343573",
+    "fileName": "submission.parquet",
+    "date": "2026-12-04 10:14:00.780000",
+    "description": "Day 10 Submission 3 - Val-Full selection",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.07085",
+    "privateScore": ""
+  }
+}

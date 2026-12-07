@@ -1,2 +1,18 @@
 # Preserve approved Kaggle notebook bytes so staged files match the recorded SHA-256.
 team_hvac/results/day10/kaggle_upload/*.ipynb -text whitespace=cr-at-eol
+
+# Preserve frozen source and evidence bytes across operating systems (SHA-256 audit).
+team_hvac/controllers/*.py -text whitespace=cr-at-eol
+team_hvac/controllers/*.json -text whitespace=cr-at-eol
+team_hvac/rl/*.py -text whitespace=cr-at-eol
+team_hvac/final/* -text whitespace=cr-at-eol
+team_hvac/Final_Submission.ipynb -text whitespace=cr-at-eol
+team_hvac/results/**/*.json -text whitespace=cr-at-eol
+day3/input/splits.json -text whitespace=cr-at-eol
+day1&2_upload/*.csv -text whitespace=cr-at-eol
+day5/output/val_full/*.csv -text whitespace=cr-at-eol
+output/day14/** -text whitespace=cr-at-eol
+
+*.pdf binary
+*.zip binary
+*.png binary

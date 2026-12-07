@@ -1,0 +1,25 @@
+{
+  "local_deliverables": "complete",
+  "day11": "one E4 experiment completed and decision recorded",
+  "day12": "G5 frozen; exact notebook reuses verified Kaggle Submission #3 if scale remains 0.2",
+  "day13": "source-isolation tests, final notebook parity, number audit and PDF review passed",
+  "day14": "local code/report/notebook handover packaged; human defense and school submission not claimed",
+  "external_remaining": [
+    "Select the two final Private LB submissions in Kaggle UI, considering the separate physics branch.",
+    "Human team review and defense; submit to the instructor at the actual destination."
+  ],
+  "unchanged": [
+    "starter-kit",
+    "separate temp physics branch",
+    "existing user edits and Git history"
+  ],
+  "artifacts": {
+    "code.zip": "b6be036620b22e43b2e8569dd3e96eaa87c8977675806f8b05831e01247c1d96",
+    "Final_Submission.ipynb": "fb236867ec1b20e61265deced7c4b1e4b7952344592d535121483ec3fb22f0e7",
+    "Ghi_Chu_Bao_Ve.md": "2c1a09d7bdea9b2ee96cea33353a43f67d4e5012f6b280e23704b809c29e62aa",
+    "README.md": "e71296a45d23c6672b5fc6968c8fbbc52d5e7cc951fe80e25c717c908dfb14dc",
+    "Report.html": "3bd672afd27743b158fc2cc3b2e1295455c2726ee43f1ac70e8c64b9e67c6bb0",
+    "Report.pdf": "5d14aca4665a546694a4fe0aa64f7ac2e6501d6d878472d19b14401720d6c4cd",
+    "source_manifest.json": "7aca6244c496c300dfdb41b980400e131d9eec2133870161c5a4e0f7e3699d25"
+  }
+}

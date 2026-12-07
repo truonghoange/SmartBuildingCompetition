@@ -1,0 +1,8 @@
+{
+  "experiment": "E4 conservative residual",
+  "dev_change_pct": 2.8401926247132225,
+  "val_fast_change_pct": 11.04389460070394,
+  "selected_scale": 0.2,
+  "status": "rejected_at_screen",
+  "full_evaluation_required": false
+}

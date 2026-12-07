@@ -1,0 +1,67 @@
+numpy==2.2.6# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+numba==0.61.2# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+pandas==2.3.2# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+matplotlib==3.10.8# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+gymnasium==1.2.0# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+gin-config==0.5.0# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+opencv-python==4.13.0.92# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+protobuf==5.29.6# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+pillow==11.3.0# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+pytz==2025.2# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+holidays==0.95# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+plotly==6.6.0# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+seaborn==0.13.2# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+scipy==1.17.1# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+scikit-learn==1.6.1# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+pyyaml==6.0.2# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+absl-py==1.4.0# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+importlib_resources==7.1.0# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+imageio==2.37.3# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+tqdm==4.67.3# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+torch==2.15.0+cpu# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+nbformat==5.10.4# Versions observed in the verified local environment; Python 3.13, Windows.
+# Install the starter kit at the recorded commit separately (see README).
+
+optuna==5.1.0

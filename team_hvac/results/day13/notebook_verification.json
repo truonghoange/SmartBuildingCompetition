@@ -1,0 +1,17 @@
+{
+  "notebook_sha256": "fb236867ec1b20e61265deced7c4b1e4b7952344592d535121483ec3fb22f0e7",
+  "scenarios": {
+    "building_train_7/denver_5": {
+      "steps": 384,
+      "max_action_error": 0.0,
+      "mean_policy_ms": 0.27936406263506797,
+      "p95_policy_ms": 0.412110002071131
+    },
+    "building_train_2/phoenix_6": {
+      "steps": 384,
+      "max_action_error": 0.0,
+      "mean_policy_ms": 0.5570807290193139,
+      "p95_policy_ms": 0.7615550021000671
+    }
+  }
+}

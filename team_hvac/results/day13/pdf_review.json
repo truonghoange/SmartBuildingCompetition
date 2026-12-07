@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "pages": 13,
+  "pdf_sha256": "5d14aca4665a546694a4fe0aa64f7ac2e6501d6d878472d19b14401720d6c4cd",
+  "visual_review": "All 13 pages rendered with Poppler at 100 dpi and inspected in four contact sheets; Vietnamese glyphs, tables and chart labels legible; no overlap or clipping observed.",
+  "text_bounds": "within page",
+  "replacement_characters": 0,
+  "figures": 6,
+  "figure_export_dpi": 300
+}

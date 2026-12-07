@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "checked_at_local": "2026-12-06T19:13:28.672557+07:00",
+  "isolated_root": "output\\day13_clean_20261206_191134",
+  "checks": [
+    {
+      "check": "import_origin",
+      "returncode": 0,
+      "log": "output\\day13_clean_20261206_191134\\checks\\import_origin.log"
+    },
+    {
+      "check": "unit_tests",
+      "returncode": 0,
+      "log": "output\\day13_clean_20261206_191134\\checks\\unit_tests.log"
+    },
+    {
+      "check": "smoke_score",
+      "returncode": 0,
+      "log": "output\\day13_clean_20261206_191134\\checks\\smoke_score.log"
+    },
+    {
+      "check": "notebook_parity",
+      "returncode": 0,
+      "log": "output\\day13_clean_20261206_191134\\checks\\notebook_parity.log"
+    }
+  ],
+  "python": "F:\\Hoc_Tap_UET\\MachineLearning\\Smart_Building_competition\\.venv\\Scripts\\python.exe",
+  "source_sha256_match": true,
+  "scope": "Isolated source and copied simulator/data; same installed dependencies.",
+  "not_claimed": [
+    "fresh environment install",
+    "another physical machine",
+    "independent human reviewer"
+  ],
+  "smoke_score": {
+    "candidate": {
+      "kind": "e2a",
+      "actor_path": "F:\\Hoc_Tap_UET\\MachineLearning\\Smart_Building_competition\\output\\day13_clean_20261206_191134\\team_hvac\\final\\actor_numpy.json",
+      "vav_scale": 0.2
+    },
+    "seed": 42,
+    "steps_per_scenario": 384,
+    "scenarios": {
+      "building_train_7/denver_5": {
+        "score": 0.008688616268311003,
+        "steps": 384,
+        "mean_actor_ms": 0.06930807311770575
+      }
+    },
+    "mean_score": 0.008688616268311003,
+    "max_scenario_mean_actor_ms": 0.06930807311770575
+  },
+  "notebook_parity": {
+    "building_train_7/denver_5": {
+      "steps": 384,
+      "max_action_error": 0.0,
+      "mean_policy_ms": 0.2703296878128943,
+      "p95_policy_ms": 0.36185499775456265
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-12-06T18:55:59.299608+07:00",
+  "hypothesis": "Scale 0.1 reduces harmful overcorrection relative to the locked E2a scale 0.2.",
+  "changed_variable": "inference VAV residual scale only; no retraining",
+  "candidates": [
+    0.2,
+    0.1
+  ],
+  "actor_sha256": "623a7ae60f1027b50e53eb504693cb30be358cd6f8f66fe6dcb70f739228464a",
+  "screen": "Dev-Fast and Val-Fast, 2016 steps, seed 42. Promote if both mean scores improve >=1%.",
+  "full_gate": "Val-Full 8640: mean improves >=1% and worst scenario regression <=3%; keep G4 on a tie.",
+  "holdout": "No Hold-out used for selection. Evaluate new candidate only after G5 lock.",
+  "budget": "Exactly one new E4 candidate, scale 0.1; no further parameter search."
+}

@@ -6,10 +6,9 @@ import sys
 
 import nbformat
 
-from residual_hvac.notebook import SLUG, STARTER
-
-
-ROOT = STARTER.parent
+ROOT = Path(__file__).resolve().parents[2]
+STARTER = ROOT / "starter-kit"
+SLUG = "neurips-2026-smart-buildings"
 OUTPUT = ROOT / "team_hvac/results/day6/Submission_2_Precondition60.ipynb"
 
 

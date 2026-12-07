@@ -87,6 +87,8 @@ def verify(output, actor_path, scenarios, *, steps=384, vav_scale=0.2, ahu_scale
                 actual = packaged.get_action(env._raw_obs)
                 timings.append(1000 * (perf_counter() - started))
                 continuous = actual["continuous_action"]
+                if not np.isfinite(continuous).all():
+                    raise ValueError("Notebook generated a non-finite command")
                 largest = max(largest, float(np.max(np.abs(continuous - expected["continuous_action"]))))
                 np.testing.assert_allclose(continuous, expected["continuous_action"], atol=1e-6, rtol=0)
                 np.testing.assert_array_equal(actual["discrete_action"], expected["discrete_action"])

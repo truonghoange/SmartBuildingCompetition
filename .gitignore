@@ -4,3 +4,10 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .vscode/
+
+# Keep the final handover and verification logs; exclude build dependencies and copies.
+output/*
+!output/day14/
+!output/day13_clean_20261206_191134/
+output/day13_clean_20261206_191134/*
+!output/day13_clean_20261206_191134/checks/

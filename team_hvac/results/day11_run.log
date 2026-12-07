@@ -1,0 +1,28 @@
+e2a      building_train_1/singapore_8     0.02992029
+e2a      building_train_1/fairbanks_1     0.36309418
+e2a      building_train_1/singapore_8     0.02995251
+e2a      building_train_1/denver_7        0.02695956
+e2a      building_train_1/fairbanks_1     0.36988994
+e2a      building_train_2/phoenix_6       0.07738058
+e2a      building_train_2/atlanta_3       0.01979845
+e2a      building_train_2/phoenix_6       0.06965315
+e2a      building_train_1/denver_7        0.02692727
+e2a      building_train_2/atlanta_3       0.01980936
+e2a      building_train_8/fairbanks_8     0.07280791
+e2a      building_train_8/singapore_7     0.03236264
+e2a      building_train_8/fairbanks_8     0.07217465
+e2a      building_train_8/phoenix_4       0.06380573
+e2a      building_train_7/denver_5        0.01630258
+e2a      building_train_7/denver_5        0.01630658
+e2a      building_train_7/atlanta_8       0.04947866
+e2a      building_train_7/atlanta_8       0.04941545
+e2a      building_train_8/phoenix_4       0.08929659
+e2a      building_train_8/singapore_7     0.03335722
+{
+  "experiment": "E4 conservative residual",
+  "dev_change_pct": 2.8401926247132225,
+  "val_fast_change_pct": 11.04389460070394,
+  "selected_scale": 0.2,
+  "status": "rejected_at_screen",
+  "full_evaluation_required": false
+}

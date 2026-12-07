@@ -148,3 +148,30 @@ Cập nhật từ kết quả chạy máy lúc 15:48 04/12/2026 (giờ Việt Na
 - Commit, tệp tự viết và đầu ra bàn giao
 - Kết quả kiểm thử hoặc đường dẫn log
 - Nội dung có hỏi AI, nếu có, và cách tự kiểm chứng
+
+## Ngày 11 — Hoàn tất trong phiên 06/12/2026
+
+- Phân tích 20 kịch bản Val-Full + Hold-out của E2a và xuất `results/day11/worst20.csv`. Điểm còn cao tập trung ở Fairbanks/Phoenix Tòa 8 và Singapore Tòa 5. Bảng này phục vụ phân tích, không dùng tune trên Hold-out.
+- Thực hiện đúng một ứng viên E4: giữ actor E2a update 75, chỉ giảm scale suy luận VAV từ 0,2 xuống 0,1. `results/day11/protocol.json` được ghi trước kết quả; chỉ nâng cấp nếu Dev-Fast và Val-Fast cùng tốt hơn ít nhất 1%, sau đó mới chấm Val-Full. Không mở thêm quét scale.
+- Đã chạy cặp mỗi tập 5 kịch bản × 2.016 bước, seed 42. Dev-Fast: scale 0,2 đạt `0,101891571`, scale 0,1 đạt `0,104785487` (kém 2,840%). Val-Fast: scale 0,1 kém 11,044%. Loại E4 ngay ở sàng lọc, không mở lượt Hold-out mới. Giữ E2a update 75, scale 0,2. [Quyết định](../results/day11/decision.json).
+- Không tuyên bố đã đọc/tái cài lời giải công khai. Báo cáo tham khảo tài liệu gốc PPO, GAE, Deep Sets và phân tích lỗi nội bộ. Codex triển khai và chạy phiên này theo yêu cầu hoàn tất kế hoạch của người dùng.
+
+## Ngày 12 — Khóa G5 và đối chiếu Kaggle, 06/12/2026
+
+- Khóa ứng viên E2a checkpoint 75, scale 0,2; sao chép actor vào `final/actor_numpy.json`; tạo `Final_Submission.ipynb`. Tệp cuối khớp từng byte notebook đã tải lên ngày 10, SHA-256 `fb236867ec1b20e61265deced7c4b1e4b7952344592d535121483ec3fb22f0e7`. Ghi mã băm các nguồn thuật toán trong [G5](../results/day12/g5_lock.json).
+- Kiểm tra API Kaggle xác nhận Submission #3 ref `59343573` đã COMPLETE, Public Score `0,07085`. Tái dùng chính lượt này vì notebook cuối giống hệt; không nộp thêm bản trùng. Lưu phản hồi ở `results/day12/kaggle_status.json`.
+- Bảng xếp hạng công khai tải lúc 19:08 ngày 06/12/2026 (giờ Việt Nam) ghi đội `INT3405E2-HackaThree`, TeamId `17403658`, hạng **93/804**, điểm **0,00922**; mốc hạng 150 là `0,00943`. Thành tích này thuộc nhánh riêng của đội, không gán cho E2a. Lưu ảnh chụp dữ liệu CSV trong zip và `results/day12/leaderboard.json`.
+- Giữ nguyên thuật toán starter-kit và nhánh physics trong temp. Không xóa các mã cũ cần truy nguồn. Kaggle CLI hiện có không cung cấp thao tác select hai bài Private LB; chưa đánh dấu thao tác này đã xong.
+
+## Ngày 13 — Kiểm tra tái lập và số liệu, 06/12/2026
+
+- Đã chạy 10 unit test trên workspace: tất cả qua. Notebook cuối khớp từng action qua 384 bước Denver và 384 bước Phoenix Tòa 2: sai số tối đa 0; P95 suy luận cao nhất khoảng `0,762 ms`. [Biên bản notebook](../results/day13/notebook_verification.json).
+- Tạo bản sao riêng của nguồn nhóm, simulator và dữ liệu. Lượt đầu phát hiện `build_day6_notebook.py` phụ thuộc `residual_hvac.notebook` chỉ để lấy đường dẫn và slug. Đã tách các hằng số vào module nhóm, không thay thuật toán hay byte notebook đã nộp.
+- Lượt bản sao sau sửa đã qua đủ 4 kiểm tra: nguồn import nằm trong bản sao; 10 unit test; chấm mẫu 384 bước; notebook parity 384 bước. Điểm smoke Denver `0,008688616`. Dùng cùng môi trường Python đã cài; không tuyên bố đã cài sạch trên máy khác hoặc có một thành viên khác tự kiểm tra. [Biên bản tái lập](../results/day13/clean_repro.json).
+- Kiểm toán trung bình Val/Hold-out, đúng tập/bước, actor/PID hash, phân rã E0 và bảng PID 80 dòng/8 policy: qua. Không trộn baseline BTC lưu sẵn với baseline Châu chạy lại. Ghi rõ một seed, thiếu Pure PPO và nhánh physics từng xem All-30. [Kiểm toán số](../results/day13/number_audit.json).
+
+## Ngày 14 — Bộ bàn giao local, 06/12/2026
+
+- Soạn báo cáo `output/day14/Report.pdf` (13 trang), bản nội dung HTML, 6 hình 300 DPI, README tái lập, requirements theo môi trường thực và ghi chú vấn đáp `docs/ghi_chu_bao_ve.md`. Báo cáo ghi đúng phần hỗ trợ Codex và không điền giờ người chưa đo.
+- Đã render và xem toàn bộ 13 trang, kiểm tra tiếng Việt, bảng và hình. Gói cuối gồm `code.zip`, báo cáo, notebook, ghi chú bảo vệ và nguồn bằng chứng; kiểm tra ZIP và mã băm trước bàn giao.
+- Phạm vi hoàn thành là bộ sản phẩm local và bài Kaggle đã xác minh. Những việc cần thao tác/người thực: select hai bài Private LB trên giao diện Kaggle, cả nhóm đọc/hiệu chỉnh và luyện bảo vệ, nộp cho giảng viên tại địa chỉ/hệ thống thật. Chưa có bằng chứng các việc này đã thực hiện nên không đánh dấu đã nộp học phần hoặc đã bảo vệ.
