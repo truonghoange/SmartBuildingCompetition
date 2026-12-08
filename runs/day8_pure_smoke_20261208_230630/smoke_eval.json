@@ -1,0 +1,10 @@
+[
+  {
+    "policy": "day8_pure_smoke_20261208_230630",
+    "scenario": "building_train_1/fairbanks_1",
+    "steps": 576,
+    "total_reward": -0.32854087036685087,
+    "score": 0.000570383455498005,
+    "seconds": 23.44
+  }
+]

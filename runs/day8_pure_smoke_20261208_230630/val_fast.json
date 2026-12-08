@@ -1,0 +1,42 @@
+[
+  {
+    "policy": "day8_pure_smoke_20261208_230630",
+    "scenario": "building_train_7/atlanta_8",
+    "steps": 2016,
+    "total_reward": -230.0237753788897,
+    "score": 0.11409909493000481,
+    "seconds": 48.97
+  },
+  {
+    "policy": "day8_pure_smoke_20261208_230630",
+    "scenario": "building_train_7/denver_5",
+    "steps": 2016,
+    "total_reward": -301.55068269931235,
+    "score": 0.14957871165640493,
+    "seconds": 68.32
+  },
+  {
+    "policy": "day8_pure_smoke_20261208_230630",
+    "scenario": "building_train_8/fairbanks_8",
+    "steps": 2016,
+    "total_reward": -1480.9457013498395,
+    "score": 0.7345960820187696,
+    "seconds": 39.09
+  },
+  {
+    "policy": "day8_pure_smoke_20261208_230630",
+    "scenario": "building_train_8/phoenix_4",
+    "steps": 2016,
+    "total_reward": -3180.770680690307,
+    "score": 1.5777632344693984,
+    "seconds": 38.59
+  },
+  {
+    "policy": "day8_pure_smoke_20261208_230630",
+    "scenario": "building_train_8/singapore_7",
+    "steps": 2016,
+    "total_reward": -1623.5863605850764,
+    "score": 0.8053503772743434,
+    "seconds": 38.47
+  }
+]
