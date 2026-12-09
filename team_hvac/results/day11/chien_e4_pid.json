@@ -1,0 +1,121 @@
+{
+  "experiment": "E4_PID \u2014 OccupiedQuantilePID (q=0.85 during comfort/preconditioning)",
+  "baseline": "Precondition60PID",
+  "promotion_rule": "Both dev_fast and val_fast mean scores must improve by >= 1.0%; no Hold-out tuning.",
+  "dev_fast": {
+    "steps_per_scenario": 2016,
+    "seed": 42,
+    "scores": {
+      "precondition60": {
+        "building_train_1/denver_7": {
+          "score": 0.0270773712696115,
+          "steps": 2016
+        },
+        "building_train_1/singapore_8": {
+          "score": 0.029910665530859127,
+          "steps": 2016
+        },
+        "building_train_1/fairbanks_1": {
+          "score": 0.3768078034551027,
+          "steps": 2016
+        },
+        "building_train_2/atlanta_3": {
+          "score": 0.019801727315980983,
+          "steps": 2016
+        },
+        "building_train_2/phoenix_6": {
+          "score": 0.0685920422316081,
+          "steps": 2016
+        }
+      },
+      "e4_occ_quantile85": {
+        "building_train_1/singapore_8": {
+          "score": 0.05130862185176248,
+          "steps": 2016
+        },
+        "building_train_1/fairbanks_1": {
+          "score": 0.36504603047017425,
+          "steps": 2016
+        },
+        "building_train_2/phoenix_6": {
+          "score": 0.13108857848831013,
+          "steps": 2016
+        },
+        "building_train_1/denver_7": {
+          "score": 0.007708022084097181,
+          "steps": 2016
+        },
+        "building_train_2/atlanta_3": {
+          "score": 0.014173693427319485,
+          "steps": 2016
+        }
+      }
+    },
+    "mean_scores": {
+      "precondition60": 0.10443792196063248,
+      "e4_occ_quantile85": 0.11386498926433271
+    },
+    "change_pct": 9.026479200968529
+  },
+  "val_fast": {
+    "steps_per_scenario": 2016,
+    "seed": 42,
+    "scores": {
+      "precondition60": {
+        "building_train_8/phoenix_4": {
+          "score": 0.08582352414230136,
+          "steps": 2016
+        },
+        "building_train_8/singapore_7": {
+          "score": 0.04015479496333033,
+          "steps": 2016
+        },
+        "building_train_8/fairbanks_8": {
+          "score": 0.07592237906055022,
+          "steps": 2016
+        },
+        "building_train_7/atlanta_8": {
+          "score": 0.04903062997739956,
+          "steps": 2016
+        },
+        "building_train_7/denver_5": {
+          "score": 0.016291275407667623,
+          "steps": 2016
+        }
+      },
+      "e4_occ_quantile85": {
+        "building_train_8/fairbanks_8": {
+          "score": 0.09262029558400779,
+          "steps": 2016
+        },
+        "building_train_7/denver_5": {
+          "score": 0.01770213400512451,
+          "steps": 2016
+        },
+        "building_train_7/atlanta_8": {
+          "score": 0.020168911420888606,
+          "steps": 2016
+        },
+        "building_train_8/phoenix_4": {
+          "score": 0.17106829729293946,
+          "steps": 2016
+        },
+        "building_train_8/singapore_7": {
+          "score": 0.09954382750171163,
+          "steps": 2016
+        }
+      }
+    },
+    "mean_scores": {
+      "precondition60": 0.05344452071024982,
+      "e4_occ_quantile85": 0.0802206931609344
+    },
+    "change_pct": 50.10087487892716
+  },
+  "decision": {
+    "dev_fast_change_pct": 9.026479200968529,
+    "val_fast_change_pct": 50.10087487892716,
+    "status": "rejected_at_screen",
+    "keep_locked_pid_best": true
+  }
+}
