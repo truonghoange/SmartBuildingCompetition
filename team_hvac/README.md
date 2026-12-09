@@ -30,6 +30,23 @@ Hai lượt cuối là chấm đầy đủ, cần thời gian máy. Hold-out ch�
 
 ## Tái tạo thí nghiệm
 
+### PID và Optuna E1d
+
+[`rule_pid.py`](controllers/rule_pid.py) chứa các biến thể PID, gồm `Precondition60PID`. [`day4_pid.py`](controllers/day4_pid.py) chứa luật tắt HVAC khi tòa trống và giới hạn áp suất khi sưởi. Giữ nguyên hai file này khi tái tạo kết quả đã khóa.
+
+Chạy các lệnh sau trong PowerShell từ thư mục `starter-kit/`:
+
+```powershell
+..\.venv\Scripts\python.exe ..\team_hvac\run_e1d_baselines.py
+..\.venv\Scripts\python.exe ..\team_hvac\run_e1d_tune.py --trials 25
+```
+
+Lệnh đầu chấm các bản PID trên 5 kịch bản Dev, mỗi kịch bản 2.016 bước, và ghi lại bảng điểm đối chứng. Chỉ chạy lệnh này khi cần tạo lại bảng đó.
+
+Lệnh thứ hai dùng Optuna TPE với seed 42. `--trials 25` là tổng số trial cần hoàn tất. Nếu dùng SQLite đã bàn giao, script đọc lại 25 trial và in kết quả tốt nhất là **Trial 13, điểm 0,065064**. [Lịch sử Optuna](../results/e1d_dev/optuna_trials.csv)
+
+Tham khảo: [PPO](https://arxiv.org/abs/1707.06347), [GAE](https://arxiv.org/abs/1506.02438), [Deep Sets](https://arxiv.org/abs/1703.06114). Giới hạn: một seed cho đối chiếu PPO cuối, không có Pure PPO, Val-Fast dùng chọn checkpoint, nhánh physics đã xem All-30. Các kết luận không thay thế được kiểm chứng trên dữ liệu ẩn.
+
 Huấn luyện lại E2a (ghi vào thư mục mới; không ghi đè nguồn bằng chứng):
 
 ```powershell
@@ -62,11 +79,11 @@ E4 có protocol được viết trước kết quả, chỉ một ứng viên sc
 
 ## Kết quả đã xác minh
 
-| Tập | PID gốc | Precondition60 | Precondition60 + E2a |
-|---|---:|---:|---:|
-| Val-Full, 10 × 8.640 | 0,059071 (Châu chạy lại) | 0,050382 | 0,048648 |
-| Hold-out, 10 × 8.640 | 0,038582 | 0,035006 | 0,034299 |
-| Kaggle public | 0,07414 | 0,07231 | 0,07085 |
+| Tập                  |                    PID gốc | Precondition60 | Precondition60 + E2a |
+| --------------------- | --------------------------: | -------------: | -------------------: |
+| Val-Full, 10 × 8.640 | 0,059071 (Châu chạy lại) |       0,050382 |             0,048648 |
+| Hold-out, 10 × 8.640 |                    0,038582 |       0,035006 |             0,034299 |
+| Kaggle public         |                     0,07414 |        0,07231 |              0,07085 |
 
 Điểm càng thấp càng tốt. E2a giảm thêm 3,44% so với PID cải tiến trên Val-Full, 2,02% trên Hold-out và 2,02% trên Public LB. Số PID gốc ở `baseline_returns.json` đi kèm BTC khác lượt Châu chạy lại; không trộn chúng. E4 và quyết định cuối xem JSON nguồn; không cập nhật tay số trong bảng cũ thành số của mô hình khác.
 

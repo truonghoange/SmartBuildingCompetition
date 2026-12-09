@@ -24,6 +24,7 @@ PARAMETERS = (
 
 
 def main():
+    """Resume the saved E1d study up to the requested trial count."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--trials", type=int, default=3)
     args = parser.parse_args()
@@ -36,6 +37,7 @@ def main():
         raise RuntimeError("File baseline khong khop so buoc hoac dinh danh kich ban.")
 
     def objective(trial):
+        """Return the mean score across the five E1d Dev scenarios."""
         params = {
             name: trial.suggest_float(name, low, high)
             for name, low, high, _ in PARAMETERS
