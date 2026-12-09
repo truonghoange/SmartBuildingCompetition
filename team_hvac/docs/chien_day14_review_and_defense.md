@@ -1,4 +1,4 @@
-# Day 14 — Phản biện chéo Báo cáo và ghi chú bảo vệ phần của Chiến
+# Day 14 — Phản biện chéo Báo cáo và ghi chú bảo vệ
 
 ## 1. Biên bản phản biện chéo công thức, đơn vị và văn bản
 
