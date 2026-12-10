@@ -1,0 +1,34 @@
+{
+  "name": "ppo18_hierarchical_stage1",
+  "submission_ref": 59424572,
+  "public_score": 0.00918,
+  "architecture": {
+    "type": "ContextAHUActorCritic (DeepSets)",
+    "feature_dim": 12,
+    "hidden_size": 64,
+    "policy_head_params": 388,
+    "mode": "hierarchical (Variant A)",
+    "zero_init_heads": true
+  },
+  "training": {
+    "algorithm": "PPO + GAE",
+    "dataset": "DEV-10 (building_train_1 + building_train_2, 5 climates)",
+    "updates": 18,
+    "rollout_steps": 144,
+    "log_ratio_reduction": "balanced",
+    "seed": 42
+  },
+  "rejected_ablation": {
+    "name": "actuator_residual_variant_b",
+    "reason": "Direct VAV/AHU actuator perturbation fought against analytical solver & MPC",
+    "dev10_delta_pct": 4.288,
+    "dev10_wins": "0/10",
+    "val10_delta_pct": 5.232,
+    "val10_wins": "0/10"
+  },
+  "verified_metrics": {
+    "val_full_8640": {"score": 0.006674, "delta_vs_v10_pct": -0.701, "wins": "10/10", "fp": 0},
+    "holdout10_8640": {"score": 0.003424, "delta_vs_v10_pct": -0.998, "wins": "10/10", "fp": 0},
+    "stress7_2880": {"score": 0.020919, "delta_vs_v10_pct": -0.706, "wins": "6/7", "fp": 19}
+  }
+}

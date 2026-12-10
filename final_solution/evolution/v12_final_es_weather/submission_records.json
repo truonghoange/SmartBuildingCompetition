@@ -1,0 +1,33 @@
+{
+  "pure_two_stage_rl": {
+    "submission_ref": 59557525,
+    "kernel_ref": "truonghoangeee/smart-buildings-v10-ppo18-es-final",
+    "status": "COMPLETE",
+    "public_score": 0.00917,
+    "actor_sha256": "180d8cf72721294420b883934d31f75722815c88c11fbcf3f49f09dcd7a66403",
+    "verified_metrics": {
+      "dev10_2880": {"score": 0.010117, "delta_vs_v10_pct": -0.483, "wins": "9/10"},
+      "val10_2880": {"score": 0.006180, "delta_vs_v10_pct": -0.675, "wins": "7/10", "fp": 0},
+      "val_full_8640": {"score": 0.006665, "delta_vs_v10_pct": -0.844, "wins": "9/10", "fp": 0},
+      "holdout10_8640": {"score": 0.003421, "delta_vs_v10_pct": -1.088, "wins": "10/10", "fp": 0},
+      "stress7_2880": {"score": 0.020854, "delta_vs_v10_pct": -1.013, "wins": "6/7", "fp": 19}
+    }
+  },
+  "user_weather_margin_only": {
+    "submission_ref": 59536483,
+    "status": "COMPLETE",
+    "public_score": 0.00917,
+    "val10_2880": {"score": 0.006186, "wins_vs_ppo18": "6/10"}
+  },
+  "final_combo_es_weather": {
+    "submission_ref": 59570854,
+    "kernel_ref": "truonghoangeee/smart-buildings-v10-ppo18-es-weather",
+    "status": "COMPLETE",
+    "public_score": 0.00916,
+    "actor_sha256": "de64bced63353ec1bca6375fdc15956bee51429221fad30feda43b94c477ced6",
+    "verified_metrics": {
+      "val10_2880": {"score": 0.006178, "delta_vs_v10_pct": -0.710, "wins": "7/10", "fp": 0},
+      "val_full_8640": {"score": 0.006664, "delta_vs_v10_pct": -0.854, "wins": "10/10", "fp": 0}
+    }
+  }
+}

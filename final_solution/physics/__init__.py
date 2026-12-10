@@ -1,0 +1,45 @@
+"""Gói Tầng Vật lý v10.1 (`final_solution.physics`) — PHẦN 1 (CHIẾN)."""
+
+from .constants import (
+    AIR_CAP_RATE_PER_M2,
+    AIR_RHO_CP,
+    BOILER_TANK_CAP_J_PER_K,
+    LOCKED_V9_BASE_PARAMS,
+    LOCKED_V10_OVERRIDES,
+    LOCKED_V10_PARAMS,
+    MAX_RECIRC,
+    MAX_STATIC_PRESSURE_PA,
+    MAX_WATER_CAP_PER_VAV,
+    MIN_DAMPER,
+    MIN_STATIC_PRESSURE_PA,
+    PERSON_SENSIBLE_W,
+    PUMP_EFF,
+    STEP_HR,
+    STEP_SEC,
+    VAV_MAX_DISCHARGE_K,
+    WATER_CAP_PER_SQRT_BAR,
+    WATER_RHO_CP,
+)
+from .controller import PhysicsOptimalPolicyV10
+
+__all__ = [
+    "PhysicsOptimalPolicyV10",
+    "LOCKED_V9_BASE_PARAMS",
+    "LOCKED_V10_OVERRIDES",
+    "LOCKED_V10_PARAMS",
+    "AIR_CAP_RATE_PER_M2",
+    "AIR_RHO_CP",
+    "BOILER_TANK_CAP_J_PER_K",
+    "MAX_RECIRC",
+    "MAX_STATIC_PRESSURE_PA",
+    "MAX_WATER_CAP_PER_VAV",
+    "MIN_DAMPER",
+    "MIN_STATIC_PRESSURE_PA",
+    "PERSON_SENSIBLE_W",
+    "PUMP_EFF",
+    "STEP_HR",
+    "STEP_SEC",
+    "VAV_MAX_DISCHARGE_K",
+    "WATER_CAP_PER_SQRT_BAR",
+    "WATER_RHO_CP",
+]
