@@ -1,0 +1,15 @@
+{
+  "id": "truonghoangeee/smart-buildings-v10-joint-weather-es-trial",
+  "title": "Smart Buildings V10 Joint Weather ES Trial",
+  "code_file": "submission_joint_weather_es_trial.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "neurips-2026-smart-buildings"
+  ],
+  "kernel_sources": []
+}

@@ -1,0 +1,33 @@
+{
+  "status": "candidate_ready",
+  "best_overrides": {
+    "slab_preheat_eff": 0.36
+  },
+  "best_metrics": {
+    "objective": 0.9995090474697347,
+    "mean_score": 0.013401344286049423,
+    "change_pct": -0.04909525302653206,
+    "extra_fp": 0,
+    "maxdev_excess": 0,
+    "worst_regression_pct": 7.549781211313444e-05
+  },
+  "eval_count": 0,
+  "steps": [
+    {
+      "step": 0,
+      "added": "slab_preheat_eff=0.36",
+      "overrides": {
+        "slab_preheat_eff": 0.36
+      },
+      "accepted": true,
+      "metrics": {
+        "objective": 0.9995090474697347,
+        "mean_score": 0.013401344286049423,
+        "change_pct": -0.04909525302653206,
+        "extra_fp": 0,
+        "maxdev_excess": 0,
+        "worst_regression_pct": 7.549781211313444e-05
+      }
+    }
+  ]
+}

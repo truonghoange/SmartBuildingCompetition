@@ -1,0 +1,350 @@
+{
+  "status": "passed",
+  "scorer_source_sha256": "2a0a0f03d5e39de44c8bc644f9bed29357c1b7a11c804bb45a0188a0010404fb",
+  "metric": "mean_scenario(abs(sum_step_reward)/declared_steps)",
+  "holdout_lb_horizon": 8640,
+  "stress_proxy_horizon": 2880,
+  "csv_rollouts_verified": 34,
+  "records": [
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_4/atlanta_5",
+      "steps": 8640,
+      "csv_score": 0.006081418192823873,
+      "summary_score": 0.006081418192823873,
+      "decomposition_error": 9.815629472414988e-11,
+      "checksum": 89632
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_4/atlanta_5",
+      "steps": 8640,
+      "csv_score": 0.006080395289414595,
+      "summary_score": 0.006080395289414595,
+      "decomposition_error": 8.709981000332156e-11,
+      "checksum": 89632
+    },
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_4/denver_2",
+      "steps": 8640,
+      "csv_score": 0.004327484623147442,
+      "summary_score": 0.004327484623147442,
+      "decomposition_error": 6.112064413615892e-11,
+      "checksum": 89632
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_4/denver_2",
+      "steps": 8640,
+      "csv_score": 0.004327732786734899,
+      "summary_score": 0.004327732786734899,
+      "decomposition_error": 6.319489376238607e-11,
+      "checksum": 89632
+    },
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_4/fairbanks_4",
+      "steps": 8640,
+      "csv_score": 0.0009736835396996344,
+      "summary_score": 0.0009736835396996344,
+      "decomposition_error": 1.304925091594189e-11,
+      "checksum": 85577
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_4/fairbanks_4",
+      "steps": 8640,
+      "csv_score": 0.0009745544278031401,
+      "summary_score": 0.0009745544278031401,
+      "decomposition_error": 1.3920133925746092e-11,
+      "checksum": 85577
+    },
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_4/phoenix_8",
+      "steps": 8640,
+      "csv_score": 0.0010688809371086133,
+      "summary_score": 0.0010688809371086133,
+      "decomposition_error": 1.525255247623869e-11,
+      "checksum": 85577
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_4/phoenix_8",
+      "steps": 8640,
+      "csv_score": 0.0010698600217857028,
+      "summary_score": 0.0010698600217857028,
+      "decomposition_error": 1.6061147203871862e-11,
+      "checksum": 85577
+    },
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_4/singapore_3",
+      "steps": 8640,
+      "csv_score": 0.00634217095737418,
+      "summary_score": 0.00634217095737418,
+      "decomposition_error": 9.842415337607546e-11,
+      "checksum": 85577
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_4/singapore_3",
+      "steps": 8640,
+      "csv_score": 0.006340990478582432,
+      "summary_score": 0.006340990478582432,
+      "decomposition_error": 9.545761403551012e-11,
+      "checksum": 85577
+    },
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_5/atlanta_6",
+      "steps": 8640,
+      "csv_score": 0.003994846419009926,
+      "summary_score": 0.003994846419009926,
+      "decomposition_error": 5.994033654838082e-11,
+      "checksum": 254053
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_5/atlanta_6",
+      "steps": 8640,
+      "csv_score": 0.003991057524378471,
+      "summary_score": 0.003991057524378471,
+      "decomposition_error": 6.605038998380719e-11,
+      "checksum": 254053
+    },
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_5/denver_3",
+      "steps": 8640,
+      "csv_score": 0.003156809100591652,
+      "summary_score": 0.003156809100591652,
+      "decomposition_error": 4.797281322188596e-11,
+      "checksum": 266974
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_5/denver_3",
+      "steps": 8640,
+      "csv_score": 0.0031554706606310443,
+      "summary_score": 0.0031554706606310443,
+      "decomposition_error": 4.1690100590491275e-11,
+      "checksum": 266974
+    },
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_5/fairbanks_5",
+      "steps": 8640,
+      "csv_score": 0.0012929028997218266,
+      "summary_score": 0.0012929028997218266,
+      "decomposition_error": 1.8537250293798602e-11,
+      "checksum": 241283
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_5/fairbanks_5",
+      "steps": 8640,
+      "csv_score": 0.001293086244624017,
+      "summary_score": 0.001293086244624017,
+      "decomposition_error": 2.0999380402966783e-11,
+      "checksum": 241283
+    },
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_5/phoenix_1",
+      "steps": 8640,
+      "csv_score": 0.0018066875580561575,
+      "summary_score": 0.0018066875580561575,
+      "decomposition_error": 2.725433529034149e-11,
+      "checksum": 254053
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_5/phoenix_1",
+      "steps": 8640,
+      "csv_score": 0.001805742245051289,
+      "summary_score": 0.001805742245051289,
+      "decomposition_error": 2.5535935128592757e-11,
+      "checksum": 254053
+    },
+    {
+      "split": "holdout",
+      "kind": "weather",
+      "scenario": "building_train_5/singapore_4",
+      "steps": 8640,
+      "csv_score": 0.0051775415694406066,
+      "summary_score": 0.0051775415694406066,
+      "decomposition_error": 7.34365884075272e-11,
+      "checksum": 241283
+    },
+    {
+      "split": "holdout",
+      "kind": "es_only",
+      "scenario": "building_train_5/singapore_4",
+      "steps": 8640,
+      "csv_score": 0.005170606804681173,
+      "summary_score": 0.005170606804681173,
+      "decomposition_error": 7.645285880070185e-11,
+      "checksum": 241283
+    },
+    {
+      "split": "stress",
+      "kind": "weather",
+      "scenario": "building_1202/fairbanks_3",
+      "steps": 2880,
+      "csv_score": 0.022596646164307305,
+      "summary_score": 0.022596646164307305,
+      "decomposition_error": 3.51198566755917e-10,
+      "checksum": 58293
+    },
+    {
+      "split": "stress",
+      "kind": "es_only",
+      "scenario": "building_1202/fairbanks_3",
+      "steps": 2880,
+      "csv_score": 0.022596646164307305,
+      "summary_score": 0.022596646164307305,
+      "decomposition_error": 3.51198566755917e-10,
+      "checksum": 58293
+    },
+    {
+      "split": "stress",
+      "kind": "weather",
+      "scenario": "building_1204/denver_1",
+      "steps": 2880,
+      "csv_score": 0.02129913495114882,
+      "summary_score": 0.02129913495114882,
+      "decomposition_error": 3.25916418852934e-10,
+      "checksum": 76039
+    },
+    {
+      "split": "stress",
+      "kind": "es_only",
+      "scenario": "building_1204/denver_1",
+      "steps": 2880,
+      "csv_score": 0.021323461950902355,
+      "summary_score": 0.021323461950902355,
+      "decomposition_error": 3.3491452666734034e-10,
+      "checksum": 76039
+    },
+    {
+      "split": "stress",
+      "kind": "weather",
+      "scenario": "building_1206/minneapolis_1",
+      "steps": 2880,
+      "csv_score": 0.02515158755864238,
+      "summary_score": 0.02515158755864238,
+      "decomposition_error": 3.4835598641813625e-10,
+      "checksum": 45261
+    },
+    {
+      "split": "stress",
+      "kind": "es_only",
+      "scenario": "building_1206/minneapolis_1",
+      "steps": 2880,
+      "csv_score": 0.02515158755864238,
+      "summary_score": 0.02515158755864238,
+      "decomposition_error": 3.4835598641813625e-10,
+      "checksum": 45261
+    },
+    {
+      "split": "stress",
+      "kind": "weather",
+      "scenario": "building_1206/phoenix_5",
+      "steps": 2880,
+      "csv_score": 0.01846812793381913,
+      "summary_score": 0.01846812793381913,
+      "decomposition_error": 2.7662752644097566e-10,
+      "checksum": 53142
+    },
+    {
+      "split": "stress",
+      "kind": "es_only",
+      "scenario": "building_1206/phoenix_5",
+      "steps": 2880,
+      "csv_score": 0.018475184240540128,
+      "summary_score": 0.018475184240540128,
+      "decomposition_error": 2.576611909943516e-10,
+      "checksum": 53142
+    },
+    {
+      "split": "stress",
+      "kind": "weather",
+      "scenario": "building_train_7/minneapolis_2",
+      "steps": 2880,
+      "csv_score": 0.026683694944242435,
+      "summary_score": 0.026683694944242435,
+      "decomposition_error": 3.8872073268581e-10,
+      "checksum": 17663
+    },
+    {
+      "split": "stress",
+      "kind": "es_only",
+      "scenario": "building_train_7/minneapolis_2",
+      "steps": 2880,
+      "csv_score": 0.026683694944242435,
+      "summary_score": 0.026683694944242435,
+      "decomposition_error": 3.8872073268581e-10,
+      "checksum": 17663
+    },
+    {
+      "split": "stress",
+      "kind": "weather",
+      "scenario": "building_train_8/fairbanks_3",
+      "steps": 2880,
+      "csv_score": 0.01592179445541054,
+      "summary_score": 0.01592179445541054,
+      "decomposition_error": 2.2715589478861098e-10,
+      "checksum": 32770
+    },
+    {
+      "split": "stress",
+      "kind": "es_only",
+      "scenario": "building_train_8/fairbanks_3",
+      "steps": 2880,
+      "csv_score": 0.01592179445541054,
+      "summary_score": 0.01592179445541054,
+      "decomposition_error": 2.2715589478861098e-10,
+      "checksum": 32770
+    },
+    {
+      "split": "stress",
+      "kind": "weather",
+      "scenario": "building_train_8/minneapolis_1",
+      "steps": 2880,
+      "csv_score": 0.015827189739151336,
+      "summary_score": 0.015827189739151336,
+      "decomposition_error": 2.6445103398775593e-10,
+      "checksum": 27978
+    },
+    {
+      "split": "stress",
+      "kind": "es_only",
+      "scenario": "building_train_8/minneapolis_1",
+      "steps": 2880,
+      "csv_score": 0.015827189739151336,
+      "summary_score": 0.015827189739151336,
+      "decomposition_error": 2.6445103398775593e-10,
+      "checksum": 27978
+    }
+  ]
+}

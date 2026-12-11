@@ -1,0 +1,439 @@
+{
+  "missing": [],
+  "active": [
+    {
+      "key": "v10_nv_min_k=0.01",
+      "param": "v10_nv_min_k",
+      "default": 0.018,
+      "value": 0.01
+    },
+    {
+      "key": "v10_nv_min_k=0.03",
+      "param": "v10_nv_min_k",
+      "default": 0.018,
+      "value": 0.03
+    },
+    {
+      "key": "slab_preheat_eff=0.36",
+      "param": "slab_preheat_eff",
+      "default": 0.44,
+      "value": 0.36
+    },
+    {
+      "key": "slab_preheat_eff=0.52",
+      "param": "slab_preheat_eff",
+      "default": 0.44,
+      "value": 0.52
+    },
+    {
+      "key": "bang_precool_lead_pad_hr=0.0",
+      "param": "bang_precool_lead_pad_hr",
+      "default": 0.06,
+      "value": 0.0
+    },
+    {
+      "key": "bang_precool_lead_pad_hr=0.12",
+      "param": "bang_precool_lead_pad_hr",
+      "default": 0.06,
+      "value": 0.12
+    }
+  ],
+  "noop": [
+    "v10_nv_base_lo=0.005",
+    "v10_nv_base_lo=0.02",
+    "v10_nv_k_sigma=0.8",
+    "v10_nv_k_sigma=1.4",
+    "slab_max_precond_hr=6.0",
+    "slab_max_precond_hr=10.0",
+    "slab_preheat_lead_pad_hr=0.08",
+    "slab_preheat_lead_pad_hr=0.3",
+    "bang_preheat_lead_pad_hr=0.02",
+    "bang_preheat_lead_pad_hr=0.16",
+    "eod_off_bias=0.98",
+    "eod_off_bias=1.06",
+    "opt_boiler_target_dp_bar=1.8",
+    "opt_boiler_target_dp_bar=2.6"
+  ],
+  "details": {
+    "v10_nv_k_sigma=1.4": {
+      "param": "v10_nv_k_sigma",
+      "value": 1.4,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "v10_nv_base_lo=0.005": {
+      "param": "v10_nv_base_lo",
+      "value": 0.005,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "v10_nv_min_k=0.01": {
+      "param": "v10_nv_min_k",
+      "value": 0.01,
+      "is_noop": false,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": true,
+          "cont_diff_steps": 98,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.009298544377088547
+        }
+      }
+    },
+    "v10_nv_min_k=0.03": {
+      "param": "v10_nv_min_k",
+      "value": 0.03,
+      "is_noop": false,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": true,
+          "cont_diff_steps": 98,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.013970009982585907
+        }
+      }
+    },
+    "v10_nv_base_lo=0.02": {
+      "param": "v10_nv_base_lo",
+      "value": 0.02,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "v10_nv_k_sigma=0.8": {
+      "param": "v10_nv_k_sigma",
+      "value": 0.8,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "slab_max_precond_hr=6.0": {
+      "param": "slab_max_precond_hr",
+      "value": 6.0,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "slab_max_precond_hr=10.0": {
+      "param": "slab_max_precond_hr",
+      "value": 10.0,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "slab_preheat_eff=0.36": {
+      "param": "slab_preheat_eff",
+      "value": 0.36,
+      "is_noop": false,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": true,
+          "cont_diff_steps": 12,
+          "disc_diff_steps": 1,
+          "max_cont_diff": 2.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "slab_preheat_lead_pad_hr=0.08": {
+      "param": "slab_preheat_lead_pad_hr",
+      "value": 0.08,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "slab_preheat_eff=0.52": {
+      "param": "slab_preheat_eff",
+      "value": 0.52,
+      "is_noop": false,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": true,
+          "cont_diff_steps": 11,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 2.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "slab_preheat_lead_pad_hr=0.3": {
+      "param": "slab_preheat_lead_pad_hr",
+      "value": 0.3,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "bang_preheat_lead_pad_hr=0.02": {
+      "param": "bang_preheat_lead_pad_hr",
+      "value": 0.02,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "bang_preheat_lead_pad_hr=0.16": {
+      "param": "bang_preheat_lead_pad_hr",
+      "value": 0.16,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "bang_precool_lead_pad_hr=0.0": {
+      "param": "bang_precool_lead_pad_hr",
+      "value": 0.0,
+      "is_noop": false,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": true,
+          "cont_diff_steps": 99,
+          "disc_diff_steps": 1,
+          "max_cont_diff": 2.0
+        }
+      }
+    },
+    "eod_off_bias=0.98": {
+      "param": "eod_off_bias",
+      "value": 0.98,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "bang_precool_lead_pad_hr=0.12": {
+      "param": "bang_precool_lead_pad_hr",
+      "value": 0.12,
+      "is_noop": false,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": true,
+          "cont_diff_steps": 100,
+          "disc_diff_steps": 1,
+          "max_cont_diff": 2.0
+        }
+      }
+    },
+    "eod_off_bias=1.06": {
+      "param": "eod_off_bias",
+      "value": 1.06,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "opt_boiler_target_dp_bar=1.8": {
+      "param": "opt_boiler_target_dp_bar",
+      "value": 1.8,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    },
+    "opt_boiler_target_dp_bar=2.6": {
+      "param": "opt_boiler_target_dp_bar",
+      "value": 2.6,
+      "is_noop": true,
+      "scenarios": {
+        "building_train_1/fairbanks_1": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        },
+        "building_train_1/phoenix_5": {
+          "changed": false,
+          "cont_diff_steps": 0,
+          "disc_diff_steps": 0,
+          "max_cont_diff": 0.0
+        }
+      }
+    }
+  }
+}

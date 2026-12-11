@@ -1,0 +1,181 @@
+{
+  "baseline": {
+    "metrics": {
+      "objective": 1.0,
+      "mean_score": 0.013407926941707067,
+      "change_pct": 0.0,
+      "extra_fp": 0,
+      "maxdev_excess": 0,
+      "worst_regression_pct": 0.0
+    },
+    "scenarios": {
+      "building_train_1/fairbanks_1": {
+        "score": 0.04715792184100383,
+        "total_reward": -135.81481490209103,
+        "total_steps": 2880,
+        "fp": 0,
+        "max_dev_k": 2.6600341796875,
+        "occ_checksum": 37505,
+        "seconds": 258.9787312000003,
+        "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+      },
+      "building_train_2/fairbanks_2": {
+        "score": 0.012492912129492122,
+        "total_reward": -35.97958693293731,
+        "total_steps": 2880,
+        "fp": 7,
+        "max_dev_k": 4.8460693359375,
+        "occ_checksum": 81451,
+        "seconds": 444.1831043000002,
+        "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+      },
+      "building_train_1/phoenix_5": {
+        "score": 0.012580356860255253,
+        "total_reward": -36.23142775753513,
+        "total_steps": 2880,
+        "fp": 2,
+        "max_dev_k": 1.355743408203125,
+        "occ_checksum": 43878,
+        "seconds": 264.3926257999997,
+        "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+      },
+      "building_train_2/singapore_1": {
+        "score": 0.004436014657403575,
+        "total_reward": -12.775722213322297,
+        "total_steps": 2880,
+        "fp": 0,
+        "max_dev_k": 0.06646728515625,
+        "occ_checksum": 94194,
+        "seconds": 449.54106349999984,
+        "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+      },
+      "building_train_1/denver_7": {
+        "score": 0.0017742163948873389,
+        "total_reward": -5.109743217275536,
+        "total_steps": 2880,
+        "fp": 0,
+        "max_dev_k": 0.26495361328125,
+        "occ_checksum": 43878,
+        "seconds": 166.6053258999999,
+        "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+      },
+      "building_train_2/atlanta_3": {
+        "score": 0.002006139767200289,
+        "total_reward": -5.777682529536833,
+        "total_steps": 2880,
+        "fp": 0,
+        "max_dev_k": 0.305999755859375,
+        "occ_checksum": 94194,
+        "seconds": 451.1180869,
+        "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+      }
+    }
+  },
+  "candidates": [
+    {
+      "key": "slab_preheat_eff=0.36",
+      "overrides": {
+        "slab_preheat_eff": 0.36
+      },
+      "metrics": {
+        "objective": 0.9995090474697347,
+        "mean_score": 0.013401344286049423,
+        "change_pct": -0.04909525302653206,
+        "extra_fp": 0,
+        "maxdev_excess": 0,
+        "worst_regression_pct": 7.549781211313444e-05
+      },
+      "elapsed_seconds": 684.5959530999994
+    },
+    {
+      "key": "bang_precool_lead_pad_hr=0.12",
+      "overrides": {
+        "bang_precool_lead_pad_hr": 0.12
+      },
+      "metrics": {
+        "objective": 0.9998970788676085,
+        "mean_score": 0.013406546982683204,
+        "change_pct": -0.010292113239152023,
+        "extra_fp": 0,
+        "maxdev_excess": 0,
+        "worst_regression_pct": 0.0
+      },
+      "elapsed_seconds": 689.2000012000001
+    },
+    {
+      "key": "v10_nv_min_k=0.01",
+      "overrides": {
+        "v10_nv_min_k": 0.01
+      },
+      "metrics": {
+        "objective": 1.0000024767927516,
+        "mean_score": 0.013407960150363331,
+        "change_pct": 0.00024767927515600974,
+        "extra_fp": 0,
+        "maxdev_excess": 0,
+        "worst_regression_pct": 0.004614025147264833
+      },
+      "elapsed_seconds": 413.54724910000004
+    },
+    {
+      "key": "v10_nv_min_k=0.03",
+      "overrides": {
+        "v10_nv_min_k": 0.03
+      },
+      "metrics": {
+        "objective": 1.0000034073114745,
+        "mean_score": 0.013407972626690384,
+        "change_pct": 0.00034073114745236666,
+        "extra_fp": 0,
+        "maxdev_excess": 0,
+        "worst_regression_pct": 0.005160999522368925
+      },
+      "elapsed_seconds": 443.9258236999999
+    },
+    {
+      "key": "slab_preheat_eff=0.32",
+      "overrides": {
+        "slab_preheat_eff": 0.32
+      },
+      "metrics": {
+        "objective": 1.0000114619273688,
+        "mean_score": 0.013408080622391839,
+        "change_pct": 0.0011461927368783265,
+        "extra_fp": 0,
+        "maxdev_excess": 0,
+        "worst_regression_pct": 0.08600554304407648
+      },
+      "elapsed_seconds": 755.3154906999998
+    },
+    {
+      "key": "bang_precool_lead_pad_hr=0.0",
+      "overrides": {
+        "bang_precool_lead_pad_hr": 0.0
+      },
+      "metrics": {
+        "objective": 1.0000417311191445,
+        "mean_score": 0.013408486469503753,
+        "change_pct": 0.004173111914451688,
+        "extra_fp": 0,
+        "maxdev_excess": 0,
+        "worst_regression_pct": 0.02387041081650665
+      },
+      "elapsed_seconds": 750.5363412
+    },
+    {
+      "key": "slab_preheat_eff=0.52",
+      "overrides": {
+        "slab_preheat_eff": 0.52
+      },
+      "metrics": {
+        "objective": 1.0083822163933398,
+        "mean_score": 0.013429060330049251,
+        "change_pct": 0.15761861199024008,
+        "extra_fp": 0,
+        "maxdev_excess": 0.340301513671875,
+        "worst_regression_pct": 0.25356399953662123
+      },
+      "elapsed_seconds": 597.2045553999997
+    }
+  ]
+}

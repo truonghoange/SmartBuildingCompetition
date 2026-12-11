@@ -1,0 +1,208 @@
+Verified/completed 1/34: holdout weather building_train_4/atlanta_5 0.006081418
+Verified/completed 2/34: holdout es_only building_train_4/atlanta_5 0.006080395
+Verified/completed 3/34: holdout es_only building_train_4/denver_2 0.004327733
+Verified/completed 4/34: holdout weather building_train_4/denver_2 0.004327485
+Verified/completed 5/34: holdout es_only building_train_4/fairbanks_4 0.000974554
+Verified/completed 6/34: holdout weather building_train_4/phoenix_8 0.001068881
+Verified/completed 7/34: holdout weather building_train_4/fairbanks_4 0.000973684
+Verified/completed 8/34: holdout es_only building_train_4/phoenix_8 0.001069860
+holdout es_only building_train_4/singapore_3: 0.00634099 FP=0 (1429.3s)
+Verified/completed 9/34: holdout es_only building_train_4/singapore_3 0.006340990
+holdout weather building_train_4/singapore_3: 0.00634217 FP=0 (1430.6s)
+Verified/completed 10/34: holdout weather building_train_4/singapore_3 0.006342171
+holdout es_only building_train_5/atlanta_6: 0.00399106 FP=0 (1499.9s)
+Verified/completed 11/34: holdout es_only building_train_5/atlanta_6 0.003991058
+holdout weather building_train_5/fairbanks_5: 0.00129290 FP=0 (1509.4s)
+Verified/completed 12/34: holdout weather building_train_5/fairbanks_5 0.001292903
+holdout es_only building_train_5/fairbanks_5: 0.00129309 FP=0 (1509.7s)
+Verified/completed 13/34: holdout es_only building_train_5/fairbanks_5 0.001293086
+holdout weather building_train_5/denver_3: 0.00315681 FP=0 (1510.7s)
+Verified/completed 14/34: holdout weather building_train_5/denver_3 0.003156809
+holdout es_only building_train_5/denver_3: 0.00315547 FP=0 (1511.2s)
+Verified/completed 15/34: holdout es_only building_train_5/denver_3 0.003155471
+holdout weather building_train_5/atlanta_6: 0.00399485 FP=0 (1512.6s)
+Verified/completed 16/34: holdout weather building_train_5/atlanta_6 0.003994846
+stress weather building_1202/fairbanks_3: 0.02259665 FP=0 (1173.4s)
+Verified/completed 17/34: stress weather building_1202/fairbanks_3 0.022596646
+stress es_only building_1202/fairbanks_3: 0.02259665 FP=0 (1176.0s)
+Verified/completed 18/34: stress es_only building_1202/fairbanks_3 0.022596646
+stress weather building_1204/denver_1: 0.02129913 FP=0 (1272.7s)
+stress es_only building_1204/denver_1: 0.02132346 FP=0 (1271.8s)
+Verified/completed 19/34: stress weather building_1204/denver_1 0.021299135
+Verified/completed 20/34: stress es_only building_1204/denver_1 0.021323462
+holdout weather building_train_5/phoenix_1: 0.00180669 FP=0 (1586.5s)
+Verified/completed 21/34: holdout weather building_train_5/phoenix_1 0.001806688
+holdout es_only building_train_5/phoenix_1: 0.00180574 FP=0 (1589.8s)
+Verified/completed 22/34: holdout es_only building_train_5/phoenix_1 0.001805742
+holdout weather building_train_5/singapore_4: 0.00517754 FP=0 (1585.5s)
+Verified/completed 23/34: holdout weather building_train_5/singapore_4 0.005177542
+holdout es_only building_train_5/singapore_4: 0.00517061 FP=0 (1587.0s)
+Verified/completed 24/34: holdout es_only building_train_5/singapore_4 0.005170607
+stress weather building_train_7/minneapolis_2: 0.02668369 FP=0 (230.9s)
+Verified/completed 25/34: stress weather building_train_7/minneapolis_2 0.026683695
+stress es_only building_train_7/minneapolis_2: 0.02668369 FP=0 (232.3s)
+Verified/completed 26/34: stress es_only building_train_7/minneapolis_2 0.026683695
+stress weather building_train_8/fairbanks_3: 0.01592179 FP=0 (208.9s)
+Verified/completed 27/34: stress weather building_train_8/fairbanks_3 0.015921794
+stress es_only building_train_8/fairbanks_3: 0.01592179 FP=0 (208.1s)
+Verified/completed 28/34: stress es_only building_train_8/fairbanks_3 0.015921794
+stress weather building_train_8/minneapolis_1: 0.01582719 FP=0 (191.2s)
+Verified/completed 29/34: stress weather building_train_8/minneapolis_1 0.015827190
+stress es_only building_train_8/minneapolis_1: 0.01582719 FP=0 (192.3s)
+Verified/completed 30/34: stress es_only building_train_8/minneapolis_1 0.015827190
+stress weather building_1206/minneapolis_1: 0.02515159 FP=19 (1088.5s)
+Verified/completed 31/34: stress weather building_1206/minneapolis_1 0.025151588
+stress es_only building_1206/minneapolis_1: 0.02515159 FP=19 (1088.8s)
+Verified/completed 32/34: stress es_only building_1206/minneapolis_1 0.025151588
+stress weather building_1206/phoenix_5: 0.01846813 FP=0 (1060.9s)
+Verified/completed 33/34: stress weather building_1206/phoenix_5 0.018468128
+stress es_only building_1206/phoenix_5: 0.01847518 FP=0 (1063.0s)
+Verified/completed 34/34: stress es_only building_1206/phoenix_5 0.018475184
+{
+  "holdout": {
+    "weather": {
+      "mean_score": 0.003422242579697391,
+      "n": 10,
+      "steps": 8640,
+      "fp": 0,
+      "max_dev_k": 0.5830078125,
+      "components": {
+        "comfort": 1.7850437235378657e-05,
+        "energy": 0.0022477011451362467,
+        "carbon": 0.0011566909460113545,
+        "occupied_ec": 0.0032307279484723767,
+        "unoccupied_ec": 0.0001736641426752138
+      },
+      "scores": {
+        "building_train_4/atlanta_5": 0.006081418192823873,
+        "building_train_4/denver_2": 0.004327484623147442,
+        "building_train_4/fairbanks_4": 0.0009736835396996344,
+        "building_train_4/phoenix_8": 0.0010688809371086133,
+        "building_train_4/singapore_3": 0.00634217095737418,
+        "building_train_5/atlanta_6": 0.003994846419009926,
+        "building_train_5/denver_3": 0.003156809100591652,
+        "building_train_5/fairbanks_5": 0.0012929028997218266,
+        "building_train_5/phoenix_1": 0.0018066875580561575,
+        "building_train_5/singapore_4": 0.0051775415694406066
+      },
+      "change_vs_es_only_pct": 0.03779451502103903,
+      "wins_vs_es_only": 4
+    },
+    "es_only": {
+      "mean_score": 0.0034209496483686764,
+      "n": 10,
+      "steps": 8640,
+      "fp": 0,
+      "max_dev_k": 0.59039306640625,
+      "components": {
+        "comfort": 1.572722282763504e-05,
+        "energy": 0.0022488529741718703,
+        "carbon": 0.0011563694007229533,
+        "occupied_ec": 0.003231452234608161,
+        "unoccupied_ec": 0.00017377014028665253
+      },
+      "scores": {
+        "building_train_4/atlanta_5": 0.006080395289414595,
+        "building_train_4/denver_2": 0.004327732786734899,
+        "building_train_4/fairbanks_4": 0.0009745544278031401,
+        "building_train_4/phoenix_8": 0.0010698600217857028,
+        "building_train_4/singapore_3": 0.006340990478582432,
+        "building_train_5/atlanta_6": 0.003991057524378471,
+        "building_train_5/denver_3": 0.0031554706606310443,
+        "building_train_5/fairbanks_5": 0.001293086244624017,
+        "building_train_5/phoenix_1": 0.001805742245051289,
+        "building_train_5/singapore_4": 0.005170606804681173
+      }
+    }
+  },
+  "stress": {
+    "weather": {
+      "mean_score": 0.02084973939238885,
+      "n": 7,
+      "steps": 2880,
+      "fp": 19,
+      "max_dev_k": 4.41351318359375,
+      "components": {
+        "comfort": 0.0004172091072647188,
+        "energy": 0.0073911021256999245,
+        "carbon": 0.013041427847649046,
+        "occupied_ec": 0.016357000964500885,
+        "unoccupied_ec": 0.004075529008848067
+      },
+      "scores": {
+        "building_1202/fairbanks_3": 0.022596646164307305,
+        "building_1204/denver_1": 0.02129913495114882,
+        "building_1206/minneapolis_1": 0.02515158755864238,
+        "building_1206/phoenix_5": 0.01846812793381913,
+        "building_train_7/minneapolis_2": 0.026683694944242435,
+        "building_train_8/fairbanks_3": 0.01592179445541054,
+        "building_train_8/minneapolis_1": 0.015827189739151336
+      },
+      "change_vs_es_only_pct": -0.021498425312471703,
+      "wins_vs_es_only": 2
+    },
+    "es_only": {
+      "mean_score": 0.02085422272188521,
+      "n": 7,
+      "steps": 2880,
+      "fp": 19,
+      "max_dev_k": 4.41351318359375,
+      "components": {
+        "comfort": 0.0004170592930086771,
+        "energy": 0.007393147113724846,
+        "carbon": 0.013044016004800556,
+        "occupied_ec": 0.016361607699952367,
+        "unoccupied_ec": 0.0040755554185730155
+      },
+      "scores": {
+        "building_1202/fairbanks_3": 0.022596646164307305,
+        "building_1204/denver_1": 0.021323461950902355,
+        "building_1206/minneapolis_1": 0.02515158755864238,
+        "building_1206/phoenix_5": 0.018475184240540128,
+        "building_train_7/minneapolis_2": 0.026683694944242435,
+        "building_train_8/fairbanks_3": 0.01592179445541054,
+        "building_train_8/minneapolis_1": 0.015827189739151336
+      }
+    }
+  }
+}
+{
+  "holdout": {
+    "energy_carbon_share": 0.9947839791791209,
+    "worst": {
+      "split": "holdout",
+      "scenario": "building_train_4/singapore_3",
+      "steps": 8640,
+      "score": 0.00634217095737418,
+      "es_only_score": 0.006340990478582432,
+      "delta_pct": 0.0186166308833835,
+      "comfort": 9.98418224429273e-06,
+      "occupied_ec": 0.006081760340188875,
+      "unoccupied_ec": 0.0002504263365168591,
+      "fp": 0,
+      "max_dev_k": 0.12548828125,
+      "delta_comfort": 4.200033803827696e-06,
+      "delta_occupied_ec": -2.91916080907232e-06,
+      "delta_unoccupied_ec": -1.003971695559807e-07
+    }
+  },
+  "stress": {
+    "energy_carbon_share": 0.979989705809359,
+    "worst": {
+      "split": "stress",
+      "scenario": "building_train_7/minneapolis_2",
+      "steps": 2880,
+      "score": 0.026683694944242435,
+      "es_only_score": 0.026683694944242435,
+      "delta_pct": 0.0,
+      "comfort": 0.0005229716594192311,
+      "occupied_ec": 0.02150638865523573,
+      "unoccupied_ec": 0.004654334240866726,
+      "fp": 0,
+      "max_dev_k": 3.290679931640625,
+      "delta_comfort": 0.0,
+      "delta_occupied_ec": 0.0,
+      "delta_unoccupied_ec": 0.0
+    }
+  }
+}

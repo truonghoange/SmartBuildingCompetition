@@ -1,0 +1,66 @@
+{
+  "single_experiment": true,
+  "joint_dimensions": 391,
+  "encoder_frozen": true,
+  "initial_submission": 59570854,
+  "initial_actor_sha256": "de64bced63353ec1bca6375fdc15956bee51429221fad30feda43b94c477ced6",
+  "train_scenarios": [
+    "building_train_1/fairbanks_1",
+    "building_train_2/fairbanks_2",
+    "building_train_1/phoenix_5",
+    "building_train_2/singapore_1",
+    "building_train_1/denver_7",
+    "building_train_2/atlanta_3"
+  ],
+  "selection_scenarios": [
+    "building_train_1/fairbanks_1",
+    "building_train_1/phoenix_5",
+    "building_train_1/singapore_8",
+    "building_train_1/denver_7",
+    "building_train_1/atlanta_2",
+    "building_train_2/fairbanks_2",
+    "building_train_2/phoenix_6",
+    "building_train_2/singapore_1",
+    "building_train_2/denver_8",
+    "building_train_2/atlanta_3"
+  ],
+  "confirmation_scenarios": [
+    "building_train_7/atlanta_8",
+    "building_train_7/denver_5",
+    "building_train_7/fairbanks_7",
+    "building_train_7/phoenix_3",
+    "building_train_7/singapore_6",
+    "building_train_8/atlanta_1",
+    "building_train_8/denver_6",
+    "building_train_8/fairbanks_8",
+    "building_train_8/phoenix_4",
+    "building_train_8/singapore_7"
+  ],
+  "selection": "DEV-10 2880 only; baseline retained unless DEV mean improves >=0.05%, extra FP=0, worst scenario regression<=0.5%, maxDev increase<=0.25K per scenario.",
+  "confirmation": "One DEV-selected candidate versus baseline on Val-Full 8640. No Hold-out/Stress read.",
+  "bounds": {
+    "t_lo_c": [
+      -5,
+      12
+    ],
+    "transition_width_c": [
+      1,
+      12
+    ],
+    "factor": [
+      0.25,
+      1
+    ]
+  },
+  "settings": {
+    "smoke": false,
+    "out": "/kaggle/working/final_weather_joint_es",
+    "iterations": 6,
+    "pairs": 2,
+    "steps": 2880,
+    "workers": 4,
+    "train_hours": 6.0,
+    "total_hours": 10.8
+  },
+  "created_at": 1796833119.8860626
+}

@@ -1,0 +1,918 @@
+{
+  "fingerprint": {
+    "notebook_sha256": "3ede2862eb7c7b04c96d73d2f08d118990f6dc208933b9f6751159e839ee1a6c",
+    "actor_sha256": "de64bced63353ec1bca6375fdc15956bee51429221fad30feda43b94c477ced6",
+    "evaluator_sha256": "ed0f8ec2179ca132330d68683e196caba1fa4b5c37b4fe182e901ffd9e67e248",
+    "config_sha256": "358382cd58783af4f7d625c269431d6e30eda04ec0eef16793fa766dcfdbd28f",
+    "kind": "es_only",
+    "steps": 8640,
+    "seed": 42,
+    "occupancy_normalization_constant": 125.0
+  },
+  "building": "building_train_4",
+  "scenario": "atlanta_5",
+  "total_steps": 8640,
+  "total_reward": -52.5346153005421,
+  "score": 0.006080395289414595,
+  "components_per_step": {
+    "comfort": 3.292049531848774e-06,
+    "energy": 0.004932678743961013,
+    "carbon": 0.001144424408821905,
+    "occupied_ec": 0.005972468388738548,
+    "unoccupied_ec": 0.00010463476404437944
+  },
+  "device_kwh": {
+    "fan_kwh": 785.3305898539211,
+    "chiller_kwh": 10430.394540608737,
+    "gas_kwh": 21.16963748661682,
+    "pump_kwh": 0.0
+  },
+  "max_dev_k": 0.073272705078125,
+  "fp": 0,
+  "tp": 40973,
+  "occ_checksum": 89632,
+  "decomposition_max_error": 6.827585621871357e-09,
+  "mean_inference_ms": 10.487624884259755,
+  "p95_inference_ms": 21.799264999117437,
+  "seconds": 1449.372254400001,
+  "bins": {
+    "hour": {
+      "6": {
+        "reward": -6.034284585573005,
+        "comfort": 0.020470556083994833,
+        "energy": 4.948063028719422,
+        "carbon": 1.0657509060623283,
+        "occupied_ec": 5.850207310585942,
+        "unoccupied_ec": 0.16360662419580793,
+        "fan_kwh": 109.43504654947922,
+        "chiller_kwh": 1205.3877716064455,
+        "gas_kwh": 0.9519588769276934,
+        "pump_kwh": 0.0
+      },
+      "7": {
+        "reward": -5.3517904138388985,
+        "comfort": 0.0023563727384843082,
+        "energy": 4.3708360357410365,
+        "carbon": 0.9785979125741973,
+        "occupied_ec": 5.348859425092345,
+        "unoccupied_ec": 0.0005745232228828278,
+        "fan_kwh": 75.02906215413414,
+        "chiller_kwh": 1086.4186445312498,
+        "gas_kwh": 0.8023815883000692,
+        "pump_kwh": 0.0
+      },
+      "8": {
+        "reward": -5.084678698782682,
+        "comfort": 0.0011180845142120814,
+        "energy": 4.121423317520206,
+        "carbon": 0.9621372238906987,
+        "occupied_ec": 5.083051379463803,
+        "unoccupied_ec": 0.0005091619471003384,
+        "fan_kwh": 64.84105576578779,
+        "chiller_kwh": 1030.3355961914065,
+        "gas_kwh": 0.7193988103866575,
+        "pump_kwh": 0.0
+      },
+      "9": {
+        "reward": -4.876708225611765,
+        "comfort": 3.88528732622735e-05,
+        "energy": 3.9417752304793376,
+        "carbon": 0.9348940878032368,
+        "occupied_ec": 4.876203822512869,
+        "unoccupied_ec": 0.00046549576970693785,
+        "fan_kwh": 60.07638002522791,
+        "chiller_kwh": 987.3641967773441,
+        "gas_kwh": 0.6751683999697368,
+        "pump_kwh": 0.0
+      },
+      "10": {
+        "reward": -4.714614167386117,
+        "comfort": 4.187269920054088e-05,
+        "energy": 3.8072136756496673,
+        "carbon": 0.907358556108226,
+        "occupied_ec": 4.7141140680519635,
+        "unoccupied_ec": 0.00045816370592860576,
+        "fan_kwh": 57.16203482055664,
+        "chiller_kwh": 954.5245218098958,
+        "gas_kwh": 0.627579572836558,
+        "pump_kwh": 0.0
+      },
+      "11": {
+        "reward": -4.702164830751826,
+        "comfort": 8.17122264311505e-05,
+        "energy": 3.794820420120468,
+        "carbon": 0.9072626207389554,
+        "occupied_ec": 4.701614428101267,
+        "unoccupied_ec": 0.00046861275816104217,
+        "fan_kwh": 56.71886376953128,
+        "chiller_kwh": 951.6779908854168,
+        "gas_kwh": 0.6153860990206399,
+        "pump_kwh": 0.0
+      },
+      "12": {
+        "reward": -4.476233243874049,
+        "comfort": 5.0030019425740835e-05,
+        "energy": 3.6253190500641446,
+        "carbon": 0.8508640951591978,
+        "occupied_ec": 4.475744999934066,
+        "unoccupied_ec": 0.000438145289282536,
+        "fan_kwh": 52.50093412272135,
+        "chiller_kwh": 887.0181875000001,
+        "gas_kwh": 0.6062225468953448,
+        "pump_kwh": 0.0
+      },
+      "13": {
+        "reward": -4.166691906481901,
+        "comfort": 6.731596925898872e-05,
+        "energy": 3.370226837701925,
+        "carbon": 0.7963976960958655,
+        "occupied_ec": 4.166226493325433,
+        "unoccupied_ec": 0.0003980404723538457,
+        "fan_kwh": 48.85251885986333,
+        "chiller_kwh": 824.5537740885417,
+        "gas_kwh": 0.604416753609975,
+        "pump_kwh": 0.0
+      },
+      "14": {
+        "reward": -3.4911215122738213,
+        "comfort": 5.615234532645748e-06,
+        "energy": 2.8206978164788623,
+        "carbon": 0.6704180370156522,
+        "occupied_ec": 3.4907087720452448,
+        "unoccupied_ec": 0.0004070814492755541,
+        "fan_kwh": 44.46661847941081,
+        "chiller_kwh": 686.5092392578126,
+        "gas_kwh": 0.6476430166562399,
+        "pump_kwh": 0.0
+      },
+      "15": {
+        "reward": -2.914620323574127,
+        "comfort": 0.0,
+        "energy": 2.3526118537203797,
+        "carbon": 0.5620084255796015,
+        "occupied_ec": 2.914190606654576,
+        "unoccupied_ec": 0.0004296726454051561,
+        "fan_kwh": 45.22871393839517,
+        "chiller_kwh": 564.4257970377605,
+        "gas_kwh": 0.694784736792246,
+        "pump_kwh": 0.0
+      },
+      "16": {
+        "reward": -2.383252886761511,
+        "comfort": 0.0,
+        "energy": 1.931241612375869,
+        "carbon": 0.45201124427753486,
+        "occupied_ec": 2.382805457036116,
+        "unoccupied_ec": 0.0004473996172871964,
+        "fan_kwh": 45.404924245198586,
+        "chiller_kwh": 455.03590307617173,
+        "gas_kwh": 0.745164738178253,
+        "pump_kwh": 0.0
+      },
+      "17": {
+        "reward": -1.9987555514389896,
+        "comfort": 0.0,
+        "energy": 1.632042618245773,
+        "carbon": 0.366712900157087,
+        "occupied_ec": 1.998278129871515,
+        "unoccupied_ec": 0.000477388531342937,
+        "fan_kwh": 43.46107571411131,
+        "chiller_kwh": 379.42841861979196,
+        "gas_kwh": 0.7940558255513516,
+        "pump_kwh": 0.0
+      },
+      "18": {
+        "reward": -1.6048543638862611,
+        "comfort": 0.004212895596370848,
+        "energy": 1.3138411952237476,
+        "carbon": 0.286800258018288,
+        "occupied_ec": 1.6001219860259894,
+        "unoccupied_ec": 0.0005194672160442217,
+        "fan_kwh": 39.42530266825356,
+        "chiller_kwh": 300.987818359375,
+        "gas_kwh": 0.8478781232833866,
+        "pump_kwh": 0.0
+      },
+      "19": {
+        "reward": -0.002026947436206683,
+        "comfort": 0.0,
+        "energy": 0.0004955785036876862,
+        "carbon": 0.0015313688910373931,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.0020269473947250784,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 0.9410676625569666,
+        "pump_kwh": 0.0
+      },
+      "20": {
+        "reward": -0.0021100220719745266,
+        "comfort": 0.0,
+        "energy": 0.0005153783420210325,
+        "carbon": 0.0015946436872339817,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.0021100220292550147,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 0.9786594959894817,
+        "pump_kwh": 0.0
+      },
+      "21": {
+        "reward": -0.0022037901035218965,
+        "comfort": 0.0,
+        "energy": 0.0005375227543420144,
+        "carbon": 0.0016662673252538995,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.0022037900795959147,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 1.020709392865499,
+        "pump_kwh": 0.0
+      },
+      "22": {
+        "reward": -0.0022836345569885452,
+        "comfort": 0.0,
+        "energy": 0.0005562916873584228,
+        "carbon": 0.001727342841785882,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.002283634529144305,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 1.0563565203348795,
+        "pump_kwh": 0.0
+      },
+      "23": {
+        "reward": -0.002330606310351868,
+        "comfort": 0.0,
+        "energy": 0.0005671384423367299,
+        "carbon": 0.0017634679147771196,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.002330606357113852,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 1.0769582366943349,
+        "pump_kwh": 0.0
+      },
+      "0": {
+        "reward": -0.0023818176514396328,
+        "comfort": 0.0,
+        "energy": 0.000578929501093461,
+        "carbon": 0.0018028880972101276,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.002381817598303587,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 1.0994351971944172,
+        "pump_kwh": 0.0
+      },
+      "1": {
+        "reward": -0.0024737212597756297,
+        "comfort": 0.0,
+        "energy": 0.0006009339054383412,
+        "carbon": 0.001872787323842434,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.002473721229280772,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 1.1412246392567957,
+        "pump_kwh": 0.0
+      },
+      "2": {
+        "reward": -0.0024942541303971666,
+        "comfort": 0.0,
+        "energy": 0.0006059902797200768,
+        "carbon": 0.0018882638129641117,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.002494254092684189,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 1.1508309567769361,
+        "pump_kwh": 0.0
+      },
+      "3": {
+        "reward": -0.0024871461728253053,
+        "comfort": 0.0,
+        "energy": 0.0006042255347896293,
+        "carbon": 0.0018829205651402228,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.002487146099929851,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 1.1474798177083323,
+        "pump_kwh": 0.0
+      },
+      "4": {
+        "reward": -0.002443413059154409,
+        "comfort": 0.0,
+        "energy": 0.0005937425222074324,
+        "carbon": 0.001849670489259551,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.0024434130114669847,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 1.1275683034261055,
+        "pump_kwh": 0.0
+      },
+      "5": {
+        "reward": -0.7116092375545122,
+        "comfort": 0.0,
+        "energy": 0.582575924309527,
+        "carbon": 0.12903330779183161,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.7116092321013598,
+        "fan_kwh": 42.72805874125162,
+        "chiller_kwh": 116.72668086751301,
+        "gas_kwh": 1.097308175404866,
+        "pump_kwh": 0.0
+      }
+    },
+    "phase": {
+      "unoccupied_day": {
+        "reward": -0.16919978120313317,
+        "comfort": 0.0,
+        "energy": 0.13561984988801123,
+        "carbon": 0.03357992693256757,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.16919977682057935,
+        "fan_kwh": 5.202062255859375,
+        "chiller_kwh": 30.425830078125003,
+        "gas_kwh": 2.9484584654172217,
+        "pump_kwh": 0.0
+      },
+      "unoccupied_night": {
+        "reward": -0.01830479352065595,
+        "comfort": 0.0,
+        "energy": 0.00445776341599777,
+        "carbon": 0.013847029894104983,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.018304793310102745,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 8.465242101669299,
+        "pump_kwh": 0.0
+      },
+      "unoccupied_preopen": {
+        "reward": -0.7165397967864919,
+        "comfort": 0.0,
+        "energy": 0.5837738923665251,
+        "carbon": 0.13276589884623155,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.7165397912127561,
+        "fan_kwh": 42.72805874125162,
+        "chiller_kwh": 116.72668086751301,
+        "gas_kwh": 3.37235629653932,
+        "pump_kwh": 0.0
+      },
+      "occupied_morning": {
+        "reward": -11.22189384768717,
+        "comfort": 0.022826928822479137,
+        "energy": 9.184520000263745,
+        "carbon": 2.01454673541454,
+        "occupied_ec": 11.199066735678297,
+        "unoccupied_ec": 0.0,
+        "fan_kwh": 179.26204644775393,
+        "chiller_kwh": 2261.3805860595703,
+        "gas_kwh": 1.161904483159382,
+        "pump_kwh": 0.0
+      },
+      "occupied_midday": {
+        "reward": -23.852059586904943,
+        "comfort": 0.0013305523325317875,
+        "energy": 19.2899730385844,
+        "carbon": 4.560755659479562,
+        "occupied_ec": 23.850728698064003,
+        "unoccupied_ec": 0.0,
+        "fan_kwh": 291.29926850382463,
+        "chiller_kwh": 4810.920493164065,
+        "gas_kwh": 2.1449930661519314,
+        "pump_kwh": 0.0
+      },
+      "occupied_afternoon": {
+        "reward": -16.556617494439706,
+        "comfort": 0.004285826800162483,
+        "energy": 13.41999980330468,
+        "carbon": 3.132331641654199,
+        "occupied_ec": 16.55233144495888,
+        "unoccupied_ec": 0.0,
+        "fan_kwh": 266.8391539052329,
+        "chiller_kwh": 3210.9409504394494,
+        "gas_kwh": 3.0766830736796056,
+        "pump_kwh": 0.0
+      }
+    },
+    "weather": {
+      "above_20C": {
+        "reward": -52.5346153005421,
+        "comfort": 0.028443307955173407,
+        "energy": 42.618344347823154,
+        "carbon": 9.887826892221259,
+        "occupied_ec": 51.60212687870106,
+        "unoccupied_ec": 0.9040443613434384,
+        "fan_kwh": 785.3305898539211,
+        "chiller_kwh": 10430.394540608737,
+        "gas_kwh": 21.16963748661682,
+        "pump_kwh": 0.0
+      },
+      "9_to_20C": {
+        "reward": 0.0,
+        "comfort": 0.0,
+        "energy": 0.0,
+        "carbon": 0.0,
+        "occupied_ec": 0.0,
+        "unoccupied_ec": 0.0,
+        "fan_kwh": 0.0,
+        "chiller_kwh": 0.0,
+        "gas_kwh": 0.0,
+        "pump_kwh": 0.0
+      }
+    }
+  },
+  "zones": {
+    "room_54": {
+      "occupied_zone_steps": 1296.0,
+      "occupant_degree_steps": 0.035400390625,
+      "max_dev_k": 0.013519287109375,
+      "comfort_loss": 0.0005579256614295749
+    },
+    "room_14": {
+      "occupied_zone_steps": 1561.0,
+      "occupant_degree_steps": 0.027587890625,
+      "max_dev_k": 0.010955810546875,
+      "comfort_loss": 0.00018833235160511255
+    },
+    "room_10": {
+      "occupied_zone_steps": 2025.0,
+      "occupant_degree_steps": 0.00762939453125,
+      "max_dev_k": 0.00323486328125,
+      "comfort_loss": 7.981139423339877e-05
+    },
+    "room_5": {
+      "occupied_zone_steps": 1503.0,
+      "occupant_degree_steps": 0.057830810546875,
+      "max_dev_k": 0.018310546875,
+      "comfort_loss": 0.0003893402766147779
+    },
+    "room_31": {
+      "occupied_zone_steps": 1799.0,
+      "occupant_degree_steps": 0.15960693359375,
+      "max_dev_k": 0.026519775390625,
+      "comfort_loss": 0.0014199635304415839
+    },
+    "room_52": {
+      "occupied_zone_steps": 1331.0,
+      "occupant_degree_steps": 0.140045166015625,
+      "max_dev_k": 0.036102294921875,
+      "comfort_loss": 0.0016835331106684977
+    },
+    "room_39": {
+      "occupied_zone_steps": 1708.0,
+      "occupant_degree_steps": 0.00311279296875,
+      "max_dev_k": 0.002044677734375,
+      "comfort_loss": 7.965087969751036e-05
+    },
+    "room_38": {
+      "occupied_zone_steps": 1717.0,
+      "occupant_degree_steps": 0.03302001953125,
+      "max_dev_k": 0.014190673828125,
+      "comfort_loss": 0.0005058942572577505
+    },
+    "room_28": {
+      "occupied_zone_steps": 1707.0,
+      "occupant_degree_steps": 0.0,
+      "max_dev_k": 0.0,
+      "comfort_loss": 0.0
+    },
+    "room_3": {
+      "occupied_zone_steps": 1541.0,
+      "occupant_degree_steps": 0.023956298828125,
+      "max_dev_k": 0.01483154296875,
+      "comfort_loss": 0.0002113560288853477
+    },
+    "room_49": {
+      "occupied_zone_steps": 1422.0,
+      "occupant_degree_steps": 0.025787353515625,
+      "max_dev_k": 0.01995849609375,
+      "comfort_loss": 0.00033761260198995836
+    },
+    "room_43": {
+      "occupied_zone_steps": 2021.0,
+      "occupant_degree_steps": 0.028472900390625,
+      "max_dev_k": 0.00579833984375,
+      "comfort_loss": 0.000437899080371771
+    },
+    "room_24": {
+      "occupied_zone_steps": 1912.0,
+      "occupant_degree_steps": 0.02288818359375,
+      "max_dev_k": 0.016876220703125,
+      "comfort_loss": 0.00021554565643812864
+    },
+    "room_29": {
+      "occupied_zone_steps": 1728.0,
+      "occupant_degree_steps": 0.003570556640625,
+      "max_dev_k": 0.003570556640625,
+      "comfort_loss": 4.2846680113143506e-05
+    },
+    "room_11": {
+      "occupied_zone_steps": 1555.0,
+      "occupant_degree_steps": 0.011932373046875,
+      "max_dev_k": 0.007843017578125,
+      "comfort_loss": 0.00026873779563842
+    },
+    "room_36": {
+      "occupied_zone_steps": 1702.0,
+      "occupant_degree_steps": 0.54742431640625,
+      "max_dev_k": 0.073272705078125,
+      "comfort_loss": 0.0036853077005517708
+    },
+    "room_41": {
+      "occupied_zone_steps": 1736.0,
+      "occupant_degree_steps": 0.010833740234375,
+      "max_dev_k": 0.007049560546875,
+      "comfort_loss": 0.00014444987122664714
+    },
+    "room_33": {
+      "occupied_zone_steps": 1171.0,
+      "occupant_degree_steps": 0.0,
+      "max_dev_k": 0.0,
+      "comfort_loss": 0.0
+    },
+    "room_32": {
+      "occupied_zone_steps": 1677.0,
+      "occupant_degree_steps": 0.01397705078125,
+      "max_dev_k": 0.0101318359375,
+      "comfort_loss": 0.00014599609520034085
+    },
+    "room_13": {
+      "occupied_zone_steps": 1780.0,
+      "occupant_degree_steps": 0.025848388671875,
+      "max_dev_k": 0.01275634765625,
+      "comfort_loss": 0.0002271439215695808
+    },
+    "room_34": {
+      "occupied_zone_steps": 1370.0,
+      "occupant_degree_steps": 0.009033203125,
+      "max_dev_k": 0.007049560546875,
+      "comfort_loss": 0.00011090959931607354
+    },
+    "room_48": {
+      "occupied_zone_steps": 1189.0,
+      "occupant_degree_steps": 0.017059326171875,
+      "max_dev_k": 0.009063720703125,
+      "comfort_loss": 0.0002558898951201626
+    },
+    "room_21": {
+      "occupied_zone_steps": 1507.0,
+      "occupant_degree_steps": 0.079986572265625,
+      "max_dev_k": 0.026580810546875,
+      "comfort_loss": 0.0007516430482639961
+    },
+    "room_9": {
+      "occupied_zone_steps": 1882.0,
+      "occupant_degree_steps": 0.008331298828125,
+      "max_dev_k": 0.00555419921875,
+      "comfort_loss": 0.00014811198063802695
+    },
+    "room_17": {
+      "occupied_zone_steps": 2006.0,
+      "occupant_degree_steps": 0.04327392578125,
+      "max_dev_k": 0.01727294921875,
+      "comfort_loss": 0.00039741041417571066
+    },
+    "room_53": {
+      "occupied_zone_steps": 1596.0,
+      "occupant_degree_steps": 0.2359619140625,
+      "max_dev_k": 0.036712646484375,
+      "comfort_loss": 0.0025168275310806665
+    },
+    "room_1": {
+      "occupied_zone_steps": 1760.0,
+      "occupant_degree_steps": 0.007904052734375,
+      "max_dev_k": 0.00396728515625,
+      "comfort_loss": 5.597432510032577e-05
+    },
+    "room_4": {
+      "occupied_zone_steps": 1734.0,
+      "occupant_degree_steps": 0.000213623046875,
+      "max_dev_k": 0.000213623046875,
+      "comfort_loss": 1.6021728674786567e-06
+    },
+    "room_6": {
+      "occupied_zone_steps": 1467.0,
+      "occupant_degree_steps": 0.00244140625,
+      "max_dev_k": 0.00238037109375,
+      "comfort_loss": 1.7260383328635616e-05
+    },
+    "room_7": {
+      "occupied_zone_steps": 1970.0,
+      "occupant_degree_steps": 0.028839111328125,
+      "max_dev_k": 0.015838623046875,
+      "comfort_loss": 0.0002671340077573924
+    },
+    "room_8": {
+      "occupied_zone_steps": 1730.0,
+      "occupant_degree_steps": 0.0103759765625,
+      "max_dev_k": 0.006103515625,
+      "comfort_loss": 0.0001241048189412039
+    },
+    "room_18": {
+      "occupied_zone_steps": 1469.0,
+      "occupant_degree_steps": 0.064727783203125,
+      "max_dev_k": 0.03045654296875,
+      "comfort_loss": 0.0016240675877278357
+    },
+    "room_46": {
+      "occupied_zone_steps": 1815.0,
+      "occupant_degree_steps": 0.00286865234375,
+      "max_dev_k": 0.001495361328125,
+      "comfort_loss": 4.2114258230867554e-05
+    },
+    "room_23": {
+      "occupied_zone_steps": 1547.0,
+      "occupant_degree_steps": 0.23712158203125,
+      "max_dev_k": 0.06402587890625,
+      "comfort_loss": 0.001783201808590003
+    },
+    "room_12": {
+      "occupied_zone_steps": 1625.0,
+      "occupant_degree_steps": 0.005584716796875,
+      "max_dev_k": 0.004364013671875,
+      "comfort_loss": 0.00010559082136145053
+    },
+    "room_25": {
+      "occupied_zone_steps": 1601.0,
+      "occupant_degree_steps": 0.047821044921875,
+      "max_dev_k": 0.014678955078125,
+      "comfort_loss": 0.00084044404917152
+    },
+    "room_27": {
+      "occupied_zone_steps": 1538.0,
+      "occupant_degree_steps": 0.01397705078125,
+      "max_dev_k": 0.005767822265625,
+      "comfort_loss": 0.0003026123076936831
+    },
+    "room_20": {
+      "occupied_zone_steps": 1666.0,
+      "occupant_degree_steps": 0.017486572265625,
+      "max_dev_k": 0.005340576171875,
+      "comfort_loss": 0.00020516855948993006
+    },
+    "room_35": {
+      "occupied_zone_steps": 1525.0,
+      "occupant_degree_steps": 0.201629638671875,
+      "max_dev_k": 0.038604736328125,
+      "comfort_loss": 0.0016271762086339909
+    },
+    "room_50": {
+      "occupied_zone_steps": 1881.0,
+      "occupant_degree_steps": 0.04461669921875,
+      "max_dev_k": 0.027099609375,
+      "comfort_loss": 0.0008849748971842925
+    },
+    "room_44": {
+      "occupied_zone_steps": 1636.0,
+      "occupant_degree_steps": 0.0469970703125,
+      "max_dev_k": 0.022186279296875,
+      "comfort_loss": 0.00078427270124343
+    },
+    "room_42": {
+      "occupied_zone_steps": 1808.0,
+      "occupant_degree_steps": 0.01220703125,
+      "max_dev_k": 0.0086669921875,
+      "comfort_loss": 0.00016085815589485713
+    },
+    "room_16": {
+      "occupied_zone_steps": 1523.0,
+      "occupant_degree_steps": 0.110687255859375,
+      "max_dev_k": 0.04461669921875,
+      "comfort_loss": 0.0009787066475799907
+    },
+    "room_22": {
+      "occupied_zone_steps": 1307.0,
+      "occupant_degree_steps": 0.066162109375,
+      "max_dev_k": 0.023590087890625,
+      "comfort_loss": 0.0009806955938619914
+    },
+    "room_40": {
+      "occupied_zone_steps": 1647.0,
+      "occupant_degree_steps": 0.0,
+      "max_dev_k": 0.0,
+      "comfort_loss": 0.0
+    },
+    "room_45": {
+      "occupied_zone_steps": 1837.0,
+      "occupant_degree_steps": 0.000762939453125,
+      "max_dev_k": 0.000579833984375,
+      "comfort_loss": 1.959228535088186e-05
+    },
+    "room_15": {
+      "occupied_zone_steps": 1668.0,
+      "occupant_degree_steps": 0.001495361328125,
+      "max_dev_k": 0.001190185546875,
+      "comfort_loss": 3.112792999672819e-05
+    },
+    "room_26": {
+      "occupied_zone_steps": 1856.0,
+      "occupant_degree_steps": 0.007720947265625,
+      "max_dev_k": 0.007720947265625,
+      "comfort_loss": 7.720947342325718e-05
+    },
+    "room_2": {
+      "occupied_zone_steps": 2027.0,
+      "occupant_degree_steps": 0.029083251953125,
+      "max_dev_k": 0.016937255859375,
+      "comfort_loss": 0.0002627105738988575
+    },
+    "room_37": {
+      "occupied_zone_steps": 1863.0,
+      "occupant_degree_steps": 0.0,
+      "max_dev_k": 0.0,
+      "comfort_loss": 0.0
+    },
+    "room_30": {
+      "occupied_zone_steps": 1982.0,
+      "occupant_degree_steps": 0.055450439453125,
+      "max_dev_k": 0.01922607421875,
+      "comfort_loss": 0.000853576668635772
+    },
+    "room_19": {
+      "occupied_zone_steps": 1691.0,
+      "occupant_degree_steps": 0.000640869140625,
+      "max_dev_k": 0.000518798828125,
+      "comfort_loss": 1.2468610614935942e-05
+    },
+    "room_51": {
+      "occupied_zone_steps": 1687.0,
+      "occupant_degree_steps": 0.093048095703125,
+      "max_dev_k": 0.03179931640625,
+      "comfort_loss": 0.001574015657049255
+    },
+    "room_47": {
+      "occupied_zone_steps": 1330.0,
+      "occupant_degree_steps": 0.002655029296875,
+      "max_dev_k": 0.002655029296875,
+      "comfort_loss": 2.4507962983849347e-05
+    }
+  },
+  "worst_steps": [
+    {
+      "step": 2309,
+      "timestamp": "2023-07-17 06:25:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.066674804687523,
+      "comfort": 0.0012954712042755996,
+      "max_dev_k": 0.036712646484375
+    },
+    {
+      "step": 2881,
+      "timestamp": "2023-07-19 06:05:00",
+      "phase": "occupied_morning",
+      "oat_c": 26.424981689453148,
+      "comfort": 0.0012182617215391166,
+      "max_dev_k": 0.03045654296875
+    },
+    {
+      "step": 865,
+      "timestamp": "2023-07-12 06:05:00",
+      "phase": "occupied_morning",
+      "oat_c": 24.174981689453148,
+      "comfort": 0.0012129720420933961,
+      "max_dev_k": 0.06402587890625
+    },
+    {
+      "step": 6344,
+      "timestamp": "2023-07-31 06:40:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.466668701171898,
+      "comfort": 0.0010154506059656596,
+      "max_dev_k": 0.022186279296875
+    },
+    {
+      "step": 6343,
+      "timestamp": "2023-07-31 06:35:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.333367919921898,
+      "comfort": 0.0008741978642761492,
+      "max_dev_k": 0.03179931640625
+    },
+    {
+      "step": 2310,
+      "timestamp": "2023-07-17 06:30:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.299981689453148,
+      "comfort": 0.0008093261938847717,
+      "max_dev_k": 0.04461669921875
+    },
+    {
+      "step": 6345,
+      "timestamp": "2023-07-31 06:45:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.600000000000023,
+      "comfort": 0.0007635498262425244,
+      "max_dev_k": 0.027313232421875
+    },
+    {
+      "step": 3177,
+      "timestamp": "2023-07-20 06:45:00",
+      "phase": "occupied_morning",
+      "oat_c": 27.924981689453148,
+      "comfort": 0.0006453763757683471,
+      "max_dev_k": 0.069915771484375
+    },
+    {
+      "step": 8360,
+      "timestamp": "2023-08-07 06:40:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.166680908203148,
+      "comfort": 0.0006293194430998904,
+      "max_dev_k": 0.02435302734375
+    },
+    {
+      "step": 2312,
+      "timestamp": "2023-07-17 06:40:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.766656494140648,
+      "comfort": 0.0005926154379930637,
+      "max_dev_k": 0.073272705078125
+    },
+    {
+      "step": 8361,
+      "timestamp": "2023-08-07 06:45:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.400018310546898,
+      "comfort": 0.0005859375058207659,
+      "max_dev_k": 0.026519775390625
+    },
+    {
+      "step": 4327,
+      "timestamp": "2023-07-24 06:35:00",
+      "phase": "occupied_morning",
+      "oat_c": 27.633325195312523,
+      "comfort": 0.0005493164117069681,
+      "max_dev_k": 0.027099609375
+    },
+    {
+      "step": 8507,
+      "timestamp": "2023-08-07 18:55:00",
+      "phase": "occupied_afternoon",
+      "oat_c": 23.991632080078148,
+      "comfort": 0.0005377197342325719,
+      "max_dev_k": 0.014678955078125
+    },
+    {
+      "step": 2311,
+      "timestamp": "2023-07-17 06:35:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.533319091796898,
+      "comfort": 0.0005094909858280516,
+      "max_dev_k": 0.050933837890625
+    },
+    {
+      "step": 6342,
+      "timestamp": "2023-07-31 06:30:00",
+      "phase": "occupied_morning",
+      "oat_c": 25.200006103515648,
+      "comfort": 0.00048266603159572693,
+      "max_dev_k": 0.020111083984375
+    },
+    {
+      "step": 3176,
+      "timestamp": "2023-07-20 06:40:00",
+      "phase": "occupied_morning",
+      "oat_c": 27.600000000000023,
+      "comfort": 0.0004547119302211892,
+      "max_dev_k": 0.04547119140625
+    },
+    {
+      "step": 2601,
+      "timestamp": "2023-07-18 06:45:00",
+      "phase": "occupied_morning",
+      "oat_c": 27.624993896484398,
+      "comfort": 0.0004467773412034146,
+      "max_dev_k": 0.0318603515625
+    },
+    {
+      "step": 2747,
+      "timestamp": "2023-07-18 18:55:00",
+      "phase": "occupied_afternoon",
+      "oat_c": 30.183343505859398,
+      "comfort": 0.0004339599792183435,
+      "max_dev_k": 0.01611328125
+    },
+    {
+      "step": 3463,
+      "timestamp": "2023-07-21 06:35:00",
+      "phase": "occupied_morning",
+      "oat_c": 28.975000000000023,
+      "comfort": 0.00043322754057226106,
+      "max_dev_k": 0.036102294921875
+    },
+    {
+      "step": 3175,
+      "timestamp": "2023-07-20 06:35:00",
+      "phase": "occupied_morning",
+      "oat_c": 27.275018310546898,
+      "comfort": 0.0004211425823086755,
+      "max_dev_k": 0.038604736328125
+    }
+  ]
+}

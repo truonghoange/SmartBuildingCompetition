@@ -1,0 +1,15 @@
+{
+  "notebook": "temp\\rl_v10_pro\\final_weather_20261209\\kaggle_upload\\train_final_weather_joint_es.ipynb",
+  "notebook_sha256": "b3626e88f9ede4f4d554d4a298a0708c4bdbe7917c9b1447a9506bb5ddac828c",
+  "kernel": "truonghoangeee/smart-buildings-final-weather-joint-es",
+  "starter_commit": "1fb75606d12e016463fbc63de704967c5b2bf9d5",
+  "file_hashes": {
+    "temp/rl_v10_pro/final_weather_20261209/audit_weather.py": "ed0f8ec2179ca132330d68683e196caba1fa4b5c37b4fe182e901ffd9e67e248",
+    "temp/rl_v10_pro/final_weather_20261209/joint_es_weather.py": "d969567d84bf53738fc9523408abde8f9d5e5cf0f9f75290285cd308eba56934",
+    "temp/rl_v10_pro/final_weather_20261209/package_final.py": "801cd721af3905d0f923832aaaff293ef1ccef889e65d882a6ed1ebd4fd4be24",
+    "temp/rl_v10_pro/final_weather_20261209/frozen_59570854/submission.ipynb": "3ede2862eb7c7b04c96d73d2f08d118990f6dc208933b9f6751159e839ee1a6c",
+    "temp/rl_v10_pro/final_weather_20261209/frozen_59570854/actor.json": "de64bced63353ec1bca6375fdc15956bee51429221fad30feda43b94c477ced6",
+    "temp/rl_v10_pro/final_weather_20261209/frozen_59570854/submission_record.json": "1060469a5a7e457c9cfd73d94e19d2ba8ed160789f1678fc14b907d3ea79150a"
+  },
+  "push_performed": false
+}

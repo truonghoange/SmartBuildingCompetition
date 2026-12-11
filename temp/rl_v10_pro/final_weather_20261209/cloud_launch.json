@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-09T23:16:42.285315+07:00",
+  "kernel": "truonghoangeee/smart-buildings-final-weather-joint-es",
+  "notebook_sha256": "b3626e88f9ede4f4d554d4a298a0708c4bdbe7917c9b1447a9506bb5ddac828c",
+  "metadata_sha256": "af4b01607415754213af53b1b6d6c466148a00a7c3cc4ec1300909de2894dbbb",
+  "status": "uploaded",
+  "push_attempts": 1,
+  "competition_submission_performed": false,
+  "returncode": 0,
+  "version": 1,
+  "verified_kernel_status": "truonghoangeee/smart-buildings-final-weather-joint-es/1 has status \"KernelWorkerStatus.RUNNING\"",
+  "status_checked_at": "2026-12-09T23:18:48.274667+07:00"
+}

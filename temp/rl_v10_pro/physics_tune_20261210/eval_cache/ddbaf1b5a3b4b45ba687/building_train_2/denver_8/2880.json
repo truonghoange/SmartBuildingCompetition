@@ -1,0 +1,10 @@
+{
+  "score": 0.0037703425034142884,
+  "total_reward": -10.858586409833151,
+  "total_steps": 2880,
+  "fp": 0,
+  "max_dev_k": 2.367462158203125,
+  "occ_checksum": 81451,
+  "seconds": 712.6218896,
+  "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+}

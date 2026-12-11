@@ -1,0 +1,68 @@
+[{"stream_name":"stderr","time":9.004327337,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.004377838,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.00438479,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.004389937,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.801470724,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.801508361,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.801514331,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.801539166,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.296592422,"data":"From https://github.com/smart-buildings-2026/starter-kit\n"}
+,{"stream_name":"stderr","time":13.296621809,"data":" * branch            1fb75606d12e016463fbc63de704967c5b2bf9d5 -\u003e FETCH_HEAD\n"}
+,{"stream_name":"stderr","time":13.499885178,"data":"From https://github.com/smart-buildings-2026/starter-kit\n"}
+,{"stream_name":"stderr","time":13.499914297,"data":" * branch            1fb75606d12e016463fbc63de704967c5b2bf9d5 -\u003e FETCH_HEAD\n"}
+,{"stream_name":"stderr","time":13.499920576,"data":"\n"}
+,{"stream_name":"stderr","time":13.499925109,"data":"From https://github.com/smart-buildings-2026/starter-kit\n"}
+,{"stream_name":"stderr","time":13.499930109,"data":" * branch            1fb75606d12e016463fbc63de704967c5b2bf9d5 -\u003e FETCH_HEAD\n"}
+,{"stream_name":"stdout","time":13.528026089,"data":"Verified pinned source bundle; CPUs: 4\n"}
+,{"stream_name":"stdout","time":109.202604811,"data":"Joint weather implementation: exact anchor parity, 391 parameters, 768 simulator steps passed.\n"}
+,{"stream_name":"stdout","time":109.411168747,"data":"Joint weather implementation: exact anchor parity, 391 parameters, 768 simulator steps passed.\n"}
+,{"stream_name":"stdout","time":110.061621176,"data":"Training: ['/usr/bin/python3', '-u', '/tmp/smart-buildings-final-weather-joint/temp/rl_v10_pro/final_weather_20261209/joint_es_weather.py', '--out', '/kaggle/working/final_weather_joint_es', '--iterations', '6', '--pairs', '2', '--steps', '2880', '--workers', '4', '--train-hours', '6.0', '--total-hours', '10.8']\n"}
+,{"stream_name":"stdout","time":1228.66441014,"data":"BASELINE calibrated: 1118.4s per 6 scenarios; mean=0.01340793\n"}
+,{"stream_name":"stdout","time":1228.898933256,"data":"BASELINE calibrated: 1118.4s per 6 scenarios; mean=0.01340793\n"}
+,{"stream_name":"stdout","time":6809.595191679,"data":"{\"iteration\": 1, \"metrics\": {\"objective\": 1.0000278166871917, \"mean_score\": 0.013408299905816693, \"change_pct\": 0.0027816687191650757, \"extra_fp\": 0, \"maxdev_excess\": 0, \"worst_regression_pct\": 0.019671769527818128}, \"weather\": {\"t_lo_c\": 4.760000010348953, \"t_hi_c\": 8.8818181395309, \"factor\": 0.6296168835230909}, \"elapsed_h\": 1.8609199421791667}\n"}
+,{"stream_name":"stdout","time":6809.813733515,"data":"{\"iteration\": 1, \"metrics\": {\"objective\": 1.0000278166871917, \"mean_score\": 0.013408299905816693, \"change_pct\": 0.0027816687191650757, \"extra_fp\": 0, \"maxdev_excess\": 0, \"worst_regression_pct\": 0.019671769527818128}, \"weather\": {\"t_lo_c\": 4.760000010348953, \"t_hi_c\": 8.8818181395309, \"factor\": 0.6296168835230909}, \"elapsed_h\": 1.8609199421791667}\n"}
+,{"stream_name":"stdout","time":12392.436066679,"data":"{\"iteration\": 2, \"metrics\": {\"objective\": 0.9999237193337372, \"mean_score\": 0.013406904176106751, \"change_pct\": -0.007628066626275132, \"extra_fp\": 0, \"maxdev_excess\": 0, \"worst_regression_pct\": 0.03428104770106799}, \"weather\": {\"t_lo_c\": 4.544784932663275, \"t_hi_c\": 8.75704879128584, \"factor\": 0.6236504039127545}, \"elapsed_h\": 3.4117091167324998}\n"}
+,{"stream_name":"stdout","time":12392.657077233,"data":"{\"iteration\": 2, \"metrics\": {\"objective\": 0.9999237193337372, \"mean_score\": 0.013406904176106751, \"change_pct\": -0.007628066626275132, \"extra_fp\": 0, \"maxdev_excess\": 0, \"worst_regression_pct\": 0.03428104770106799}, \"weather\": {\"t_lo_c\": 4.544784932663275, \"t_hi_c\": 8.75704879128584, \"factor\": 0.6236504039127545}, \"elapsed_h\": 3.4117091167324998}\n"}
+,{"stream_name":"stdout","time":17985.167761121,"data":"{\"iteration\": 3, \"metrics\": {\"objective\": 0.999562517530831, \"mean_score\": 0.013402061208722171, \"change_pct\": -0.04374824691689705, \"extra_fp\": 0, \"maxdev_excess\": 0, \"worst_regression_pct\": 0.06823483856304158}, \"weather\": {\"t_lo_c\": 4.357085869777259, \"t_hi_c\": 8.652365223271484, \"factor\": 0.6209679593527924}, \"elapsed_h\": 4.9652457192911115}\n"}
+,{"stream_name":"stdout","time":17985.382115516,"data":"{\"iteration\": 3, \"metrics\": {\"objective\": 0.999562517530831, \"mean_score\": 0.013402061208722171, \"change_pct\": -0.04374824691689705, \"extra_fp\": 0, \"maxdev_excess\": 0, \"worst_regression_pct\": 0.06823483856304158}, \"weather\": {\"t_lo_c\": 4.357085869777259, \"t_hi_c\": 8.652365223271484, \"factor\": 0.6209679593527924}, \"elapsed_h\": 4.9652457192911115}\n"}
+,{"stream_name":"stdout","time":19361.642969059,"data":"{\n"}
+,{"stream_name":"stdout","time":19361.643011815,"data":"  \"selected_on_dev\": \"baseline\",\n"}
+,{"stream_name":"stdout","time":19361.643019402,"data":"  \"weather\": {\n"}
+,{"stream_name":"stdout","time":19361.643025365,"data":"    \"factor\": 0.6363636363636365\n"}
+,{"stream_name":"stdout","time":19361.643030843,"data":"  },\n"}
+,{"stream_name":"stdout","time":19361.643036038,"data":"  \"val_confirmed\": false,\n"}
+,{"stream_name":"stdout","time":19361.643041635,"data":"  \"elapsed_hours\": 5.347599821423334,\n"}
+,{"stream_name":"stdout","time":19361.643047298,"data":"  \"next_action\": \"Package and verify only if validation confirmed; otherwise retain submission 59570854.\",\n"}
+,{"stream_name":"stdout","time":19361.643064895,"data":"  \"competition_submission_performed\": false\n"}
+,{"stream_name":"stdout","time":19361.643070299,"data":"}\n"}
+,{"stream_name":"stdout","time":19361.803932203,"data":"{\n"}
+,{"stream_name":"stdout","time":19361.804008899,"data":"  \"selected_on_dev\": \"baseline\",\n"}
+,{"stream_name":"stdout","time":19361.804016717,"data":"  \"weather\": {\n"}
+,{"stream_name":"stdout","time":19361.804022696,"data":"    \"factor\": 0.6363636363636365\n"}
+,{"stream_name":"stdout","time":19361.804028847,"data":"  },\n"}
+,{"stream_name":"stdout","time":19361.804034479,"data":"  \"val_confirmed\": false,\n"}
+,{"stream_name":"stdout","time":19361.804040841,"data":"  \"elapsed_hours\": 5.347599821423334,\n"}
+,{"stream_name":"stdout","time":19361.804046525,"data":"  \"next_action\": \"Package and verify only if validation confirmed; otherwise retain submission 59570854.\",\n"}
+,{"stream_name":"stdout","time":19361.804053154,"data":"  \"competition_submission_performed\": false\n"}
+,{"stream_name":"stdout","time":19361.804058972,"data":"}\n"}
+,{"stream_name":"stdout","time":19361.823155569,"data":"{\n"}
+,{"stream_name":"stdout","time":19361.823192173,"data":"  \"selected_on_dev\": \"baseline\",\n"}
+,{"stream_name":"stdout","time":19361.8231991,"data":"  \"weather\": {\n"}
+,{"stream_name":"stdout","time":19361.823204872,"data":"    \"factor\": 0.6363636363636365\n"}
+,{"stream_name":"stdout","time":19361.823223409,"data":"  },\n"}
+,{"stream_name":"stdout","time":19361.823228658,"data":"  \"val_confirmed\": false,\n"}
+,{"stream_name":"stdout","time":19361.823233601,"data":"  \"elapsed_hours\": 5.347599821423334,\n"}
+,{"stream_name":"stdout","time":19361.823238448,"data":"  \"next_action\": \"Package and verify only if validation confirmed; otherwise retain submission 59570854.\",\n"}
+,{"stream_name":"stdout","time":19361.823243889,"data":"  \"competition_submission_performed\": false\n"}
+,{"stream_name":"stdout","time":19361.823249053,"data":"}\n"}
+,{"stream_name":"stdout","time":19361.823255171,"data":"Artifacts: ['baseline.json', 'best_center.json', 'center_001.json', 'center_002.json', 'center_003.json', 'contract.json', 'dev_selection.json', 'eval_cache', 'history.jsonl', 'joint_smoke.json', 'last_center.json', 'provenance.json', 'selected_actor.json', 'summary.json']\n"}
+,{"stream_name":"stdout","time":19361.823262786,"data":"The original 0.00916 submission remains selected unless a verified improvement is confirmed.\n"}
+,{"stream_name":"stderr","time":19365.236086284,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19365.236125561,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19365.433013816,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19365.43304808,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19366.36575465,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":19366.470657887,"data":"[NbConvertApp] Writing 317009 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":19369.856764701,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19370.569622746,"data":"[NbConvertApp] Writing 603861 bytes to __results__.html\n"}
+]

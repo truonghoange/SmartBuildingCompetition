@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-12-09T21:04:40.092761+07:00",
+  "submission_ref": 59570854,
+  "notebook_sha256": "3ede2862eb7c7b04c96d73d2f08d118990f6dc208933b9f6751159e839ee1a6c",
+  "actor_sha256": "de64bced63353ec1bca6375fdc15956bee51429221fad30feda43b94c477ced6",
+  "primary": "Exact embedded notebook policy on Holdout-10 x 8640 and Stress-7 x 2880, no tuning.",
+  "reference": "Same ES weights, only mild_weather_margin disabled; paired fresh simulator loads.",
+  "autopsy": "Exact reward decomposition; hour/phase/weather bins; per-zone comfort contribution; device kWh.",
+  "blind_scope": "Checkpoint frozen before this audit; buildings have historical prior evaluations, so not globally virgin Hold-out.",
+  "training_firewall": "Only DEV buildings 1/2 may optimize or select a new candidate. Hold-out/Stress results are report-only.",
+  "cloud_budget": "At most one new private Kaggle training run; launch only after audit and DEV smoke evidence."
+}

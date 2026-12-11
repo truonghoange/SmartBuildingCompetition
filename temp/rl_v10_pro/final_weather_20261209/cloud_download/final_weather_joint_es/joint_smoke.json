@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "joint_dimensions": 391,
+  "synthetic_oat_cases": 5,
+  "simulators": [
+    {
+      "scenario": "building_train_1/fairbanks_1",
+      "steps": 384,
+      "exact_action_parity": true
+    },
+    {
+      "scenario": "building_train_1/phoenix_5",
+      "steps": 384,
+      "exact_action_parity": true
+    }
+  ]
+}

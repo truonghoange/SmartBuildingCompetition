@@ -1,0 +1,30 @@
+{
+  "competition": "neurips-2026-smart-buildings",
+  "kernel_ref": "truonghoangeee/smart-buildings-v10-ppo18-es-weather",
+  "kernel_version": 1,
+  "kernel_url": "https://www.kaggle.com/code/truonghoangeee/smart-buildings-v10-ppo18-es-weather",
+  "submission_ref": 59570854,
+  "status": "COMPLETE",
+  "public_score": 0.00916,
+  "submitted_utc": "2026-12-08 23:38:26",
+  "notebook_path": "temp\\rl_v10_pro\\combo_es_weather\\kaggle_submission\\submission_v10_ppo18_es_weather.ipynb",
+  "notebook_sha256": "3ede2862eb7c7b04c96d73d2f08d118990f6dc208933b9f6751159e839ee1a6c",
+  "actor_path": "temp\\rl_v10_pro\\combo_es_weather\\ppo18_es_weather.json",
+  "actor_sha256": "de64bced63353ec1bca6375fdc15956bee51429221fad30feda43b94c477ced6",
+  "controller_sha256": "6fd20f2f74ccbfe718a253ecaa0f00458f6e19b6775668b691f46a62283ec1d9",
+  "verified_metrics": {
+    "val10_2880": {
+      "score": 0.006178,
+      "delta_vs_v10_pct": -0.71,
+      "wins": "7/10",
+      "fp": 0
+    },
+    "val_full_8640": {
+      "score": 0.006664,
+      "delta_vs_v10_pct": -0.854,
+      "wins": "10/10",
+      "fp": 0
+    }
+  },
+  "description": "Physics v10 + Two-Stage Cloud RL (PPO18 -> 2-Bldg CRN ES) + Outdoor-Temp Margin Scaling (Val-Full 10/10 -0.854%, Val-10 -0.710%, FP=0)"
+}

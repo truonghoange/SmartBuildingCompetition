@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-12-10T07:59:08.371226+07:00",
+  "competition": "neurips-2026-smart-buildings",
+  "kernel_ref": "truonghoangeee/smart-buildings-v10-joint-weather-es-trial",
+  "notebook_sha256": "8a3f56048d2b8afeeda6becb7820cdd09d8a01e1b3c0fac98f15fd8ba7a2a4d3",
+  "actor_sha256": "f1df2e8ef452118e666df8a3ff5e40e386534d63bc40970c6fdc768d680587c7",
+  "actor_fingerprint": "455abff198cfc20c4ffe7886fabeba2602f75e49b7eb679855cf47ca9606eaef",
+  "experimental_trial": true,
+  "promotion_gate_passed": false,
+  "val_full_run": false,
+  "dev_metrics": {
+    "objective": 1.0822972492000387,
+    "mean_score": 0.010118338861452953,
+    "change_pct": 0.012662844122601769,
+    "extra_fp": 6,
+    "maxdev_excess": 1.100799560546875,
+    "worst_regression_pct": 0.6546295478751407
+  },
+  "weather": {
+    "t_lo_c": 4.357085869777259,
+    "t_hi_c": 8.652365223271484,
+    "factor": 0.6209679593527924
+  },
+  "push_attempts": 1,
+  "status": "uploaded",
+  "description": "Trial: joint weather ES center3; DEV +0.0127%, +6 FP; Val-Full not run; baseline 59570854",
+  "competition_submission_performed": false,
+  "kernel_version": 1,
+  "kernel_status": "truonghoangeee/smart-buildings-v10-joint-weather-es-trial/1 has status \"KernelWorkerStatus.RUNNING\""
+}

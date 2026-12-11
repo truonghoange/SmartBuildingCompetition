@@ -1,0 +1,3 @@
+{"scenario": "building_train_1/fairbanks_1", "steps": 384, "exact_action_parity": true}
+{"scenario": "building_train_1/phoenix_5", "steps": 384, "exact_action_parity": true}
+F:\Hoc_Tap_UET\MachineLearning\Smart_Building_competition\temp\rl_v10_pro\final_weather_20261209\kaggle_submission_trial\submission_joint_weather_es_trial.ipynb

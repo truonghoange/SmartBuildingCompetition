@@ -1,0 +1,225 @@
+{
+  "overrides": {
+    "slab_preheat_eff": 0.36
+  },
+  "passed_gate": false,
+  "gate": {
+    "change_pct_max": -0.1,
+    "extra_fp": 0,
+    "worst_regression_pct_max": 0.5,
+    "maxdev_excess": 0
+  },
+  "metrics": {
+    "objective": 0.9995602234744808,
+    "mean_score": 0.010112608509692127,
+    "change_pct": -0.043977652551918656,
+    "extra_fp": 0,
+    "maxdev_excess": 0,
+    "worst_regression_pct": 7.549781211313444e-05
+  },
+  "baseline": {
+    "building_train_1/fairbanks_1": {
+      "score": 0.04715792184100383,
+      "total_reward": -135.81481490209103,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 2.6600341796875,
+      "occ_checksum": 37505,
+      "seconds": 258.9787312000003,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    },
+    "building_train_1/phoenix_5": {
+      "score": 0.012580356860255253,
+      "total_reward": -36.23142775753513,
+      "total_steps": 2880,
+      "fp": 2,
+      "max_dev_k": 1.355743408203125,
+      "occ_checksum": 43878,
+      "seconds": 264.3926257999997,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    },
+    "building_train_1/denver_7": {
+      "score": 0.0017742163948873389,
+      "total_reward": -5.109743217275536,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.26495361328125,
+      "occ_checksum": 43878,
+      "seconds": 166.6053258999999,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    },
+    "building_train_2/fairbanks_2": {
+      "score": 0.012492912129492122,
+      "total_reward": -35.97958693293731,
+      "total_steps": 2880,
+      "fp": 7,
+      "max_dev_k": 4.8460693359375,
+      "occ_checksum": 81451,
+      "seconds": 444.1831043000002,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    },
+    "building_train_2/singapore_1": {
+      "score": 0.004436014657403575,
+      "total_reward": -12.775722213322297,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.06646728515625,
+      "occ_checksum": 94194,
+      "seconds": 449.54106349999984,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    },
+    "building_train_2/atlanta_3": {
+      "score": 0.002006139767200289,
+      "total_reward": -5.777682529536833,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.305999755859375,
+      "occ_checksum": 94194,
+      "seconds": 451.1180869,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    },
+    "building_train_1/atlanta_2": {
+      "score": 0.0024347198187797403,
+      "total_reward": -7.011993078085652,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.41754150390625,
+      "occ_checksum": 43878,
+      "seconds": 384.14376379999976,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    },
+    "building_train_1/singapore_8": {
+      "score": 0.006838888100658854,
+      "total_reward": -19.6959977298975,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.088714599609375,
+      "occ_checksum": 43878,
+      "seconds": 384.3530562000001,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    },
+    "building_train_2/phoenix_6": {
+      "score": 0.007679065468902182,
+      "total_reward": -22.115708550438285,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.466217041015625,
+      "occ_checksum": 81451,
+      "seconds": 712.5209551000003,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    },
+    "building_train_2/denver_8": {
+      "score": 0.0037703425034142884,
+      "total_reward": -10.858586409833151,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 2.367462158203125,
+      "occ_checksum": 81451,
+      "seconds": 712.6218896,
+      "actor_fingerprint": "ddbaf1b5a3b4b45ba687e883ef18e0c9f6963090fdb039a4f4bef32d4f9054b1"
+    }
+  },
+  "candidate": {
+    "building_train_1/phoenix_5": {
+      "score": 0.012580356860255253,
+      "total_reward": -36.23142775753513,
+      "total_steps": 2880,
+      "fp": 2,
+      "max_dev_k": 1.355743408203125,
+      "occ_checksum": 43878,
+      "seconds": 417.80989399999953,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    },
+    "building_train_1/denver_7": {
+      "score": 0.0017654439802476595,
+      "total_reward": -5.084478663113259,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.26495361328125,
+      "occ_checksum": 43878,
+      "seconds": 414.5955786000004,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    },
+    "building_train_1/fairbanks_1": {
+      "score": 0.04715201087483838,
+      "total_reward": -135.79779131953455,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 2.0076904296875,
+      "occ_checksum": 37505,
+      "seconds": 405.0536452000001,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    },
+    "building_train_2/fairbanks_2": {
+      "score": 0.012468098061759747,
+      "total_reward": -35.90812241786807,
+      "total_steps": 2880,
+      "fp": 7,
+      "max_dev_k": 4.277069091796875,
+      "occ_checksum": 81451,
+      "seconds": 659.8040902999996,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    },
+    "building_train_2/singapore_1": {
+      "score": 0.004436014657403575,
+      "total_reward": -12.775722213322297,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.06646728515625,
+      "occ_checksum": 94194,
+      "seconds": 670.0888328000001,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    },
+    "building_train_2/atlanta_3": {
+      "score": 0.0020061412817919213,
+      "total_reward": -5.777686891560734,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.305999755859375,
+      "occ_checksum": 94194,
+      "seconds": 671.7334246,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    },
+    "building_train_1/atlanta_2": {
+      "score": 0.0024308271340815835,
+      "total_reward": -7.000782146154961,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.41754150390625,
+      "occ_checksum": 43878,
+      "seconds": 382.6199327999998,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    },
+    "building_train_1/singapore_8": {
+      "score": 0.006838888100658854,
+      "total_reward": -19.6959977298975,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.088714599609375,
+      "occ_checksum": 43878,
+      "seconds": 382.9296254000001,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    },
+    "building_train_2/phoenix_6": {
+      "score": 0.007679065468902182,
+      "total_reward": -22.115708550438285,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 0.466217041015625,
+      "occ_checksum": 81451,
+      "seconds": 678.4510101999999,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    },
+    "building_train_2/denver_8": {
+      "score": 0.0037692386769821143,
+      "total_reward": -10.855407389708489,
+      "total_steps": 2880,
+      "fp": 0,
+      "max_dev_k": 2.246429443359375,
+      "occ_checksum": 81451,
+      "seconds": 679.4219518,
+      "actor_fingerprint": "8249ac3ed6da4caccd70d1cd5ccccbd735d22919efb678270236fb74c30b018b"
+    }
+  },
+  "elapsed_seconds": 1445.3939110000001
+}

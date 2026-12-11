@@ -1,0 +1,12 @@
+{
+  "scenario": "building_train_1/denver_7",
+  "steps": 2880,
+  "local_score": 0.0017742163948873389,
+  "cloud_ref_score": 0.0017742163948873389,
+  "rel_diff": 0.0,
+  "occ_checksum_match": true,
+  "fp_match": true,
+  "seconds": 166.6053258999999,
+  "passed_1e6": true,
+  "passed_1e4": true
+}
